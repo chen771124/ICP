@@ -1,6 +1,6 @@
 {
-  "name": "LA JOY CK -ICP",
-  "short_name": "LA JOY CK -ICP",
+  "name": "LA JOY CK · 找一找 · 更快乐",
+  "short_name": "找一找",
   "description": "找出两张牌上相同的拼音。Spot the shared pinyin.",
   "start_url": "./",
   "scope": "./",
