@@ -1,0 +1,6325 @@
+{
+  "version": 1,
+  "chars": [
+    {
+      "id": "c001",
+      "char": "的",
+      "pinyin_tone": "de",
+      "pinyin_plain": "de",
+      "initial": "d",
+      "final": "e",
+      "alt_pinyin": [
+        "dì",
+        "dí",
+        "dī"
+      ],
+      "stroke_count": 8,
+      "radical_main": "白",
+      "components": "白 + 勺",
+      "freq_rank": 1,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "de (posesivo)",
+      "game_ready": false,
+      "word_ids": []
+    },
+    {
+      "id": "c002",
+      "char": "了",
+      "pinyin_tone": "le",
+      "pinyin_plain": "le",
+      "initial": "l",
+      "final": "e",
+      "alt_pinyin": [
+        "liǎo"
+      ],
+      "stroke_count": 2,
+      "radical_main": "亅",
+      "components": "乛 + 亅",
+      "freq_rank": 2,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "partícula de aspecto",
+      "game_ready": false,
+      "word_ids": []
+    },
+    {
+      "id": "c003",
+      "char": "是",
+      "pinyin_tone": "shì",
+      "pinyin_plain": "shi",
+      "initial": "sh",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 9,
+      "radical_main": "日",
+      "components": "日 + 疋",
+      "freq_rank": 3,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "ser",
+      "game_ready": true,
+      "word_ids": []
+    },
+    {
+      "id": "c004",
+      "char": "不",
+      "pinyin_tone": "bù",
+      "pinyin_plain": "bu",
+      "initial": "b",
+      "final": "u",
+      "alt_pinyin": [
+        "fǒu"
+      ],
+      "stroke_count": 4,
+      "radical_main": "一",
+      "components": "一",
+      "freq_rank": 4,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "no",
+      "game_ready": true,
+      "word_ids": []
+    },
+    {
+      "id": "c005",
+      "char": "我",
+      "pinyin_tone": "wǒ",
+      "pinyin_plain": "wo",
+      "initial": "w",
+      "final": "o",
+      "alt_pinyin": [],
+      "stroke_count": 7,
+      "radical_main": "戈",
+      "components": "扌 + 戈",
+      "freq_rank": 5,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "yo",
+      "game_ready": true,
+      "word_ids": []
+    },
+    {
+      "id": "c006",
+      "char": "你",
+      "pinyin_tone": "nǐ",
+      "pinyin_plain": "ni",
+      "initial": "n",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 7,
+      "radical_main": "亻",
+      "components": "亻 + 尔",
+      "freq_rank": 6,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "tú",
+      "game_ready": true,
+      "word_ids": [
+        "w301"
+      ]
+    },
+    {
+      "id": "c007",
+      "char": "他",
+      "pinyin_tone": "tā",
+      "pinyin_plain": "ta",
+      "initial": "t",
+      "final": "a",
+      "alt_pinyin": [],
+      "stroke_count": 5,
+      "radical_main": "亻",
+      "components": "亻 + 也",
+      "freq_rank": 7,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "él",
+      "game_ready": true,
+      "word_ids": []
+    },
+    {
+      "id": "c008",
+      "char": "她",
+      "pinyin_tone": "tā",
+      "pinyin_plain": "ta",
+      "initial": "t",
+      "final": "a",
+      "alt_pinyin": [
+        "jiě"
+      ],
+      "stroke_count": 6,
+      "radical_main": "女",
+      "components": "女 + 也",
+      "freq_rank": 8,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "ella",
+      "game_ready": true,
+      "word_ids": []
+    },
+    {
+      "id": "c009",
+      "char": "们",
+      "pinyin_tone": "men",
+      "pinyin_plain": "men",
+      "initial": "m",
+      "final": "en",
+      "alt_pinyin": [
+        "mén"
+      ],
+      "stroke_count": 5,
+      "radical_main": "亻",
+      "components": "亻 + 门",
+      "freq_rank": 9,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "sufijo de plural",
+      "game_ready": true,
+      "word_ids": []
+    },
+    {
+      "id": "c010",
+      "char": "这",
+      "pinyin_tone": "zhè",
+      "pinyin_plain": "zhe",
+      "initial": "zh",
+      "final": "e",
+      "alt_pinyin": [
+        "zhèi"
+      ],
+      "stroke_count": 7,
+      "radical_main": "辶",
+      "components": "辶 + 文",
+      "freq_rank": 10,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "este",
+      "game_ready": true,
+      "word_ids": []
+    },
+    {
+      "id": "c011",
+      "char": "那",
+      "pinyin_tone": "nà",
+      "pinyin_plain": "na",
+      "initial": "n",
+      "final": "a",
+      "alt_pinyin": [
+        "nèi",
+        "nā"
+      ],
+      "stroke_count": 6,
+      "radical_main": "阝",
+      "components": "阝",
+      "freq_rank": 11,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "ese",
+      "game_ready": true,
+      "word_ids": []
+    },
+    {
+      "id": "c012",
+      "char": "有",
+      "pinyin_tone": "yǒu",
+      "pinyin_plain": "you",
+      "initial": "y",
+      "final": "ou",
+      "alt_pinyin": [
+        "yòu"
+      ],
+      "stroke_count": 6,
+      "radical_main": "月",
+      "components": "月",
+      "freq_rank": 12,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "tener",
+      "game_ready": true,
+      "word_ids": []
+    },
+    {
+      "id": "c013",
+      "char": "在",
+      "pinyin_tone": "zài",
+      "pinyin_plain": "zai",
+      "initial": "z",
+      "final": "ai",
+      "alt_pinyin": [],
+      "stroke_count": 6,
+      "radical_main": "土",
+      "components": "才 + 土",
+      "freq_rank": 13,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "estar en",
+      "game_ready": true,
+      "word_ids": [
+        "w130"
+      ]
+    },
+    {
+      "id": "c014",
+      "char": "和",
+      "pinyin_tone": "hé",
+      "pinyin_plain": "he",
+      "initial": "h",
+      "final": "e",
+      "alt_pinyin": [
+        "hè",
+        "huó",
+        "huò",
+        "hú"
+      ],
+      "stroke_count": 8,
+      "radical_main": "口",
+      "components": "禾 + 口",
+      "freq_rank": 14,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "y",
+      "game_ready": true,
+      "word_ids": []
+    },
+    {
+      "id": "c015",
+      "char": "就",
+      "pinyin_tone": "jiù",
+      "pinyin_plain": "jiu",
+      "initial": "j",
+      "final": "iu",
+      "alt_pinyin": [],
+      "stroke_count": 12,
+      "radical_main": "尢",
+      "components": "京 + 尤",
+      "freq_rank": 15,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "entonces",
+      "game_ready": true,
+      "word_ids": []
+    },
+    {
+      "id": "c016",
+      "char": "都",
+      "pinyin_tone": "dōu",
+      "pinyin_plain": "dou",
+      "initial": "d",
+      "final": "ou",
+      "alt_pinyin": [
+        "dū"
+      ],
+      "stroke_count": 10,
+      "radical_main": "阝",
+      "components": "者 + 阝",
+      "freq_rank": 16,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "todos",
+      "game_ready": true,
+      "word_ids": []
+    },
+    {
+      "id": "c017",
+      "char": "很",
+      "pinyin_tone": "hěn",
+      "pinyin_plain": "hen",
+      "initial": "h",
+      "final": "en",
+      "alt_pinyin": [],
+      "stroke_count": 9,
+      "radical_main": "彳",
+      "components": "彳 + 艮",
+      "freq_rank": 17,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "muy",
+      "game_ready": true,
+      "word_ids": []
+    },
+    {
+      "id": "c018",
+      "char": "也",
+      "pinyin_tone": "yě",
+      "pinyin_plain": "ye",
+      "initial": "y",
+      "final": "e",
+      "alt_pinyin": [],
+      "stroke_count": 3,
+      "radical_main": "乚",
+      "components": "乚",
+      "freq_rank": 18,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "también",
+      "game_ready": true,
+      "word_ids": []
+    },
+    {
+      "id": "c019",
+      "char": "要",
+      "pinyin_tone": "yào",
+      "pinyin_plain": "yao",
+      "initial": "y",
+      "final": "ao",
+      "alt_pinyin": [
+        "yāo"
+      ],
+      "stroke_count": 9,
+      "radical_main": "覀",
+      "components": "覀 + 女",
+      "freq_rank": 19,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "querer",
+      "game_ready": true,
+      "word_ids": []
+    },
+    {
+      "id": "c020",
+      "char": "会",
+      "pinyin_tone": "huì",
+      "pinyin_plain": "hui",
+      "initial": "h",
+      "final": "ui",
+      "alt_pinyin": [
+        "kuài"
+      ],
+      "stroke_count": 6,
+      "radical_main": "人",
+      "components": "人 + 云",
+      "freq_rank": 20,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "saber / poder",
+      "game_ready": true,
+      "word_ids": []
+    },
+    {
+      "id": "c021",
+      "char": "能",
+      "pinyin_tone": "néng",
+      "pinyin_plain": "neng",
+      "initial": "n",
+      "final": "eng",
+      "alt_pinyin": [
+        "nài"
+      ],
+      "stroke_count": 10,
+      "radical_main": "⺼",
+      "components": "厶 + ⺼ + 匕",
+      "freq_rank": 21,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "poder",
+      "game_ready": true,
+      "word_ids": []
+    },
+    {
+      "id": "c022",
+      "char": "吗",
+      "pinyin_tone": "ma",
+      "pinyin_plain": "ma",
+      "initial": "m",
+      "final": "a",
+      "alt_pinyin": [
+        "má",
+        "mǎ"
+      ],
+      "stroke_count": 6,
+      "radical_main": "口",
+      "components": "口 + 马",
+      "freq_rank": 22,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "partícula interrogativa",
+      "game_ready": false,
+      "word_ids": []
+    },
+    {
+      "id": "c023",
+      "char": "呢",
+      "pinyin_tone": "ne",
+      "pinyin_plain": "ne",
+      "initial": "n",
+      "final": "e",
+      "alt_pinyin": [
+        "ní"
+      ],
+      "stroke_count": 8,
+      "radical_main": "口",
+      "components": "口 + 尼",
+      "freq_rank": 23,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "partícula modal",
+      "game_ready": false,
+      "word_ids": []
+    },
+    {
+      "id": "c024",
+      "char": "吧",
+      "pinyin_tone": "ba",
+      "pinyin_plain": "ba",
+      "initial": "b",
+      "final": "a",
+      "alt_pinyin": [
+        "bā"
+      ],
+      "stroke_count": 7,
+      "radical_main": "口",
+      "components": "口 + 巴",
+      "freq_rank": 24,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "partícula de sugerencia",
+      "game_ready": false,
+      "word_ids": []
+    },
+    {
+      "id": "c025",
+      "char": "着",
+      "pinyin_tone": "zhe",
+      "pinyin_plain": "zhe",
+      "initial": "zh",
+      "final": "e",
+      "alt_pinyin": [
+        "zhuó",
+        "zháo",
+        "zhāo"
+      ],
+      "stroke_count": 11,
+      "radical_main": "目",
+      "components": "羊 + 目",
+      "freq_rank": 25,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "partícula de continuidad",
+      "game_ready": false,
+      "word_ids": []
+    },
+    {
+      "id": "c026",
+      "char": "过",
+      "pinyin_tone": "guò",
+      "pinyin_plain": "guo",
+      "initial": "g",
+      "final": "uo",
+      "alt_pinyin": [
+        "guo",
+        "guō"
+      ],
+      "stroke_count": 6,
+      "radical_main": "辶",
+      "components": "辶 + 寸",
+      "freq_rank": 26,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "partícula de experiencia",
+      "game_ready": false,
+      "word_ids": []
+    },
+    {
+      "id": "c027",
+      "char": "没",
+      "pinyin_tone": "méi",
+      "pinyin_plain": "mei",
+      "initial": "m",
+      "final": "ei",
+      "alt_pinyin": [
+        "mò"
+      ],
+      "stroke_count": 7,
+      "radical_main": "氵",
+      "components": "氵 + 殳",
+      "freq_rank": 27,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "no haber",
+      "game_ready": true,
+      "word_ids": []
+    },
+    {
+      "id": "c028",
+      "char": "人",
+      "pinyin_tone": "rén",
+      "pinyin_plain": "ren",
+      "initial": "r",
+      "final": "en",
+      "alt_pinyin": [],
+      "stroke_count": 2,
+      "radical_main": "人",
+      "components": "人",
+      "freq_rank": 28,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "persona",
+      "game_ready": true,
+      "word_ids": [
+        "w084",
+        "w280",
+        "w281",
+        "w282",
+        "w291"
+      ]
+    },
+    {
+      "id": "c029",
+      "char": "好",
+      "pinyin_tone": "hǎo",
+      "pinyin_plain": "hao",
+      "initial": "h",
+      "final": "ao",
+      "alt_pinyin": [
+        "hào"
+      ],
+      "stroke_count": 6,
+      "radical_main": "女",
+      "components": "女 + 子",
+      "freq_rank": 29,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "bueno",
+      "game_ready": true,
+      "word_ids": [
+        "w199",
+        "w282",
+        "w301"
+      ]
+    },
+    {
+      "id": "c030",
+      "char": "上",
+      "pinyin_tone": "shàng",
+      "pinyin_plain": "shang",
+      "initial": "sh",
+      "final": "ang",
+      "alt_pinyin": [
+        "shǎng",
+        "shang"
+      ],
+      "stroke_count": 3,
+      "radical_main": "一",
+      "components": "⺊ + 一",
+      "freq_rank": 30,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "arriba",
+      "game_ready": true,
+      "word_ids": [
+        "w063",
+        "w127",
+        "w128",
+        "w140",
+        "w284"
+      ]
+    },
+    {
+      "id": "c031",
+      "char": "下",
+      "pinyin_tone": "xià",
+      "pinyin_plain": "xia",
+      "initial": "x",
+      "final": "ia",
+      "alt_pinyin": [],
+      "stroke_count": 3,
+      "radical_main": "一",
+      "components": "一 + 卜",
+      "freq_rank": 31,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "abajo",
+      "game_ready": true,
+      "word_ids": [
+        "w141",
+        "w225",
+        "w226"
+      ]
+    },
+    {
+      "id": "c032",
+      "char": "中",
+      "pinyin_tone": "zhōng",
+      "pinyin_plain": "zhong",
+      "initial": "zh",
+      "final": "ong",
+      "alt_pinyin": [
+        "zhòng"
+      ],
+      "stroke_count": 4,
+      "radical_main": "丨",
+      "components": "口 + 丨",
+      "freq_rank": 32,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "centro",
+      "game_ready": true,
+      "word_ids": [
+        "w129",
+        "w298"
+      ]
+    },
+    {
+      "id": "c033",
+      "char": "苹",
+      "pinyin_tone": "píng",
+      "pinyin_plain": "ping",
+      "initial": "p",
+      "final": "ing",
+      "alt_pinyin": [
+        "pēng"
+      ],
+      "stroke_count": 9,
+      "radical_main": "艹",
+      "components": "艹 + 平",
+      "freq_rank": 33,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "manzana (en 苹果)",
+      "game_ready": true,
+      "word_ids": [
+        "w001"
+      ]
+    },
+    {
+      "id": "c034",
+      "char": "果",
+      "pinyin_tone": "guǒ",
+      "pinyin_plain": "guo",
+      "initial": "g",
+      "final": "uo",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "木",
+      "components": "田 + 木",
+      "freq_rank": 34,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "fruta / resultado",
+      "game_ready": true,
+      "word_ids": [
+        "w001",
+        "w009",
+        "w231",
+        "w247"
+      ]
+    },
+    {
+      "id": "c035",
+      "char": "香",
+      "pinyin_tone": "xiāng",
+      "pinyin_plain": "xiang",
+      "initial": "x",
+      "final": "iang",
+      "alt_pinyin": [],
+      "stroke_count": 9,
+      "radical_main": "香",
+      "components": "禾 + 日",
+      "freq_rank": 35,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "fragante",
+      "game_ready": true,
+      "word_ids": [
+        "w002"
+      ]
+    },
+    {
+      "id": "c036",
+      "char": "蕉",
+      "pinyin_tone": "jiāo",
+      "pinyin_plain": "jiao",
+      "initial": "j",
+      "final": "iao",
+      "alt_pinyin": [],
+      "stroke_count": 16,
+      "radical_main": "艹",
+      "components": "艹 + 焦",
+      "freq_rank": 36,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "plátano (en 香蕉)",
+      "game_ready": true,
+      "word_ids": [
+        "w002"
+      ]
+    },
+    {
+      "id": "c037",
+      "char": "西",
+      "pinyin_tone": "xī",
+      "pinyin_plain": "xi",
+      "initial": "x",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 6,
+      "radical_main": "西",
+      "components": "兀 + 囗",
+      "freq_rank": 37,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "oeste",
+      "game_ready": true,
+      "word_ids": [
+        "w003"
+      ]
+    },
+    {
+      "id": "c038",
+      "char": "瓜",
+      "pinyin_tone": "guā",
+      "pinyin_plain": "gua",
+      "initial": "g",
+      "final": "ua",
+      "alt_pinyin": [],
+      "stroke_count": 5,
+      "radical_main": "瓜",
+      "components": "厶",
+      "freq_rank": 38,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "melón",
+      "game_ready": true,
+      "word_ids": [
+        "w003",
+        "w237",
+        "w242"
+      ]
+    },
+    {
+      "id": "c039",
+      "char": "葡",
+      "pinyin_tone": "pú",
+      "pinyin_plain": "pu",
+      "initial": "p",
+      "final": "u",
+      "alt_pinyin": [],
+      "stroke_count": 12,
+      "radical_main": "艹",
+      "components": "艹 + 匍",
+      "freq_rank": 39,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "uva (en 葡萄)",
+      "game_ready": true,
+      "word_ids": [
+        "w004"
+      ]
+    },
+    {
+      "id": "c040",
+      "char": "萄",
+      "pinyin_tone": "táo",
+      "pinyin_plain": "tao",
+      "initial": "t",
+      "final": "ao",
+      "alt_pinyin": [],
+      "stroke_count": 11,
+      "radical_main": "艹",
+      "components": "艹 + 匋",
+      "freq_rank": 40,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "uva (en 葡萄)",
+      "game_ready": true,
+      "word_ids": [
+        "w004"
+      ]
+    },
+    {
+      "id": "c041",
+      "char": "草",
+      "pinyin_tone": "cǎo",
+      "pinyin_plain": "cao",
+      "initial": "c",
+      "final": "ao",
+      "alt_pinyin": [],
+      "stroke_count": 9,
+      "radical_main": "艹",
+      "components": "艹 + 早",
+      "freq_rank": 41,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "hierba",
+      "game_ready": true,
+      "word_ids": [
+        "w005",
+        "w217"
+      ]
+    },
+    {
+      "id": "c042",
+      "char": "莓",
+      "pinyin_tone": "méi",
+      "pinyin_plain": "mei",
+      "initial": "m",
+      "final": "ei",
+      "alt_pinyin": [],
+      "stroke_count": 10,
+      "radical_main": "艹",
+      "components": "艹 + 每",
+      "freq_rank": 42,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "baya",
+      "game_ready": true,
+      "word_ids": [
+        "w005",
+        "w245"
+      ]
+    },
+    {
+      "id": "c043",
+      "char": "橙",
+      "pinyin_tone": "chéng",
+      "pinyin_plain": "cheng",
+      "initial": "ch",
+      "final": "eng",
+      "alt_pinyin": [],
+      "stroke_count": 16,
+      "radical_main": "木",
+      "components": "木 + 登",
+      "freq_rank": 43,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "naranja",
+      "game_ready": true,
+      "word_ids": [
+        "w006",
+        "w277"
+      ]
+    },
+    {
+      "id": "c044",
+      "char": "子",
+      "pinyin_tone": "zǐ",
+      "pinyin_plain": "zi",
+      "initial": "z",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 3,
+      "radical_main": "子",
+      "components": "了 + 一",
+      "freq_rank": 44,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "hijo / sufijo",
+      "game_ready": true,
+      "word_ids": [
+        "w006",
+        "w007",
+        "w020",
+        "w023",
+        "w026",
+        "w082",
+        "w085",
+        "w094",
+        "w097",
+        "w099",
+        "w100",
+        "w168",
+        "w179",
+        "w185",
+        "w202",
+        "w204",
+        "w235",
+        "w236",
+        "w239",
+        "w240",
+        "w243",
+        "w244",
+        "w250",
+        "w252"
+      ]
+    },
+    {
+      "id": "c045",
+      "char": "桃",
+      "pinyin_tone": "táo",
+      "pinyin_plain": "tao",
+      "initial": "t",
+      "final": "ao",
+      "alt_pinyin": [],
+      "stroke_count": 10,
+      "radical_main": "木",
+      "components": "木 + 兆",
+      "freq_rank": 45,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "melocotón",
+      "game_ready": true,
+      "word_ids": [
+        "w007",
+        "w234",
+        "w238"
+      ]
+    },
+    {
+      "id": "c046",
+      "char": "梨",
+      "pinyin_tone": "lí",
+      "pinyin_plain": "li",
+      "initial": "l",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 11,
+      "radical_main": "木",
+      "components": "利 + 木",
+      "freq_rank": 46,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "pera",
+      "game_ready": true,
+      "word_ids": [
+        "w008"
+      ]
+    },
+    {
+      "id": "c047",
+      "char": "水",
+      "pinyin_tone": "shuǐ",
+      "pinyin_plain": "shui",
+      "initial": "sh",
+      "final": "ui",
+      "alt_pinyin": [],
+      "stroke_count": 4,
+      "radical_main": "水",
+      "components": "亅",
+      "freq_rank": 47,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "agua",
+      "game_ready": true,
+      "word_ids": [
+        "w009",
+        "w060",
+        "w188",
+        "w288",
+        "w289",
+        "w290"
+      ]
+    },
+    {
+      "id": "c048",
+      "char": "猫",
+      "pinyin_tone": "māo",
+      "pinyin_plain": "mao",
+      "initial": "m",
+      "final": "ao",
+      "alt_pinyin": [
+        "máo"
+      ],
+      "stroke_count": 11,
+      "radical_main": "犭",
+      "components": "犭 + 苗",
+      "freq_rank": 48,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "gato",
+      "game_ready": true,
+      "word_ids": [
+        "w010",
+        "w021",
+        "w262"
+      ]
+    },
+    {
+      "id": "c049",
+      "char": "狗",
+      "pinyin_tone": "gǒu",
+      "pinyin_plain": "gou",
+      "initial": "g",
+      "final": "ou",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "犭",
+      "components": "犭 + 句",
+      "freq_rank": 49,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "perro",
+      "game_ready": true,
+      "word_ids": [
+        "w011",
+        "w263"
+      ]
+    },
+    {
+      "id": "c050",
+      "char": "鸟",
+      "pinyin_tone": "niǎo",
+      "pinyin_plain": "niao",
+      "initial": "n",
+      "final": "iao",
+      "alt_pinyin": [],
+      "stroke_count": 5,
+      "radical_main": "鸟",
+      "components": "鸟",
+      "freq_rank": 50,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "pájaro",
+      "game_ready": true,
+      "word_ids": [
+        "w012",
+        "w261"
+      ]
+    },
+    {
+      "id": "c051",
+      "char": "鱼",
+      "pinyin_tone": "yú",
+      "pinyin_plain": "yu",
+      "initial": "y",
+      "final": "u",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "鱼",
+      "components": "⺈ + 田 + 一",
+      "freq_rank": 51,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "pez",
+      "game_ready": true,
+      "word_ids": [
+        "w013",
+        "w296"
+      ]
+    },
+    {
+      "id": "c052",
+      "char": "马",
+      "pinyin_tone": "mǎ",
+      "pinyin_plain": "ma",
+      "initial": "m",
+      "final": "a",
+      "alt_pinyin": [],
+      "stroke_count": 3,
+      "radical_main": "马",
+      "components": "一",
+      "freq_rank": 52,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "caballo",
+      "game_ready": true,
+      "word_ids": [
+        "w014"
+      ]
+    },
+    {
+      "id": "c053",
+      "char": "牛",
+      "pinyin_tone": "niú",
+      "pinyin_plain": "niu",
+      "initial": "n",
+      "final": "iu",
+      "alt_pinyin": [],
+      "stroke_count": 4,
+      "radical_main": "牛",
+      "components": "牛",
+      "freq_rank": 53,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "vaca",
+      "game_ready": true,
+      "word_ids": [
+        "w015",
+        "w187",
+        "w292"
+      ]
+    },
+    {
+      "id": "c054",
+      "char": "羊",
+      "pinyin_tone": "yáng",
+      "pinyin_plain": "yang",
+      "initial": "y",
+      "final": "ang",
+      "alt_pinyin": [
+        "xiáng"
+      ],
+      "stroke_count": 6,
+      "radical_main": "羊",
+      "components": "丷",
+      "freq_rank": 54,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "oveja",
+      "game_ready": true,
+      "word_ids": [
+        "w016",
+        "w293"
+      ]
+    },
+    {
+      "id": "c055",
+      "char": "猪",
+      "pinyin_tone": "zhū",
+      "pinyin_plain": "zhu",
+      "initial": "zh",
+      "final": "u",
+      "alt_pinyin": [],
+      "stroke_count": 11,
+      "radical_main": "犭",
+      "components": "犭 + 者",
+      "freq_rank": 55,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "cerdo",
+      "game_ready": true,
+      "word_ids": [
+        "w017",
+        "w294"
+      ]
+    },
+    {
+      "id": "c056",
+      "char": "鸡",
+      "pinyin_tone": "jī",
+      "pinyin_plain": "ji",
+      "initial": "j",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 7,
+      "radical_main": "鸟",
+      "components": "又 + 鸟",
+      "freq_rank": 56,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "gallina",
+      "game_ready": true,
+      "word_ids": [
+        "w018",
+        "w186",
+        "w295"
+      ]
+    },
+    {
+      "id": "c057",
+      "char": "鸭",
+      "pinyin_tone": "yā",
+      "pinyin_plain": "ya",
+      "initial": "y",
+      "final": "a",
+      "alt_pinyin": [],
+      "stroke_count": 10,
+      "radical_main": "鸟",
+      "components": "甲 + 鸟",
+      "freq_rank": 57,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "pato",
+      "game_ready": true,
+      "word_ids": [
+        "w019"
+      ]
+    },
+    {
+      "id": "c058",
+      "char": "兔",
+      "pinyin_tone": "tù",
+      "pinyin_plain": "tu",
+      "initial": "t",
+      "final": "u",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "儿",
+      "components": "免 + 丶",
+      "freq_rank": 58,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "conejo",
+      "game_ready": true,
+      "word_ids": [
+        "w020"
+      ]
+    },
+    {
+      "id": "c059",
+      "char": "熊",
+      "pinyin_tone": "xióng",
+      "pinyin_plain": "xiong",
+      "initial": "x",
+      "final": "iong",
+      "alt_pinyin": [],
+      "stroke_count": 14,
+      "radical_main": "灬",
+      "components": "能 + 灬",
+      "freq_rank": 59,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "oso",
+      "game_ready": true,
+      "word_ids": [
+        "w021",
+        "w260"
+      ]
+    },
+    {
+      "id": "c060",
+      "char": "动",
+      "pinyin_tone": "dòng",
+      "pinyin_plain": "dong",
+      "initial": "d",
+      "final": "ong",
+      "alt_pinyin": [],
+      "stroke_count": 6,
+      "radical_main": "力",
+      "components": "云 + 力",
+      "freq_rank": 60,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "mover",
+      "game_ready": true,
+      "word_ids": [
+        "w022"
+      ]
+    },
+    {
+      "id": "c061",
+      "char": "物",
+      "pinyin_tone": "wù",
+      "pinyin_plain": "wu",
+      "initial": "w",
+      "final": "u",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "牛",
+      "components": "牛 + 勿",
+      "freq_rank": 61,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "cosa",
+      "game_ready": true,
+      "word_ids": [
+        "w022"
+      ]
+    },
+    {
+      "id": "c062",
+      "char": "虫",
+      "pinyin_tone": "chóng",
+      "pinyin_plain": "chong",
+      "initial": "ch",
+      "final": "ong",
+      "alt_pinyin": [],
+      "stroke_count": 6,
+      "radical_main": "虫",
+      "components": "中",
+      "freq_rank": 62,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "insecto",
+      "game_ready": true,
+      "word_ids": [
+        "w023"
+      ]
+    },
+    {
+      "id": "c063",
+      "char": "老",
+      "pinyin_tone": "lǎo",
+      "pinyin_plain": "lao",
+      "initial": "l",
+      "final": "ao",
+      "alt_pinyin": [],
+      "stroke_count": 6,
+      "radical_main": "老",
+      "components": "耂 + 匕",
+      "freq_rank": 63,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "viejo",
+      "game_ready": true,
+      "word_ids": [
+        "w024",
+        "w103",
+        "w253"
+      ]
+    },
+    {
+      "id": "c064",
+      "char": "虎",
+      "pinyin_tone": "hǔ",
+      "pinyin_plain": "hu",
+      "initial": "h",
+      "final": "u",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "虎",
+      "components": "虍 + 几",
+      "freq_rank": 64,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "tigre",
+      "game_ready": true,
+      "word_ids": [
+        "w024"
+      ]
+    },
+    {
+      "id": "c065",
+      "char": "大",
+      "pinyin_tone": "dà",
+      "pinyin_plain": "da",
+      "initial": "d",
+      "final": "a",
+      "alt_pinyin": [
+        "dài"
+      ],
+      "stroke_count": 3,
+      "radical_main": "大",
+      "components": "一 + 人",
+      "freq_rank": 65,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "grande",
+      "game_ready": true,
+      "word_ids": [
+        "w025",
+        "w155",
+        "w280",
+        "w299"
+      ]
+    },
+    {
+      "id": "c066",
+      "char": "象",
+      "pinyin_tone": "xiàng",
+      "pinyin_plain": "xiang",
+      "initial": "x",
+      "final": "iang",
+      "alt_pinyin": [],
+      "stroke_count": 12,
+      "radical_main": "豕",
+      "components": "⺈ + 口 + 豕",
+      "freq_rank": 66,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "elefante",
+      "game_ready": true,
+      "word_ids": [
+        "w025"
+      ]
+    },
+    {
+      "id": "c067",
+      "char": "猴",
+      "pinyin_tone": "hóu",
+      "pinyin_plain": "hou",
+      "initial": "h",
+      "final": "ou",
+      "alt_pinyin": [],
+      "stroke_count": 12,
+      "radical_main": "犭",
+      "components": "犭 + 侯",
+      "freq_rank": 67,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "mono",
+      "game_ready": true,
+      "word_ids": [
+        "w026",
+        "w238"
+      ]
+    },
+    {
+      "id": "c068",
+      "char": "吃",
+      "pinyin_tone": "chī",
+      "pinyin_plain": "chi",
+      "initial": "ch",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 6,
+      "radical_main": "口",
+      "components": "口 + 乞",
+      "freq_rank": 68,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "comer",
+      "game_ready": true,
+      "word_ids": [
+        "w027",
+        "w059",
+        "w199"
+      ]
+    },
+    {
+      "id": "c069",
+      "char": "喝",
+      "pinyin_tone": "hē",
+      "pinyin_plain": "he",
+      "initial": "h",
+      "final": "e",
+      "alt_pinyin": [
+        "hè",
+        "yè"
+      ],
+      "stroke_count": 12,
+      "radical_main": "口",
+      "components": "口 + 曷",
+      "freq_rank": 69,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "beber",
+      "game_ready": true,
+      "word_ids": [
+        "w028",
+        "w060"
+      ]
+    },
+    {
+      "id": "c070",
+      "char": "看",
+      "pinyin_tone": "kàn",
+      "pinyin_plain": "kan",
+      "initial": "k",
+      "final": "an",
+      "alt_pinyin": [
+        "kān"
+      ],
+      "stroke_count": 9,
+      "radical_main": "目",
+      "components": "手 + 目",
+      "freq_rank": 70,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "mirar",
+      "game_ready": true,
+      "word_ids": [
+        "w029",
+        "w067"
+      ]
+    },
+    {
+      "id": "c071",
+      "char": "听",
+      "pinyin_tone": "tīng",
+      "pinyin_plain": "ting",
+      "initial": "t",
+      "final": "ing",
+      "alt_pinyin": [],
+      "stroke_count": 7,
+      "radical_main": "口",
+      "components": "口 + 斤",
+      "freq_rank": 71,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "escuchar",
+      "game_ready": true,
+      "word_ids": [
+        "w030"
+      ]
+    },
+    {
+      "id": "c072",
+      "char": "说",
+      "pinyin_tone": "shuō",
+      "pinyin_plain": "shuo",
+      "initial": "sh",
+      "final": "uo",
+      "alt_pinyin": [
+        "shuì",
+        "yuè"
+      ],
+      "stroke_count": 9,
+      "radical_main": "讠",
+      "components": "讠 + 兑",
+      "freq_rank": 72,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "hablar",
+      "game_ready": true,
+      "word_ids": [
+        "w031",
+        "w068"
+      ]
+    },
+    {
+      "id": "c073",
+      "char": "读",
+      "pinyin_tone": "dú",
+      "pinyin_plain": "du",
+      "initial": "d",
+      "final": "u",
+      "alt_pinyin": [
+        "dòu"
+      ],
+      "stroke_count": 10,
+      "radical_main": "讠",
+      "components": "讠 + 卖",
+      "freq_rank": 73,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "leer",
+      "game_ready": true,
+      "word_ids": [
+        "w032"
+      ]
+    },
+    {
+      "id": "c074",
+      "char": "写",
+      "pinyin_tone": "xiě",
+      "pinyin_plain": "xie",
+      "initial": "x",
+      "final": "ie",
+      "alt_pinyin": [],
+      "stroke_count": 5,
+      "radical_main": "冖",
+      "components": "冖 + 与",
+      "freq_rank": 74,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "escribir",
+      "game_ready": true,
+      "word_ids": [
+        "w033"
+      ]
+    },
+    {
+      "id": "c075",
+      "char": "走",
+      "pinyin_tone": "zǒu",
+      "pinyin_plain": "zou",
+      "initial": "z",
+      "final": "ou",
+      "alt_pinyin": [],
+      "stroke_count": 7,
+      "radical_main": "走",
+      "components": "土 + 止",
+      "freq_rank": 75,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "caminar",
+      "game_ready": true,
+      "word_ids": [
+        "w034",
+        "w069"
+      ]
+    },
+    {
+      "id": "c076",
+      "char": "跑",
+      "pinyin_tone": "pǎo",
+      "pinyin_plain": "pao",
+      "initial": "p",
+      "final": "ao",
+      "alt_pinyin": [
+        "páo"
+      ],
+      "stroke_count": 12,
+      "radical_main": "足",
+      "components": "足 + 包",
+      "freq_rank": 76,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "correr",
+      "game_ready": true,
+      "word_ids": [
+        "w035",
+        "w070"
+      ]
+    },
+    {
+      "id": "c077",
+      "char": "跳",
+      "pinyin_tone": "tiào",
+      "pinyin_plain": "tiao",
+      "initial": "t",
+      "final": "iao",
+      "alt_pinyin": [
+        "táo"
+      ],
+      "stroke_count": 13,
+      "radical_main": "足",
+      "components": "足 + 兆",
+      "freq_rank": 77,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "saltar",
+      "game_ready": true,
+      "word_ids": [
+        "w036"
+      ]
+    },
+    {
+      "id": "c078",
+      "char": "坐",
+      "pinyin_tone": "zuò",
+      "pinyin_plain": "zuo",
+      "initial": "z",
+      "final": "uo",
+      "alt_pinyin": [],
+      "stroke_count": 7,
+      "radical_main": "土",
+      "components": "从 + 土",
+      "freq_rank": 78,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "sentarse",
+      "game_ready": true,
+      "word_ids": [
+        "w037"
+      ]
+    },
+    {
+      "id": "c079",
+      "char": "站",
+      "pinyin_tone": "zhàn",
+      "pinyin_plain": "zhan",
+      "initial": "zh",
+      "final": "an",
+      "alt_pinyin": [],
+      "stroke_count": 10,
+      "radical_main": "立",
+      "components": "立 + 占",
+      "freq_rank": 79,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "estar de pie",
+      "game_ready": true,
+      "word_ids": [
+        "w038"
+      ]
+    },
+    {
+      "id": "c080",
+      "char": "睡",
+      "pinyin_tone": "shuì",
+      "pinyin_plain": "shui",
+      "initial": "sh",
+      "final": "ui",
+      "alt_pinyin": [],
+      "stroke_count": 13,
+      "radical_main": "目",
+      "components": "目 + 垂",
+      "freq_rank": 80,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "dormir",
+      "game_ready": true,
+      "word_ids": [
+        "w039",
+        "w058"
+      ]
+    },
+    {
+      "id": "c081",
+      "char": "买",
+      "pinyin_tone": "mǎi",
+      "pinyin_plain": "mai",
+      "initial": "m",
+      "final": "ai",
+      "alt_pinyin": [],
+      "stroke_count": 6,
+      "radical_main": "大",
+      "components": "乛 + 头",
+      "freq_rank": 81,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "comprar",
+      "game_ready": true,
+      "word_ids": [
+        "w040"
+      ]
+    },
+    {
+      "id": "c082",
+      "char": "卖",
+      "pinyin_tone": "mài",
+      "pinyin_plain": "mai",
+      "initial": "m",
+      "final": "ai",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "十",
+      "components": "十 + 买",
+      "freq_rank": 82,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "vender",
+      "game_ready": true,
+      "word_ids": [
+        "w041"
+      ]
+    },
+    {
+      "id": "c083",
+      "char": "开",
+      "pinyin_tone": "kāi",
+      "pinyin_plain": "kai",
+      "initial": "k",
+      "final": "ai",
+      "alt_pinyin": [],
+      "stroke_count": 4,
+      "radical_main": "廾",
+      "components": "一 + 廾",
+      "freq_rank": 83,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "abrir",
+      "game_ready": true,
+      "word_ids": [
+        "w042",
+        "w065",
+        "w286"
+      ]
+    },
+    {
+      "id": "c084",
+      "char": "关",
+      "pinyin_tone": "guān",
+      "pinyin_plain": "guan",
+      "initial": "g",
+      "final": "uan",
+      "alt_pinyin": [],
+      "stroke_count": 6,
+      "radical_main": "丷",
+      "components": "丷 + 天",
+      "freq_rank": 84,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "cerrar / relación",
+      "game_ready": true,
+      "word_ids": [
+        "w043",
+        "w066"
+      ]
+    },
+    {
+      "id": "c085",
+      "char": "来",
+      "pinyin_tone": "lái",
+      "pinyin_plain": "lai",
+      "initial": "l",
+      "final": "ai",
+      "alt_pinyin": [],
+      "stroke_count": 7,
+      "radical_main": "木",
+      "components": "未 + 丷",
+      "freq_rank": 85,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "venir",
+      "game_ready": true,
+      "word_ids": [
+        "w044"
+      ]
+    },
+    {
+      "id": "c086",
+      "char": "去",
+      "pinyin_tone": "qù",
+      "pinyin_plain": "qu",
+      "initial": "q",
+      "final": "ü",
+      "alt_pinyin": [],
+      "stroke_count": 5,
+      "radical_main": "厶",
+      "components": "土 + 厶",
+      "freq_rank": 86,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "ir",
+      "game_ready": true,
+      "word_ids": [
+        "w045"
+      ]
+    },
+    {
+      "id": "c087",
+      "char": "回",
+      "pinyin_tone": "huí",
+      "pinyin_plain": "hui",
+      "initial": "h",
+      "final": "ui",
+      "alt_pinyin": [],
+      "stroke_count": 6,
+      "radical_main": "囗",
+      "components": "囗 + 口",
+      "freq_rank": 87,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "volver",
+      "game_ready": true,
+      "word_ids": [
+        "w046",
+        "w062"
+      ]
+    },
+    {
+      "id": "c088",
+      "char": "做",
+      "pinyin_tone": "zuò",
+      "pinyin_plain": "zuo",
+      "initial": "z",
+      "final": "uo",
+      "alt_pinyin": [],
+      "stroke_count": 11,
+      "radical_main": "亻",
+      "components": "亻 + 故",
+      "freq_rank": 88,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "hacer",
+      "game_ready": true,
+      "word_ids": [
+        "w047",
+        "w264"
+      ]
+    },
+    {
+      "id": "c089",
+      "char": "玩",
+      "pinyin_tone": "wán",
+      "pinyin_plain": "wan",
+      "initial": "w",
+      "final": "an",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "王",
+      "components": "王 + 元",
+      "freq_rank": 89,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "jugar",
+      "game_ready": true,
+      "word_ids": [
+        "w048"
+      ]
+    },
+    {
+      "id": "c090",
+      "char": "学",
+      "pinyin_tone": "xué",
+      "pinyin_plain": "xue",
+      "initial": "x",
+      "final": "üe",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "子",
+      "components": "⺍ + 冖 + 子",
+      "freq_rank": 90,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "estudiar",
+      "game_ready": true,
+      "word_ids": [
+        "w049",
+        "w063",
+        "w064",
+        "w071",
+        "w102",
+        "w104",
+        "w297",
+        "w298",
+        "w299"
+      ]
+    },
+    {
+      "id": "c091",
+      "char": "洗",
+      "pinyin_tone": "xǐ",
+      "pinyin_plain": "xi",
+      "initial": "x",
+      "final": "i",
+      "alt_pinyin": [
+        "xiǎn"
+      ],
+      "stroke_count": 9,
+      "radical_main": "氵",
+      "components": "氵 + 先",
+      "freq_rank": 91,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "lavar",
+      "game_ready": true,
+      "word_ids": [
+        "w050",
+        "w061"
+      ]
+    },
+    {
+      "id": "c092",
+      "char": "穿",
+      "pinyin_tone": "chuān",
+      "pinyin_plain": "chuan",
+      "initial": "ch",
+      "final": "uan",
+      "alt_pinyin": [],
+      "stroke_count": 9,
+      "radical_main": "穴",
+      "components": "穴 + 牙",
+      "freq_rank": 92,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "ponerse",
+      "game_ready": true,
+      "word_ids": [
+        "w051"
+      ]
+    },
+    {
+      "id": "c093",
+      "char": "拿",
+      "pinyin_tone": "ná",
+      "pinyin_plain": "na",
+      "initial": "n",
+      "final": "a",
+      "alt_pinyin": [],
+      "stroke_count": 10,
+      "radical_main": "手",
+      "components": "合 + 手",
+      "freq_rank": 93,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "tomar",
+      "game_ready": true,
+      "word_ids": [
+        "w052"
+      ]
+    },
+    {
+      "id": "c094",
+      "char": "给",
+      "pinyin_tone": "gěi",
+      "pinyin_plain": "gei",
+      "initial": "g",
+      "final": "ei",
+      "alt_pinyin": [
+        "jǐ"
+      ],
+      "stroke_count": 9,
+      "radical_main": "纟",
+      "components": "纟 + 合",
+      "freq_rank": 94,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "dar",
+      "game_ready": true,
+      "word_ids": [
+        "w053"
+      ]
+    },
+    {
+      "id": "c095",
+      "char": "找",
+      "pinyin_tone": "zhǎo",
+      "pinyin_plain": "zhao",
+      "initial": "zh",
+      "final": "ao",
+      "alt_pinyin": [],
+      "stroke_count": 7,
+      "radical_main": "扌",
+      "components": "扌 + 戈",
+      "freq_rank": 95,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "buscar",
+      "game_ready": true,
+      "word_ids": [
+        "w054"
+      ]
+    },
+    {
+      "id": "c096",
+      "char": "等",
+      "pinyin_tone": "děng",
+      "pinyin_plain": "deng",
+      "initial": "d",
+      "final": "eng",
+      "alt_pinyin": [],
+      "stroke_count": 12,
+      "radical_main": "⺮",
+      "components": "⺮ + 寺",
+      "freq_rank": 96,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "esperar",
+      "game_ready": true,
+      "word_ids": [
+        "w055"
+      ]
+    },
+    {
+      "id": "c097",
+      "char": "叫",
+      "pinyin_tone": "jiào",
+      "pinyin_plain": "jiao",
+      "initial": "j",
+      "final": "iao",
+      "alt_pinyin": [],
+      "stroke_count": 5,
+      "radical_main": "口",
+      "components": "口 + 丩",
+      "freq_rank": 97,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "llamar",
+      "game_ready": true,
+      "word_ids": [
+        "w056"
+      ]
+    },
+    {
+      "id": "c098",
+      "char": "起",
+      "pinyin_tone": "qǐ",
+      "pinyin_plain": "qi",
+      "initial": "q",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 10,
+      "radical_main": "走",
+      "components": "走 + 己",
+      "freq_rank": 98,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "levantarse",
+      "game_ready": true,
+      "word_ids": [
+        "w057"
+      ]
+    },
+    {
+      "id": "c099",
+      "char": "床",
+      "pinyin_tone": "chuáng",
+      "pinyin_plain": "chuang",
+      "initial": "ch",
+      "final": "uang",
+      "alt_pinyin": [],
+      "stroke_count": 7,
+      "radical_main": "广",
+      "components": "广 + 木",
+      "freq_rank": 99,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "cama",
+      "game_ready": true,
+      "word_ids": [
+        "w057"
+      ]
+    },
+    {
+      "id": "c100",
+      "char": "觉",
+      "pinyin_tone": "jué",
+      "pinyin_plain": "jue",
+      "initial": "j",
+      "final": "ue",
+      "alt_pinyin": [
+        "jiào"
+      ],
+      "stroke_count": 9,
+      "radical_main": "见",
+      "components": "⺍ + 冖 + 见",
+      "freq_rank": 100,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "sentir",
+      "game_ready": true,
+      "word_ids": [
+        "w058"
+      ]
+    },
+    {
+      "id": "c101",
+      "char": "饭",
+      "pinyin_tone": "fàn",
+      "pinyin_plain": "fan",
+      "initial": "f",
+      "final": "an",
+      "alt_pinyin": [],
+      "stroke_count": 7,
+      "radical_main": "饣",
+      "components": "饣 + 反",
+      "freq_rank": 101,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "comida",
+      "game_ready": true,
+      "word_ids": [
+        "w059",
+        "w182",
+        "w196",
+        "w197",
+        "w198",
+        "w264",
+        "w278"
+      ]
+    },
+    {
+      "id": "c102",
+      "char": "手",
+      "pinyin_tone": "shǒu",
+      "pinyin_plain": "shou",
+      "initial": "sh",
+      "final": "ou",
+      "alt_pinyin": [],
+      "stroke_count": 4,
+      "radical_main": "手",
+      "components": "手",
+      "freq_rank": 102,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "mano",
+      "game_ready": true,
+      "word_ids": [
+        "w061",
+        "w171",
+        "w180"
+      ]
+    },
+    {
+      "id": "c103",
+      "char": "家",
+      "pinyin_tone": "jiā",
+      "pinyin_plain": "jia",
+      "initial": "j",
+      "final": "ia",
+      "alt_pinyin": [
+        "jia",
+        "jie"
+      ],
+      "stroke_count": 10,
+      "radical_main": "宀",
+      "components": "宀 + 豕",
+      "freq_rank": 103,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "casa",
+      "game_ready": true,
+      "word_ids": [
+        "w062",
+        "w084"
+      ]
+    },
+    {
+      "id": "c104",
+      "char": "放",
+      "pinyin_tone": "fàng",
+      "pinyin_plain": "fang",
+      "initial": "f",
+      "final": "ang",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "攵",
+      "components": "方 + 攵",
+      "freq_rank": 104,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "soltar / poner",
+      "game_ready": true,
+      "word_ids": [
+        "w064"
+      ]
+    },
+    {
+      "id": "c105",
+      "char": "门",
+      "pinyin_tone": "mén",
+      "pinyin_plain": "men",
+      "initial": "m",
+      "final": "en",
+      "alt_pinyin": [],
+      "stroke_count": 3,
+      "radical_main": "门",
+      "components": "丶 + 丨",
+      "freq_rank": 105,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "puerta",
+      "game_ready": true,
+      "word_ids": [
+        "w065",
+        "w066",
+        "w285"
+      ]
+    },
+    {
+      "id": "c106",
+      "char": "书",
+      "pinyin_tone": "shū",
+      "pinyin_plain": "shu",
+      "initial": "sh",
+      "final": "u",
+      "alt_pinyin": [],
+      "stroke_count": 4,
+      "radical_main": "丨",
+      "components": "丨",
+      "freq_rank": 106,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "libro",
+      "game_ready": true,
+      "word_ids": [
+        "w067",
+        "w092",
+        "w098"
+      ]
+    },
+    {
+      "id": "c107",
+      "char": "话",
+      "pinyin_tone": "huà",
+      "pinyin_plain": "hua",
+      "initial": "h",
+      "final": "ua",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "讠",
+      "components": "讠 + 舌",
+      "freq_rank": 107,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "palabra",
+      "game_ready": true,
+      "word_ids": [
+        "w068",
+        "w300"
+      ]
+    },
+    {
+      "id": "c108",
+      "char": "路",
+      "pinyin_tone": "lù",
+      "pinyin_plain": "lu",
+      "initial": "l",
+      "final": "u",
+      "alt_pinyin": [],
+      "stroke_count": 13,
+      "radical_main": "足",
+      "components": "足 + 各",
+      "freq_rank": 108,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "camino",
+      "game_ready": true,
+      "word_ids": [
+        "w069"
+      ]
+    },
+    {
+      "id": "c109",
+      "char": "步",
+      "pinyin_tone": "bù",
+      "pinyin_plain": "bu",
+      "initial": "b",
+      "final": "u",
+      "alt_pinyin": [],
+      "stroke_count": 7,
+      "radical_main": "止",
+      "components": "止",
+      "freq_rank": 109,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "paso",
+      "game_ready": true,
+      "word_ids": [
+        "w070"
+      ]
+    },
+    {
+      "id": "c110",
+      "char": "习",
+      "pinyin_tone": "xí",
+      "pinyin_plain": "xi",
+      "initial": "x",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 3,
+      "radical_main": "冫",
+      "components": "冫",
+      "freq_rank": 110,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "practicar",
+      "game_ready": true,
+      "word_ids": [
+        "w071"
+      ]
+    },
+    {
+      "id": "c111",
+      "char": "工",
+      "pinyin_tone": "gōng",
+      "pinyin_plain": "gong",
+      "initial": "g",
+      "final": "ong",
+      "alt_pinyin": [],
+      "stroke_count": 3,
+      "radical_main": "工",
+      "components": "一 + 丄",
+      "freq_rank": 111,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "trabajo",
+      "game_ready": true,
+      "word_ids": [
+        "w072"
+      ]
+    },
+    {
+      "id": "c112",
+      "char": "作",
+      "pinyin_tone": "zuò",
+      "pinyin_plain": "zuo",
+      "initial": "z",
+      "final": "uo",
+      "alt_pinyin": [
+        "zuō"
+      ],
+      "stroke_count": 7,
+      "radical_main": "亻",
+      "components": "亻 + 乍",
+      "freq_rank": 112,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "hacer",
+      "game_ready": true,
+      "word_ids": [
+        "w072",
+        "w106"
+      ]
+    },
+    {
+      "id": "c113",
+      "char": "休",
+      "pinyin_tone": "xiū",
+      "pinyin_plain": "xiu",
+      "initial": "x",
+      "final": "iu",
+      "alt_pinyin": [
+        "xǔ"
+      ],
+      "stroke_count": 6,
+      "radical_main": "亻",
+      "components": "亻 + 木",
+      "freq_rank": 113,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "descansar",
+      "game_ready": true,
+      "word_ids": [
+        "w073"
+      ]
+    },
+    {
+      "id": "c114",
+      "char": "息",
+      "pinyin_tone": "xī",
+      "pinyin_plain": "xi",
+      "initial": "x",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 10,
+      "radical_main": "心",
+      "components": "自 + 心",
+      "freq_rank": 114,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "aliento / descanso",
+      "game_ready": true,
+      "word_ids": [
+        "w073"
+      ]
+    },
+    {
+      "id": "c115",
+      "char": "爸",
+      "pinyin_tone": "bà",
+      "pinyin_plain": "ba",
+      "initial": "b",
+      "final": "a",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "父",
+      "components": "父 + 巴",
+      "freq_rank": 115,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "papá",
+      "game_ready": true,
+      "word_ids": [
+        "w074"
+      ]
+    },
+    {
+      "id": "c116",
+      "char": "妈",
+      "pinyin_tone": "mā",
+      "pinyin_plain": "ma",
+      "initial": "m",
+      "final": "a",
+      "alt_pinyin": [],
+      "stroke_count": 6,
+      "radical_main": "女",
+      "components": "女 + 马",
+      "freq_rank": 116,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "mamá",
+      "game_ready": true,
+      "word_ids": [
+        "w075"
+      ]
+    },
+    {
+      "id": "c117",
+      "char": "哥",
+      "pinyin_tone": "gē",
+      "pinyin_plain": "ge",
+      "initial": "g",
+      "final": "e",
+      "alt_pinyin": [],
+      "stroke_count": 10,
+      "radical_main": "口",
+      "components": "可",
+      "freq_rank": 117,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "hermano mayor",
+      "game_ready": true,
+      "word_ids": [
+        "w076",
+        "w267"
+      ]
+    },
+    {
+      "id": "c118",
+      "char": "姐",
+      "pinyin_tone": "jiě",
+      "pinyin_plain": "jie",
+      "initial": "j",
+      "final": "ie",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "女",
+      "components": "女 + 且",
+      "freq_rank": 118,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "hermana mayor",
+      "game_ready": true,
+      "word_ids": [
+        "w077",
+        "w267"
+      ]
+    },
+    {
+      "id": "c119",
+      "char": "弟",
+      "pinyin_tone": "dì",
+      "pinyin_plain": "di",
+      "initial": "d",
+      "final": "i",
+      "alt_pinyin": [
+        "tì",
+        "tuí"
+      ],
+      "stroke_count": 7,
+      "radical_main": "弓",
+      "components": "丷 + 弓",
+      "freq_rank": 119,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "hermano menor",
+      "game_ready": true,
+      "word_ids": [
+        "w078"
+      ]
+    },
+    {
+      "id": "c120",
+      "char": "妹",
+      "pinyin_tone": "mèi",
+      "pinyin_plain": "mei",
+      "initial": "m",
+      "final": "ei",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "女",
+      "components": "女 + 未",
+      "freq_rank": 120,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "hermana menor",
+      "game_ready": true,
+      "word_ids": [
+        "w079"
+      ]
+    },
+    {
+      "id": "c121",
+      "char": "爷",
+      "pinyin_tone": "yé",
+      "pinyin_plain": "ye",
+      "initial": "y",
+      "final": "e",
+      "alt_pinyin": [],
+      "stroke_count": 6,
+      "radical_main": "父",
+      "components": "父 + 卩",
+      "freq_rank": 121,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "abuelo",
+      "game_ready": true,
+      "word_ids": [
+        "w080"
+      ]
+    },
+    {
+      "id": "c122",
+      "char": "奶",
+      "pinyin_tone": "nǎi",
+      "pinyin_plain": "nai",
+      "initial": "n",
+      "final": "ai",
+      "alt_pinyin": [],
+      "stroke_count": 5,
+      "radical_main": "女",
+      "components": "女 + 乃",
+      "freq_rank": 122,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "leche",
+      "game_ready": true,
+      "word_ids": [
+        "w081",
+        "w187"
+      ]
+    },
+    {
+      "id": "c123",
+      "char": "儿",
+      "pinyin_tone": "ér",
+      "pinyin_plain": "er",
+      "initial": "",
+      "final": "er",
+      "alt_pinyin": [],
+      "stroke_count": 2,
+      "radical_main": "儿",
+      "components": "丿 + 乚",
+      "freq_rank": 123,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "hijo",
+      "game_ready": true,
+      "word_ids": [
+        "w082",
+        "w083"
+      ]
+    },
+    {
+      "id": "c124",
+      "char": "女",
+      "pinyin_tone": "nǚ",
+      "pinyin_plain": "nü",
+      "initial": "n",
+      "final": "ü",
+      "alt_pinyin": [
+        "rǔ"
+      ],
+      "stroke_count": 3,
+      "radical_main": "女",
+      "components": "女",
+      "freq_rank": 124,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "mujer",
+      "game_ready": true,
+      "word_ids": [
+        "w083",
+        "w266"
+      ]
+    },
+    {
+      "id": "c125",
+      "char": "孩",
+      "pinyin_tone": "hái",
+      "pinyin_plain": "hai",
+      "initial": "h",
+      "final": "ai",
+      "alt_pinyin": [],
+      "stroke_count": 9,
+      "radical_main": "子",
+      "components": "子 + 亥",
+      "freq_rank": 125,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "niño",
+      "game_ready": true,
+      "word_ids": [
+        "w085"
+      ]
+    },
+    {
+      "id": "c126",
+      "char": "叔",
+      "pinyin_tone": "shū",
+      "pinyin_plain": "shu",
+      "initial": "sh",
+      "final": "u",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "又",
+      "components": "上 + 小 + 又",
+      "freq_rank": 126,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "tío",
+      "game_ready": true,
+      "word_ids": [
+        "w086"
+      ]
+    },
+    {
+      "id": "c127",
+      "char": "阿",
+      "pinyin_tone": "ā",
+      "pinyin_plain": "a",
+      "initial": "",
+      "final": "a",
+      "alt_pinyin": [
+        "ē"
+      ],
+      "stroke_count": 7,
+      "radical_main": "阝",
+      "components": "阝 + 可",
+      "freq_rank": 127,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "prefijo de parentesco",
+      "game_ready": true,
+      "word_ids": [
+        "w087"
+      ]
+    },
+    {
+      "id": "c128",
+      "char": "姨",
+      "pinyin_tone": "yí",
+      "pinyin_plain": "yi",
+      "initial": "y",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 9,
+      "radical_main": "女",
+      "components": "女 + 夷",
+      "freq_rank": 128,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "tía",
+      "game_ready": true,
+      "word_ids": [
+        "w087"
+      ]
+    },
+    {
+      "id": "c129",
+      "char": "父",
+      "pinyin_tone": "fù",
+      "pinyin_plain": "fu",
+      "initial": "f",
+      "final": "u",
+      "alt_pinyin": [
+        "fǔ"
+      ],
+      "stroke_count": 4,
+      "radical_main": "父",
+      "components": "八 + 乂",
+      "freq_rank": 129,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "padre",
+      "game_ready": true,
+      "word_ids": [
+        "w088"
+      ]
+    },
+    {
+      "id": "c130",
+      "char": "母",
+      "pinyin_tone": "mǔ",
+      "pinyin_plain": "mu",
+      "initial": "m",
+      "final": "u",
+      "alt_pinyin": [],
+      "stroke_count": 5,
+      "radical_main": "母",
+      "components": "母",
+      "freq_rank": 130,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "madre",
+      "game_ready": true,
+      "word_ids": [
+        "w088"
+      ]
+    },
+    {
+      "id": "c131",
+      "char": "宝",
+      "pinyin_tone": "bǎo",
+      "pinyin_plain": "bao",
+      "initial": "b",
+      "final": "ao",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "宀",
+      "components": "宀 + 玉",
+      "freq_rank": 131,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "tesoro",
+      "game_ready": true,
+      "word_ids": [
+        "w089"
+      ]
+    },
+    {
+      "id": "c132",
+      "char": "先",
+      "pinyin_tone": "xiān",
+      "pinyin_plain": "xian",
+      "initial": "x",
+      "final": "ian",
+      "alt_pinyin": [],
+      "stroke_count": 6,
+      "radical_main": "儿",
+      "components": "土 + 儿",
+      "freq_rank": 132,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "primero",
+      "game_ready": true,
+      "word_ids": [
+        "w090"
+      ]
+    },
+    {
+      "id": "c133",
+      "char": "生",
+      "pinyin_tone": "shēng",
+      "pinyin_plain": "sheng",
+      "initial": "sh",
+      "final": "eng",
+      "alt_pinyin": [],
+      "stroke_count": 5,
+      "radical_main": "生",
+      "components": "一 + 土",
+      "freq_rank": 133,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "nacer / vida",
+      "game_ready": true,
+      "word_ids": [
+        "w090",
+        "w104",
+        "w142"
+      ]
+    },
+    {
+      "id": "c134",
+      "char": "朋",
+      "pinyin_tone": "péng",
+      "pinyin_plain": "peng",
+      "initial": "p",
+      "final": "eng",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "月",
+      "components": "月",
+      "freq_rank": 134,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "amigo",
+      "game_ready": true,
+      "word_ids": [
+        "w091",
+        "w266"
+      ]
+    },
+    {
+      "id": "c135",
+      "char": "友",
+      "pinyin_tone": "yǒu",
+      "pinyin_plain": "you",
+      "initial": "y",
+      "final": "ou",
+      "alt_pinyin": [],
+      "stroke_count": 4,
+      "radical_main": "又",
+      "components": "又",
+      "freq_rank": 135,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "amigo",
+      "game_ready": true,
+      "word_ids": [
+        "w091",
+        "w266"
+      ]
+    },
+    {
+      "id": "c136",
+      "char": "笔",
+      "pinyin_tone": "bǐ",
+      "pinyin_plain": "bi",
+      "initial": "b",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 10,
+      "radical_main": "⺮",
+      "components": "⺮ + 毛",
+      "freq_rank": 136,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "bolígrafo",
+      "game_ready": true,
+      "word_ids": [
+        "w093",
+        "w095"
+      ]
+    },
+    {
+      "id": "c137",
+      "char": "本",
+      "pinyin_tone": "běn",
+      "pinyin_plain": "ben",
+      "initial": "b",
+      "final": "en",
+      "alt_pinyin": [],
+      "stroke_count": 5,
+      "radical_main": "木",
+      "components": "木 + 一",
+      "freq_rank": 137,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "libro / origen",
+      "game_ready": true,
+      "word_ids": [
+        "w094"
+      ]
+    },
+    {
+      "id": "c138",
+      "char": "铅",
+      "pinyin_tone": "qiān",
+      "pinyin_plain": "qian",
+      "initial": "q",
+      "final": "ian",
+      "alt_pinyin": [
+        "yán"
+      ],
+      "stroke_count": 10,
+      "radical_main": "钅",
+      "components": "钅 + 几 + 口",
+      "freq_rank": 138,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "plomo",
+      "game_ready": true,
+      "word_ids": [
+        "w095"
+      ]
+    },
+    {
+      "id": "c139",
+      "char": "橡",
+      "pinyin_tone": "xiàng",
+      "pinyin_plain": "xiang",
+      "initial": "x",
+      "final": "iang",
+      "alt_pinyin": [],
+      "stroke_count": 15,
+      "radical_main": "木",
+      "components": "木 + 象",
+      "freq_rank": 139,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "roble / goma",
+      "game_ready": true,
+      "word_ids": [
+        "w096"
+      ]
+    },
+    {
+      "id": "c140",
+      "char": "皮",
+      "pinyin_tone": "pí",
+      "pinyin_plain": "pi",
+      "initial": "p",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 5,
+      "radical_main": "皮",
+      "components": "攴",
+      "freq_rank": 140,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "piel",
+      "game_ready": true,
+      "word_ids": [
+        "w096"
+      ]
+    },
+    {
+      "id": "c141",
+      "char": "尺",
+      "pinyin_tone": "chǐ",
+      "pinyin_plain": "chi",
+      "initial": "ch",
+      "final": "i",
+      "alt_pinyin": [
+        "chě"
+      ],
+      "stroke_count": 4,
+      "radical_main": "尸",
+      "components": "尸 + 乚",
+      "freq_rank": 141,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "regla",
+      "game_ready": true,
+      "word_ids": [
+        "w097"
+      ]
+    },
+    {
+      "id": "c142",
+      "char": "包",
+      "pinyin_tone": "bāo",
+      "pinyin_plain": "bao",
+      "initial": "b",
+      "final": "ao",
+      "alt_pinyin": [],
+      "stroke_count": 5,
+      "radical_main": "勹",
+      "components": "勹 + 巳",
+      "freq_rank": 142,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "bolsa",
+      "game_ready": true,
+      "word_ids": [
+        "w098",
+        "w184",
+        "w204"
+      ]
+    },
+    {
+      "id": "c143",
+      "char": "桌",
+      "pinyin_tone": "zhuō",
+      "pinyin_plain": "zhuo",
+      "initial": "zh",
+      "final": "uo",
+      "alt_pinyin": [],
+      "stroke_count": 10,
+      "radical_main": "木",
+      "components": "卓 + 木",
+      "freq_rank": 143,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "mesa",
+      "game_ready": true,
+      "word_ids": [
+        "w099"
+      ]
+    },
+    {
+      "id": "c144",
+      "char": "椅",
+      "pinyin_tone": "yǐ",
+      "pinyin_plain": "yi",
+      "initial": "y",
+      "final": "i",
+      "alt_pinyin": [
+        "yī"
+      ],
+      "stroke_count": 12,
+      "radical_main": "木",
+      "components": "木 + 奇",
+      "freq_rank": 144,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "silla",
+      "game_ready": true,
+      "word_ids": [
+        "w100"
+      ]
+    },
+    {
+      "id": "c145",
+      "char": "纸",
+      "pinyin_tone": "zhǐ",
+      "pinyin_plain": "zhi",
+      "initial": "zh",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 7,
+      "radical_main": "纟",
+      "components": "纟 + 氏",
+      "freq_rank": 145,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "papel",
+      "game_ready": true,
+      "word_ids": [
+        "w101"
+      ]
+    },
+    {
+      "id": "c146",
+      "char": "校",
+      "pinyin_tone": "xiào",
+      "pinyin_plain": "xiao",
+      "initial": "x",
+      "final": "iao",
+      "alt_pinyin": [
+        "jiào"
+      ],
+      "stroke_count": 10,
+      "radical_main": "木",
+      "components": "木 + 交",
+      "freq_rank": 146,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "escuela",
+      "game_ready": true,
+      "word_ids": [
+        "w102",
+        "w268"
+      ]
+    },
+    {
+      "id": "c147",
+      "char": "师",
+      "pinyin_tone": "shī",
+      "pinyin_plain": "shi",
+      "initial": "sh",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 6,
+      "radical_main": "巾",
+      "components": "刂 + 帀",
+      "freq_rank": 147,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "maestro",
+      "game_ready": true,
+      "word_ids": [
+        "w103"
+      ]
+    },
+    {
+      "id": "c148",
+      "char": "课",
+      "pinyin_tone": "kè",
+      "pinyin_plain": "ke",
+      "initial": "k",
+      "final": "e",
+      "alt_pinyin": [],
+      "stroke_count": 10,
+      "radical_main": "讠",
+      "components": "讠 + 果",
+      "freq_rank": 148,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "clase",
+      "game_ready": true,
+      "word_ids": [
+        "w105"
+      ]
+    },
+    {
+      "id": "c149",
+      "char": "业",
+      "pinyin_tone": "yè",
+      "pinyin_plain": "ye",
+      "initial": "y",
+      "final": "e",
+      "alt_pinyin": [],
+      "stroke_count": 5,
+      "radical_main": "一",
+      "components": "一",
+      "freq_rank": 149,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "oficio / deberes",
+      "game_ready": true,
+      "word_ids": [
+        "w106"
+      ]
+    },
+    {
+      "id": "c150",
+      "char": "汉",
+      "pinyin_tone": "hàn",
+      "pinyin_plain": "han",
+      "initial": "h",
+      "final": "an",
+      "alt_pinyin": [],
+      "stroke_count": 5,
+      "radical_main": "氵",
+      "components": "氵 + 又",
+      "freq_rank": 150,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "han",
+      "game_ready": true,
+      "word_ids": [
+        "w107"
+      ]
+    },
+    {
+      "id": "c151",
+      "char": "字",
+      "pinyin_tone": "zì",
+      "pinyin_plain": "zi",
+      "initial": "z",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 6,
+      "radical_main": "子",
+      "components": "宀 + 子",
+      "freq_rank": 151,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "carácter",
+      "game_ready": true,
+      "word_ids": [
+        "w107"
+      ]
+    },
+    {
+      "id": "c152",
+      "char": "电",
+      "pinyin_tone": "diàn",
+      "pinyin_plain": "dian",
+      "initial": "d",
+      "final": "ian",
+      "alt_pinyin": [],
+      "stroke_count": 5,
+      "radical_main": "曰",
+      "components": "曰 + 乚",
+      "freq_rank": 152,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "electricidad",
+      "game_ready": true,
+      "word_ids": [
+        "w108",
+        "w300"
+      ]
+    },
+    {
+      "id": "c153",
+      "char": "脑",
+      "pinyin_tone": "nǎo",
+      "pinyin_plain": "nao",
+      "initial": "n",
+      "final": "ao",
+      "alt_pinyin": [],
+      "stroke_count": 10,
+      "radical_main": "⺼",
+      "components": "⺼ + 亠 + 凶",
+      "freq_rank": 153,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "cerebro",
+      "game_ready": true,
+      "word_ids": [
+        "w108"
+      ]
+    },
+    {
+      "id": "c154",
+      "char": "一",
+      "pinyin_tone": "yī",
+      "pinyin_plain": "yi",
+      "initial": "y",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 1,
+      "radical_main": "一",
+      "components": "一",
+      "freq_rank": 154,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "uno",
+      "game_ready": true,
+      "word_ids": [
+        "w109",
+        "w270"
+      ]
+    },
+    {
+      "id": "c155",
+      "char": "二",
+      "pinyin_tone": "èr",
+      "pinyin_plain": "er",
+      "initial": "",
+      "final": "er",
+      "alt_pinyin": [],
+      "stroke_count": 2,
+      "radical_main": "二",
+      "components": "一",
+      "freq_rank": 155,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "dos",
+      "game_ready": true,
+      "word_ids": [
+        "w110",
+        "w271"
+      ]
+    },
+    {
+      "id": "c156",
+      "char": "三",
+      "pinyin_tone": "sān",
+      "pinyin_plain": "san",
+      "initial": "s",
+      "final": "an",
+      "alt_pinyin": [],
+      "stroke_count": 3,
+      "radical_main": "一",
+      "components": "一 + 二",
+      "freq_rank": 156,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "tres",
+      "game_ready": true,
+      "word_ids": [
+        "w111",
+        "w272"
+      ]
+    },
+    {
+      "id": "c157",
+      "char": "四",
+      "pinyin_tone": "sì",
+      "pinyin_plain": "si",
+      "initial": "s",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 5,
+      "radical_main": "囗",
+      "components": "囗 + 儿",
+      "freq_rank": 157,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "cuatro",
+      "game_ready": true,
+      "word_ids": [
+        "w112",
+        "w273"
+      ]
+    },
+    {
+      "id": "c158",
+      "char": "五",
+      "pinyin_tone": "wǔ",
+      "pinyin_plain": "wu",
+      "initial": "w",
+      "final": "u",
+      "alt_pinyin": [],
+      "stroke_count": 4,
+      "radical_main": "二",
+      "components": "二",
+      "freq_rank": 158,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "cinco",
+      "game_ready": true,
+      "word_ids": [
+        "w113",
+        "w274"
+      ]
+    },
+    {
+      "id": "c159",
+      "char": "六",
+      "pinyin_tone": "liù",
+      "pinyin_plain": "liu",
+      "initial": "l",
+      "final": "iu",
+      "alt_pinyin": [
+        "lù"
+      ],
+      "stroke_count": 4,
+      "radical_main": "八",
+      "components": "亠 + 八",
+      "freq_rank": 159,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "seis",
+      "game_ready": true,
+      "word_ids": [
+        "w114",
+        "w275"
+      ]
+    },
+    {
+      "id": "c160",
+      "char": "七",
+      "pinyin_tone": "qī",
+      "pinyin_plain": "qi",
+      "initial": "q",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 2,
+      "radical_main": "一",
+      "components": "一 + 乚",
+      "freq_rank": 160,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "siete",
+      "game_ready": true,
+      "word_ids": [
+        "w115"
+      ]
+    },
+    {
+      "id": "c161",
+      "char": "八",
+      "pinyin_tone": "bā",
+      "pinyin_plain": "ba",
+      "initial": "b",
+      "final": "a",
+      "alt_pinyin": [],
+      "stroke_count": 2,
+      "radical_main": "八",
+      "components": "八",
+      "freq_rank": 161,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "ocho",
+      "game_ready": true,
+      "word_ids": [
+        "w116"
+      ]
+    },
+    {
+      "id": "c162",
+      "char": "九",
+      "pinyin_tone": "jiǔ",
+      "pinyin_plain": "jiu",
+      "initial": "j",
+      "final": "iu",
+      "alt_pinyin": [],
+      "stroke_count": 2,
+      "radical_main": "乙",
+      "components": "丿 + 乙",
+      "freq_rank": 162,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "nueve",
+      "game_ready": true,
+      "word_ids": [
+        "w117"
+      ]
+    },
+    {
+      "id": "c163",
+      "char": "十",
+      "pinyin_tone": "shí",
+      "pinyin_plain": "shi",
+      "initial": "sh",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 2,
+      "radical_main": "十",
+      "components": "一 + 丨",
+      "freq_rank": 163,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "diez",
+      "game_ready": true,
+      "word_ids": [
+        "w118"
+      ]
+    },
+    {
+      "id": "c164",
+      "char": "百",
+      "pinyin_tone": "bǎi",
+      "pinyin_plain": "bai",
+      "initial": "b",
+      "final": "ai",
+      "alt_pinyin": [],
+      "stroke_count": 6,
+      "radical_main": "白",
+      "components": "一 + 白",
+      "freq_rank": 164,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "cien",
+      "game_ready": true,
+      "word_ids": [
+        "w119"
+      ]
+    },
+    {
+      "id": "c165",
+      "char": "千",
+      "pinyin_tone": "qiān",
+      "pinyin_plain": "qian",
+      "initial": "q",
+      "final": "ian",
+      "alt_pinyin": [],
+      "stroke_count": 3,
+      "radical_main": "十",
+      "components": "丿 + 十",
+      "freq_rank": 165,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "mil",
+      "game_ready": true,
+      "word_ids": [
+        "w120"
+      ]
+    },
+    {
+      "id": "c166",
+      "char": "万",
+      "pinyin_tone": "wàn",
+      "pinyin_plain": "wan",
+      "initial": "w",
+      "final": "an",
+      "alt_pinyin": [
+        "mò"
+      ],
+      "stroke_count": 3,
+      "radical_main": "一",
+      "components": "一",
+      "freq_rank": 166,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "diez mil",
+      "game_ready": true,
+      "word_ids": [
+        "w121"
+      ]
+    },
+    {
+      "id": "c167",
+      "char": "零",
+      "pinyin_tone": "líng",
+      "pinyin_plain": "ling",
+      "initial": "l",
+      "final": "ing",
+      "alt_pinyin": [],
+      "stroke_count": 13,
+      "radical_main": "雨",
+      "components": "雨 + 令",
+      "freq_rank": 167,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "cero",
+      "game_ready": true,
+      "word_ids": [
+        "w122"
+      ]
+    },
+    {
+      "id": "c168",
+      "char": "两",
+      "pinyin_tone": "liǎng",
+      "pinyin_plain": "liang",
+      "initial": "l",
+      "final": "iang",
+      "alt_pinyin": [],
+      "stroke_count": 7,
+      "radical_main": "一",
+      "components": "一 + 冂 + 从",
+      "freq_rank": 168,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "dos",
+      "game_ready": true,
+      "word_ids": [
+        "w123"
+      ]
+    },
+    {
+      "id": "c169",
+      "char": "今",
+      "pinyin_tone": "jīn",
+      "pinyin_plain": "jin",
+      "initial": "j",
+      "final": "in",
+      "alt_pinyin": [],
+      "stroke_count": 4,
+      "radical_main": "人",
+      "components": "人",
+      "freq_rank": 169,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "ahora / hoy",
+      "game_ready": true,
+      "word_ids": [
+        "w124",
+        "w269"
+      ]
+    },
+    {
+      "id": "c170",
+      "char": "天",
+      "pinyin_tone": "tiān",
+      "pinyin_plain": "tian",
+      "initial": "t",
+      "final": "ian",
+      "alt_pinyin": [],
+      "stroke_count": 4,
+      "radical_main": "大",
+      "components": "一 + 大",
+      "freq_rank": 170,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "cielo / día",
+      "game_ready": true,
+      "word_ids": [
+        "w124",
+        "w125",
+        "w126",
+        "w205",
+        "w218",
+        "w221",
+        "w222",
+        "w223",
+        "w224",
+        "w230",
+        "w276",
+        "w283",
+        "w284"
+      ]
+    },
+    {
+      "id": "c171",
+      "char": "明",
+      "pinyin_tone": "míng",
+      "pinyin_plain": "ming",
+      "initial": "m",
+      "final": "ing",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "日",
+      "components": "日 + 月",
+      "freq_rank": 171,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "brillante / mañana",
+      "game_ready": true,
+      "word_ids": [
+        "w125"
+      ]
+    },
+    {
+      "id": "c172",
+      "char": "昨",
+      "pinyin_tone": "zuó",
+      "pinyin_plain": "zuo",
+      "initial": "z",
+      "final": "uo",
+      "alt_pinyin": [],
+      "stroke_count": 9,
+      "radical_main": "日",
+      "components": "日 + 乍",
+      "freq_rank": 172,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "ayer",
+      "game_ready": true,
+      "word_ids": [
+        "w126"
+      ]
+    },
+    {
+      "id": "c173",
+      "char": "早",
+      "pinyin_tone": "zǎo",
+      "pinyin_plain": "zao",
+      "initial": "z",
+      "final": "ao",
+      "alt_pinyin": [],
+      "stroke_count": 6,
+      "radical_main": "日",
+      "components": "日 + 十",
+      "freq_rank": 173,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "temprano",
+      "game_ready": true,
+      "word_ids": [
+        "w127",
+        "w196"
+      ]
+    },
+    {
+      "id": "c174",
+      "char": "晚",
+      "pinyin_tone": "wǎn",
+      "pinyin_plain": "wan",
+      "initial": "w",
+      "final": "an",
+      "alt_pinyin": [],
+      "stroke_count": 11,
+      "radical_main": "日",
+      "components": "日 + 免",
+      "freq_rank": 174,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "tarde",
+      "game_ready": true,
+      "word_ids": [
+        "w128",
+        "w198"
+      ]
+    },
+    {
+      "id": "c175",
+      "char": "午",
+      "pinyin_tone": "wǔ",
+      "pinyin_plain": "wu",
+      "initial": "w",
+      "final": "u",
+      "alt_pinyin": [],
+      "stroke_count": 4,
+      "radical_main": "十",
+      "components": "丿 + 干",
+      "freq_rank": 175,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "mediodía",
+      "game_ready": true,
+      "word_ids": [
+        "w129",
+        "w140",
+        "w141",
+        "w197"
+      ]
+    },
+    {
+      "id": "c176",
+      "char": "现",
+      "pinyin_tone": "xiàn",
+      "pinyin_plain": "xian",
+      "initial": "x",
+      "final": "ian",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "王",
+      "components": "王 + 见",
+      "freq_rank": 176,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "aparecer / ahora",
+      "game_ready": true,
+      "word_ids": [
+        "w130"
+      ]
+    },
+    {
+      "id": "c177",
+      "char": "时",
+      "pinyin_tone": "shí",
+      "pinyin_plain": "shi",
+      "initial": "sh",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 7,
+      "radical_main": "日",
+      "components": "日 + 寸",
+      "freq_rank": 177,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "tiempo",
+      "game_ready": true,
+      "word_ids": [
+        "w131",
+        "w136"
+      ]
+    },
+    {
+      "id": "c178",
+      "char": "候",
+      "pinyin_tone": "hòu",
+      "pinyin_plain": "hou",
+      "initial": "h",
+      "final": "ou",
+      "alt_pinyin": [],
+      "stroke_count": 10,
+      "radical_main": "亻",
+      "components": "亻 + 矦",
+      "freq_rank": 178,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "esperar / momento",
+      "game_ready": true,
+      "word_ids": [
+        "w131"
+      ]
+    },
+    {
+      "id": "c179",
+      "char": "年",
+      "pinyin_tone": "nián",
+      "pinyin_plain": "nian",
+      "initial": "n",
+      "final": "ian",
+      "alt_pinyin": [],
+      "stroke_count": 6,
+      "radical_main": "干",
+      "components": "干",
+      "freq_rank": 179,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "año",
+      "game_ready": true,
+      "word_ids": [
+        "w132",
+        "w269"
+      ]
+    },
+    {
+      "id": "c180",
+      "char": "月",
+      "pinyin_tone": "yuè",
+      "pinyin_plain": "yue",
+      "initial": "y",
+      "final": "ue",
+      "alt_pinyin": [],
+      "stroke_count": 4,
+      "radical_main": "月",
+      "components": "冂 + 二",
+      "freq_rank": 180,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "luna / mes",
+      "game_ready": true,
+      "word_ids": [
+        "w133",
+        "w207"
+      ]
+    },
+    {
+      "id": "c181",
+      "char": "日",
+      "pinyin_tone": "rì",
+      "pinyin_plain": "ri",
+      "initial": "r",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 4,
+      "radical_main": "日",
+      "components": "口 + 一",
+      "freq_rank": 181,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "sol / día",
+      "game_ready": true,
+      "word_ids": [
+        "w134",
+        "w142"
+      ]
+    },
+    {
+      "id": "c182",
+      "char": "星",
+      "pinyin_tone": "xīng",
+      "pinyin_plain": "xing",
+      "initial": "x",
+      "final": "ing",
+      "alt_pinyin": [],
+      "stroke_count": 9,
+      "radical_main": "日",
+      "components": "日 + 生",
+      "freq_rank": 182,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "estrella",
+      "game_ready": true,
+      "word_ids": [
+        "w135",
+        "w208",
+        "w270",
+        "w271",
+        "w272",
+        "w273",
+        "w274",
+        "w275",
+        "w276"
+      ]
+    },
+    {
+      "id": "c183",
+      "char": "期",
+      "pinyin_tone": "qī",
+      "pinyin_plain": "qi",
+      "initial": "q",
+      "final": "i",
+      "alt_pinyin": [
+        "jī"
+      ],
+      "stroke_count": 12,
+      "radical_main": "月",
+      "components": "其 + 月",
+      "freq_rank": 183,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "periodo",
+      "game_ready": true,
+      "word_ids": [
+        "w135",
+        "w270",
+        "w271",
+        "w272",
+        "w273",
+        "w274",
+        "w275",
+        "w276"
+      ]
+    },
+    {
+      "id": "c184",
+      "char": "小",
+      "pinyin_tone": "xiǎo",
+      "pinyin_plain": "xiao",
+      "initial": "x",
+      "final": "iao",
+      "alt_pinyin": [],
+      "stroke_count": 3,
+      "radical_main": "小",
+      "components": "亅 + 八",
+      "freq_rank": 184,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "pequeño",
+      "game_ready": true,
+      "word_ids": [
+        "w136",
+        "w156",
+        "w262",
+        "w263",
+        "w281",
+        "w297"
+      ]
+    },
+    {
+      "id": "c185",
+      "char": "分",
+      "pinyin_tone": "fēn",
+      "pinyin_plain": "fen",
+      "initial": "f",
+      "final": "en",
+      "alt_pinyin": [
+        "fèn"
+      ],
+      "stroke_count": 4,
+      "radical_main": "刀",
+      "components": "八 + 刀",
+      "freq_rank": 185,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "dividir / minuto",
+      "game_ready": true,
+      "word_ids": [
+        "w137"
+      ]
+    },
+    {
+      "id": "c186",
+      "char": "钟",
+      "pinyin_tone": "zhōng",
+      "pinyin_plain": "zhong",
+      "initial": "zh",
+      "final": "ong",
+      "alt_pinyin": [],
+      "stroke_count": 9,
+      "radical_main": "钅",
+      "components": "钅 + 中",
+      "freq_rank": 186,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "reloj",
+      "game_ready": true,
+      "word_ids": [
+        "w137"
+      ]
+    },
+    {
+      "id": "c187",
+      "char": "点",
+      "pinyin_tone": "diǎn",
+      "pinyin_plain": "dian",
+      "initial": "d",
+      "final": "ian",
+      "alt_pinyin": [],
+      "stroke_count": 9,
+      "radical_main": "灬",
+      "components": "占 + 灬",
+      "freq_rank": 187,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "punto",
+      "game_ready": true,
+      "word_ids": [
+        "w138"
+      ]
+    },
+    {
+      "id": "c188",
+      "char": "半",
+      "pinyin_tone": "bàn",
+      "pinyin_plain": "ban",
+      "initial": "b",
+      "final": "an",
+      "alt_pinyin": [],
+      "stroke_count": 5,
+      "radical_main": "十",
+      "components": "丷 + 牛",
+      "freq_rank": 188,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "mitad",
+      "game_ready": true,
+      "word_ids": [
+        "w139"
+      ]
+    },
+    {
+      "id": "c189",
+      "char": "周",
+      "pinyin_tone": "zhōu",
+      "pinyin_plain": "zhou",
+      "initial": "zh",
+      "final": "ou",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "口",
+      "components": "冂 + 土 + 口",
+      "freq_rank": 189,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "semana",
+      "game_ready": true,
+      "word_ids": [
+        "w143"
+      ]
+    },
+    {
+      "id": "c190",
+      "char": "末",
+      "pinyin_tone": "mò",
+      "pinyin_plain": "mo",
+      "initial": "m",
+      "final": "o",
+      "alt_pinyin": [],
+      "stroke_count": 5,
+      "radical_main": "木",
+      "components": "木 + 一",
+      "freq_rank": 190,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "end",
+      "game_ready": true,
+      "word_ids": [
+        "w143"
+      ]
+    },
+    {
+      "id": "c191",
+      "char": "红",
+      "pinyin_tone": "hóng",
+      "pinyin_plain": "hong",
+      "initial": "h",
+      "final": "ong",
+      "alt_pinyin": [
+        "gōng"
+      ],
+      "stroke_count": 6,
+      "radical_main": "纟",
+      "components": "纟 + 工",
+      "freq_rank": 191,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "rojo",
+      "game_ready": true,
+      "word_ids": [
+        "w144",
+        "w159"
+      ]
+    },
+    {
+      "id": "c192",
+      "char": "黄",
+      "pinyin_tone": "huáng",
+      "pinyin_plain": "huang",
+      "initial": "h",
+      "final": "uang",
+      "alt_pinyin": [],
+      "stroke_count": 11,
+      "radical_main": "黄",
+      "components": "由 + 八",
+      "freq_rank": 192,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "amarillo",
+      "game_ready": true,
+      "word_ids": [
+        "w145",
+        "w160"
+      ]
+    },
+    {
+      "id": "c193",
+      "char": "蓝",
+      "pinyin_tone": "lán",
+      "pinyin_plain": "lan",
+      "initial": "l",
+      "final": "an",
+      "alt_pinyin": [],
+      "stroke_count": 14,
+      "radical_main": "艹",
+      "components": "艹 + 监",
+      "freq_rank": 193,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "azul",
+      "game_ready": true,
+      "word_ids": [
+        "w146",
+        "w161",
+        "w245"
+      ]
+    },
+    {
+      "id": "c194",
+      "char": "绿",
+      "pinyin_tone": "lǜ",
+      "pinyin_plain": "lü",
+      "initial": "l",
+      "final": "ü",
+      "alt_pinyin": [
+        "lù"
+      ],
+      "stroke_count": 11,
+      "radical_main": "纟",
+      "components": "纟 + 录",
+      "freq_rank": 194,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "verde",
+      "game_ready": true,
+      "word_ids": [
+        "w147",
+        "w162"
+      ]
+    },
+    {
+      "id": "c195",
+      "char": "白",
+      "pinyin_tone": "bái",
+      "pinyin_plain": "bai",
+      "initial": "b",
+      "final": "ai",
+      "alt_pinyin": [],
+      "stroke_count": 5,
+      "radical_main": "白",
+      "components": "日",
+      "freq_rank": 195,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "blanco",
+      "game_ready": true,
+      "word_ids": [
+        "w148",
+        "w163",
+        "w283"
+      ]
+    },
+    {
+      "id": "c196",
+      "char": "黑",
+      "pinyin_tone": "hēi",
+      "pinyin_plain": "hei",
+      "initial": "h",
+      "final": "ei",
+      "alt_pinyin": [],
+      "stroke_count": 12,
+      "radical_main": "黑",
+      "components": "灬",
+      "freq_rank": 196,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "negro",
+      "game_ready": true,
+      "word_ids": [
+        "w149",
+        "w164"
+      ]
+    },
+    {
+      "id": "c197",
+      "char": "颜",
+      "pinyin_tone": "yán",
+      "pinyin_plain": "yan",
+      "initial": "y",
+      "final": "an",
+      "alt_pinyin": [],
+      "stroke_count": 15,
+      "radical_main": "页",
+      "components": "彦 + 页",
+      "freq_rank": 197,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "color",
+      "game_ready": true,
+      "word_ids": [
+        "w150"
+      ]
+    },
+    {
+      "id": "c198",
+      "char": "色",
+      "pinyin_tone": "sè",
+      "pinyin_plain": "se",
+      "initial": "s",
+      "final": "e",
+      "alt_pinyin": [
+        "shǎi"
+      ],
+      "stroke_count": 6,
+      "radical_main": "色",
+      "components": "⺈ + 巴",
+      "freq_rank": 198,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "color",
+      "game_ready": true,
+      "word_ids": [
+        "w150",
+        "w159",
+        "w160",
+        "w161",
+        "w162",
+        "w163",
+        "w164",
+        "w277"
+      ]
+    },
+    {
+      "id": "c199",
+      "char": "圆",
+      "pinyin_tone": "yuán",
+      "pinyin_plain": "yuan",
+      "initial": "y",
+      "final": "uan",
+      "alt_pinyin": [],
+      "stroke_count": 10,
+      "radical_main": "囗",
+      "components": "囗 + 员",
+      "freq_rank": 199,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "redondo",
+      "game_ready": true,
+      "word_ids": [
+        "w151"
+      ]
+    },
+    {
+      "id": "c200",
+      "char": "方",
+      "pinyin_tone": "fāng",
+      "pinyin_plain": "fang",
+      "initial": "f",
+      "final": "ang",
+      "alt_pinyin": [],
+      "stroke_count": 4,
+      "radical_main": "方",
+      "components": "亠",
+      "freq_rank": 200,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "dirección / cuadrado",
+      "game_ready": true,
+      "word_ids": [
+        "w152"
+      ]
+    },
+    {
+      "id": "c201",
+      "char": "长",
+      "pinyin_tone": "cháng",
+      "pinyin_plain": "chang",
+      "initial": "ch",
+      "final": "ang",
+      "alt_pinyin": [
+        "zhǎng"
+      ],
+      "stroke_count": 4,
+      "radical_main": "长",
+      "components": "一",
+      "freq_rank": 201,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "largo / jefe",
+      "game_ready": true,
+      "word_ids": [
+        "w153",
+        "w268"
+      ]
+    },
+    {
+      "id": "c202",
+      "char": "短",
+      "pinyin_tone": "duǎn",
+      "pinyin_plain": "duan",
+      "initial": "d",
+      "final": "uan",
+      "alt_pinyin": [],
+      "stroke_count": 12,
+      "radical_main": "矢",
+      "components": "矢 + 豆",
+      "freq_rank": 202,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "corto",
+      "game_ready": true,
+      "word_ids": [
+        "w154"
+      ]
+    },
+    {
+      "id": "c203",
+      "char": "高",
+      "pinyin_tone": "gāo",
+      "pinyin_plain": "gao",
+      "initial": "g",
+      "final": "ao",
+      "alt_pinyin": [],
+      "stroke_count": 10,
+      "radical_main": "高",
+      "components": "亠 + 口 + 冋",
+      "freq_rank": 203,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "alto",
+      "game_ready": true,
+      "word_ids": [
+        "w157"
+      ]
+    },
+    {
+      "id": "c204",
+      "char": "矮",
+      "pinyin_tone": "ǎi",
+      "pinyin_plain": "ai",
+      "initial": "",
+      "final": "ai",
+      "alt_pinyin": [],
+      "stroke_count": 13,
+      "radical_main": "矢",
+      "components": "矢 + 委",
+      "freq_rank": 204,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "bajo",
+      "game_ready": true,
+      "word_ids": [
+        "w158"
+      ]
+    },
+    {
+      "id": "c205",
+      "char": "头",
+      "pinyin_tone": "tóu",
+      "pinyin_plain": "tou",
+      "initial": "t",
+      "final": "ou",
+      "alt_pinyin": [
+        "tou"
+      ],
+      "stroke_count": 5,
+      "radical_main": "大",
+      "components": "⺀ + 大",
+      "freq_rank": 205,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "cabeza",
+      "game_ready": true,
+      "word_ids": [
+        "w165",
+        "w174",
+        "w279"
+      ]
+    },
+    {
+      "id": "c206",
+      "char": "眼",
+      "pinyin_tone": "yǎn",
+      "pinyin_plain": "yan",
+      "initial": "y",
+      "final": "an",
+      "alt_pinyin": [],
+      "stroke_count": 11,
+      "radical_main": "目",
+      "components": "目 + 艮",
+      "freq_rank": 206,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "ojo",
+      "game_ready": true,
+      "word_ids": [
+        "w166",
+        "w249"
+      ]
+    },
+    {
+      "id": "c207",
+      "char": "睛",
+      "pinyin_tone": "jīng",
+      "pinyin_plain": "jing",
+      "initial": "j",
+      "final": "ing",
+      "alt_pinyin": [],
+      "stroke_count": 13,
+      "radical_main": "目",
+      "components": "目 + 青",
+      "freq_rank": 207,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "pupila",
+      "game_ready": true,
+      "word_ids": [
+        "w166"
+      ]
+    },
+    {
+      "id": "c208",
+      "char": "耳",
+      "pinyin_tone": "ěr",
+      "pinyin_plain": "er",
+      "initial": "",
+      "final": "er",
+      "alt_pinyin": [],
+      "stroke_count": 6,
+      "radical_main": "耳",
+      "components": "二",
+      "freq_rank": 208,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "oreja",
+      "game_ready": true,
+      "word_ids": [
+        "w167"
+      ]
+    },
+    {
+      "id": "c209",
+      "char": "朵",
+      "pinyin_tone": "duǒ",
+      "pinyin_plain": "duo",
+      "initial": "d",
+      "final": "uo",
+      "alt_pinyin": [],
+      "stroke_count": 6,
+      "radical_main": "木",
+      "components": "几 + 木",
+      "freq_rank": 209,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "clasificador de flores",
+      "game_ready": true,
+      "word_ids": [
+        "w167"
+      ]
+    },
+    {
+      "id": "c210",
+      "char": "鼻",
+      "pinyin_tone": "bí",
+      "pinyin_plain": "bi",
+      "initial": "b",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 14,
+      "radical_main": "鼻",
+      "components": "自 + 畀",
+      "freq_rank": 210,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "nariz",
+      "game_ready": true,
+      "word_ids": [
+        "w168"
+      ]
+    },
+    {
+      "id": "c211",
+      "char": "嘴",
+      "pinyin_tone": "zuǐ",
+      "pinyin_plain": "zui",
+      "initial": "z",
+      "final": "ui",
+      "alt_pinyin": [],
+      "stroke_count": 16,
+      "radical_main": "口",
+      "components": "口 + 觜",
+      "freq_rank": 211,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "boca",
+      "game_ready": true,
+      "word_ids": [
+        "w169"
+      ]
+    },
+    {
+      "id": "c212",
+      "char": "口",
+      "pinyin_tone": "kǒu",
+      "pinyin_plain": "kou",
+      "initial": "k",
+      "final": "ou",
+      "alt_pinyin": [],
+      "stroke_count": 3,
+      "radical_main": "口",
+      "components": "冂 + 一",
+      "freq_rank": 212,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "boca",
+      "game_ready": true,
+      "word_ids": [
+        "w170",
+        "w285",
+        "w286"
+      ]
+    },
+    {
+      "id": "c213",
+      "char": "脚",
+      "pinyin_tone": "jiǎo",
+      "pinyin_plain": "jiao",
+      "initial": "j",
+      "final": "iao",
+      "alt_pinyin": [
+        "jué"
+      ],
+      "stroke_count": 11,
+      "radical_main": "⺼",
+      "components": "⺼ + 却",
+      "freq_rank": 213,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "pie",
+      "game_ready": true,
+      "word_ids": [
+        "w172"
+      ]
+    },
+    {
+      "id": "c214",
+      "char": "脸",
+      "pinyin_tone": "liǎn",
+      "pinyin_plain": "lian",
+      "initial": "l",
+      "final": "ian",
+      "alt_pinyin": [],
+      "stroke_count": 11,
+      "radical_main": "⺼",
+      "components": "⺼ + 佥",
+      "freq_rank": 214,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "cara",
+      "game_ready": true,
+      "word_ids": [
+        "w173"
+      ]
+    },
+    {
+      "id": "c215",
+      "char": "发",
+      "pinyin_tone": "fā",
+      "pinyin_plain": "fa",
+      "initial": "f",
+      "final": "a",
+      "alt_pinyin": [
+        "fà"
+      ],
+      "stroke_count": 5,
+      "radical_main": "又",
+      "components": "又",
+      "freq_rank": 215,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "pelo / enviar",
+      "game_ready": true,
+      "word_ids": [
+        "w174"
+      ]
+    },
+    {
+      "id": "c216",
+      "char": "牙",
+      "pinyin_tone": "yá",
+      "pinyin_plain": "ya",
+      "initial": "y",
+      "final": "a",
+      "alt_pinyin": [],
+      "stroke_count": 4,
+      "radical_main": "牙",
+      "components": "牙",
+      "freq_rank": 216,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "diente",
+      "game_ready": true,
+      "word_ids": [
+        "w175"
+      ]
+    },
+    {
+      "id": "c217",
+      "char": "齿",
+      "pinyin_tone": "chǐ",
+      "pinyin_plain": "chi",
+      "initial": "ch",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "齿",
+      "components": "止 + 凵 + 人",
+      "freq_rank": 217,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "diente",
+      "game_ready": true,
+      "word_ids": [
+        "w175"
+      ]
+    },
+    {
+      "id": "c218",
+      "char": "身",
+      "pinyin_tone": "shēn",
+      "pinyin_plain": "shen",
+      "initial": "sh",
+      "final": "en",
+      "alt_pinyin": [],
+      "stroke_count": 7,
+      "radical_main": "身",
+      "components": "身",
+      "freq_rank": 218,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "cuerpo",
+      "game_ready": true,
+      "word_ids": [
+        "w176"
+      ]
+    },
+    {
+      "id": "c219",
+      "char": "体",
+      "pinyin_tone": "tǐ",
+      "pinyin_plain": "ti",
+      "initial": "t",
+      "final": "i",
+      "alt_pinyin": [
+        "tī"
+      ],
+      "stroke_count": 7,
+      "radical_main": "亻",
+      "components": "亻 + 本",
+      "freq_rank": 219,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "cuerpo",
+      "game_ready": true,
+      "word_ids": [
+        "w176"
+      ]
+    },
+    {
+      "id": "c220",
+      "char": "心",
+      "pinyin_tone": "xīn",
+      "pinyin_plain": "xin",
+      "initial": "x",
+      "final": "in",
+      "alt_pinyin": [],
+      "stroke_count": 4,
+      "radical_main": "心",
+      "components": "心",
+      "freq_rank": 220,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "corazón",
+      "game_ready": true,
+      "word_ids": [
+        "w177"
+      ]
+    },
+    {
+      "id": "c221",
+      "char": "腿",
+      "pinyin_tone": "tuǐ",
+      "pinyin_plain": "tui",
+      "initial": "t",
+      "final": "ui",
+      "alt_pinyin": [],
+      "stroke_count": 13,
+      "radical_main": "⺼",
+      "components": "⺼ + 退",
+      "freq_rank": 221,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "pierna",
+      "game_ready": true,
+      "word_ids": [
+        "w178"
+      ]
+    },
+    {
+      "id": "c222",
+      "char": "肚",
+      "pinyin_tone": "dù",
+      "pinyin_plain": "du",
+      "initial": "d",
+      "final": "u",
+      "alt_pinyin": [
+        "dǔ"
+      ],
+      "stroke_count": 7,
+      "radical_main": "⺼",
+      "components": "⺼ + 土",
+      "freq_rank": 222,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "barriga",
+      "game_ready": true,
+      "word_ids": [
+        "w179"
+      ]
+    },
+    {
+      "id": "c223",
+      "char": "指",
+      "pinyin_tone": "zhǐ",
+      "pinyin_plain": "zhi",
+      "initial": "zh",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 9,
+      "radical_main": "扌",
+      "components": "扌 + 旨",
+      "freq_rank": 223,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "dedo / señalar",
+      "game_ready": true,
+      "word_ids": [
+        "w180"
+      ]
+    },
+    {
+      "id": "c224",
+      "char": "背",
+      "pinyin_tone": "bèi",
+      "pinyin_plain": "bei",
+      "initial": "b",
+      "final": "ei",
+      "alt_pinyin": [
+        "bēi"
+      ],
+      "stroke_count": 9,
+      "radical_main": "⺼",
+      "components": "北 + ⺼",
+      "freq_rank": 224,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "espalda",
+      "game_ready": true,
+      "word_ids": [
+        "w181"
+      ]
+    },
+    {
+      "id": "c225",
+      "char": "米",
+      "pinyin_tone": "mǐ",
+      "pinyin_plain": "mi",
+      "initial": "m",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 6,
+      "radical_main": "米",
+      "components": "丷 + 木",
+      "freq_rank": 225,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "arroz",
+      "game_ready": true,
+      "word_ids": [
+        "w182",
+        "w278"
+      ]
+    },
+    {
+      "id": "c226",
+      "char": "面",
+      "pinyin_tone": "miàn",
+      "pinyin_plain": "mian",
+      "initial": "m",
+      "final": "ian",
+      "alt_pinyin": [],
+      "stroke_count": 9,
+      "radical_main": "面",
+      "components": "面",
+      "freq_rank": 226,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "fideo / cara",
+      "game_ready": true,
+      "word_ids": [
+        "w183",
+        "w184"
+      ]
+    },
+    {
+      "id": "c227",
+      "char": "条",
+      "pinyin_tone": "tiáo",
+      "pinyin_plain": "tiao",
+      "initial": "t",
+      "final": "iao",
+      "alt_pinyin": [
+        "tiāo"
+      ],
+      "stroke_count": 7,
+      "radical_main": "木",
+      "components": "夂 + 木",
+      "freq_rank": 227,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "tira",
+      "game_ready": true,
+      "word_ids": [
+        "w183"
+      ]
+    },
+    {
+      "id": "c228",
+      "char": "饺",
+      "pinyin_tone": "jiǎo",
+      "pinyin_plain": "jiao",
+      "initial": "j",
+      "final": "iao",
+      "alt_pinyin": [],
+      "stroke_count": 9,
+      "radical_main": "饣",
+      "components": "饣 + 交",
+      "freq_rank": 228,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "empanadilla",
+      "game_ready": true,
+      "word_ids": [
+        "w185"
+      ]
+    },
+    {
+      "id": "c229",
+      "char": "蛋",
+      "pinyin_tone": "dàn",
+      "pinyin_plain": "dan",
+      "initial": "d",
+      "final": "an",
+      "alt_pinyin": [],
+      "stroke_count": 11,
+      "radical_main": "虫",
+      "components": "疋 + 虫",
+      "freq_rank": 229,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "huevo",
+      "game_ready": true,
+      "word_ids": [
+        "w186",
+        "w261"
+      ]
+    },
+    {
+      "id": "c230",
+      "char": "茶",
+      "pinyin_tone": "chá",
+      "pinyin_plain": "cha",
+      "initial": "ch",
+      "final": "a",
+      "alt_pinyin": [],
+      "stroke_count": 10,
+      "radical_main": "艹",
+      "components": "艹 + 人 + 木",
+      "freq_rank": 230,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "té",
+      "game_ready": true,
+      "word_ids": [
+        "w189"
+      ]
+    },
+    {
+      "id": "c231",
+      "char": "菜",
+      "pinyin_tone": "cài",
+      "pinyin_plain": "cai",
+      "initial": "c",
+      "final": "ai",
+      "alt_pinyin": [],
+      "stroke_count": 12,
+      "radical_main": "艹",
+      "components": "艹 + 采",
+      "freq_rank": 231,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "verdura",
+      "game_ready": true,
+      "word_ids": [
+        "w190"
+      ]
+    },
+    {
+      "id": "c232",
+      "char": "肉",
+      "pinyin_tone": "ròu",
+      "pinyin_plain": "rou",
+      "initial": "r",
+      "final": "ou",
+      "alt_pinyin": [],
+      "stroke_count": 6,
+      "radical_main": "肉",
+      "components": "冂 + 仌",
+      "freq_rank": 232,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "carne",
+      "game_ready": true,
+      "word_ids": [
+        "w191",
+        "w292",
+        "w293",
+        "w294",
+        "w295",
+        "w296"
+      ]
+    },
+    {
+      "id": "c233",
+      "char": "汤",
+      "pinyin_tone": "tāng",
+      "pinyin_plain": "tang",
+      "initial": "t",
+      "final": "ang",
+      "alt_pinyin": [
+        "shāng"
+      ],
+      "stroke_count": 6,
+      "radical_main": "氵",
+      "components": "氵 + 昜",
+      "freq_rank": 233,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "sopa",
+      "game_ready": true,
+      "word_ids": [
+        "w192"
+      ]
+    },
+    {
+      "id": "c234",
+      "char": "糖",
+      "pinyin_tone": "táng",
+      "pinyin_plain": "tang",
+      "initial": "t",
+      "final": "ang",
+      "alt_pinyin": [],
+      "stroke_count": 16,
+      "radical_main": "米",
+      "components": "米 + 唐",
+      "freq_rank": 234,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "azúcar",
+      "game_ready": true,
+      "word_ids": [
+        "w193"
+      ]
+    },
+    {
+      "id": "c235",
+      "char": "盐",
+      "pinyin_tone": "yán",
+      "pinyin_plain": "yan",
+      "initial": "y",
+      "final": "an",
+      "alt_pinyin": [],
+      "stroke_count": 10,
+      "radical_main": "皿",
+      "components": "圤 + 皿",
+      "freq_rank": 235,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "sal",
+      "game_ready": true,
+      "word_ids": [
+        "w194"
+      ]
+    },
+    {
+      "id": "c236",
+      "char": "油",
+      "pinyin_tone": "yóu",
+      "pinyin_plain": "you",
+      "initial": "y",
+      "final": "ou",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "氵",
+      "components": "氵 + 由",
+      "freq_rank": 236,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "aceite",
+      "game_ready": true,
+      "word_ids": [
+        "w195"
+      ]
+    },
+    {
+      "id": "c237",
+      "char": "饿",
+      "pinyin_tone": "è",
+      "pinyin_plain": "e",
+      "initial": "",
+      "final": "e",
+      "alt_pinyin": [],
+      "stroke_count": 10,
+      "radical_main": "饣",
+      "components": "饣 + 我",
+      "freq_rank": 237,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "hambriento",
+      "game_ready": true,
+      "word_ids": [
+        "w200"
+      ]
+    },
+    {
+      "id": "c238",
+      "char": "渴",
+      "pinyin_tone": "kě",
+      "pinyin_plain": "ke",
+      "initial": "k",
+      "final": "e",
+      "alt_pinyin": [],
+      "stroke_count": 12,
+      "radical_main": "氵",
+      "components": "氵 + 曷",
+      "freq_rank": 238,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "sediento",
+      "game_ready": true,
+      "word_ids": [
+        "w201"
+      ]
+    },
+    {
+      "id": "c239",
+      "char": "杯",
+      "pinyin_tone": "bēi",
+      "pinyin_plain": "bei",
+      "initial": "b",
+      "final": "ei",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "木",
+      "components": "木 + 不",
+      "freq_rank": 239,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "vaso",
+      "game_ready": true,
+      "word_ids": [
+        "w202"
+      ]
+    },
+    {
+      "id": "c240",
+      "char": "碗",
+      "pinyin_tone": "wǎn",
+      "pinyin_plain": "wan",
+      "initial": "w",
+      "final": "an",
+      "alt_pinyin": [],
+      "stroke_count": 13,
+      "radical_main": "石",
+      "components": "石 + 宛",
+      "freq_rank": 240,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "cuenco",
+      "game_ready": true,
+      "word_ids": [
+        "w203",
+        "w278"
+      ]
+    },
+    {
+      "id": "c241",
+      "char": "太",
+      "pinyin_tone": "tài",
+      "pinyin_plain": "tai",
+      "initial": "t",
+      "final": "ai",
+      "alt_pinyin": [],
+      "stroke_count": 4,
+      "radical_main": "大",
+      "components": "大 + 丶",
+      "freq_rank": 241,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "sol / demasiado",
+      "game_ready": true,
+      "word_ids": [
+        "w206",
+        "w265"
+      ]
+    },
+    {
+      "id": "c242",
+      "char": "阳",
+      "pinyin_tone": "yáng",
+      "pinyin_plain": "yang",
+      "initial": "y",
+      "final": "ang",
+      "alt_pinyin": [],
+      "stroke_count": 6,
+      "radical_main": "阝",
+      "components": "阝 + 日",
+      "freq_rank": 242,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "sol / yang",
+      "game_ready": true,
+      "word_ids": [
+        "w206"
+      ]
+    },
+    {
+      "id": "c243",
+      "char": "亮",
+      "pinyin_tone": "liàng",
+      "pinyin_plain": "liang",
+      "initial": "l",
+      "final": "iang",
+      "alt_pinyin": [],
+      "stroke_count": 9,
+      "radical_main": "亠",
+      "components": "亠 + 口 + 冖 + 几",
+      "freq_rank": 243,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "brillante",
+      "game_ready": true,
+      "word_ids": [
+        "w207"
+      ]
+    },
+    {
+      "id": "c244",
+      "char": "云",
+      "pinyin_tone": "yún",
+      "pinyin_plain": "yun",
+      "initial": "y",
+      "final": "un",
+      "alt_pinyin": [],
+      "stroke_count": 4,
+      "radical_main": "二",
+      "components": "二 + 厶",
+      "freq_rank": 244,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "nube",
+      "game_ready": true,
+      "word_ids": [
+        "w209"
+      ]
+    },
+    {
+      "id": "c245",
+      "char": "雨",
+      "pinyin_tone": "yǔ",
+      "pinyin_plain": "yu",
+      "initial": "y",
+      "final": "u",
+      "alt_pinyin": [
+        "yù"
+      ],
+      "stroke_count": 8,
+      "radical_main": "雨",
+      "components": "帀",
+      "freq_rank": 245,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "lluvia",
+      "game_ready": true,
+      "word_ids": [
+        "w210",
+        "w225",
+        "w290"
+      ]
+    },
+    {
+      "id": "c246",
+      "char": "雪",
+      "pinyin_tone": "xuě",
+      "pinyin_plain": "xue",
+      "initial": "x",
+      "final": "üe",
+      "alt_pinyin": [],
+      "stroke_count": 11,
+      "radical_main": "雨",
+      "components": "雨 + 彐",
+      "freq_rank": 246,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "nieve",
+      "game_ready": true,
+      "word_ids": [
+        "w211",
+        "w226",
+        "w291"
+      ]
+    },
+    {
+      "id": "c247",
+      "char": "风",
+      "pinyin_tone": "fēng",
+      "pinyin_plain": "feng",
+      "initial": "f",
+      "final": "eng",
+      "alt_pinyin": [
+        "fěng"
+      ],
+      "stroke_count": 4,
+      "radical_main": "风",
+      "components": "几 + 乂",
+      "freq_rank": 247,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "viento",
+      "game_ready": true,
+      "word_ids": [
+        "w212"
+      ]
+    },
+    {
+      "id": "c248",
+      "char": "山",
+      "pinyin_tone": "shān",
+      "pinyin_plain": "shan",
+      "initial": "sh",
+      "final": "an",
+      "alt_pinyin": [],
+      "stroke_count": 3,
+      "radical_main": "山",
+      "components": "凵 + 丨",
+      "freq_rank": 248,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "montaña",
+      "game_ready": true,
+      "word_ids": [
+        "w213",
+        "w287",
+        "w288"
+      ]
+    },
+    {
+      "id": "c249",
+      "char": "河",
+      "pinyin_tone": "hé",
+      "pinyin_plain": "he",
+      "initial": "h",
+      "final": "e",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "氵",
+      "components": "氵 + 可",
+      "freq_rank": 249,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "río",
+      "game_ready": true,
+      "word_ids": [
+        "w214",
+        "w289"
+      ]
+    },
+    {
+      "id": "c250",
+      "char": "花",
+      "pinyin_tone": "huā",
+      "pinyin_plain": "hua",
+      "initial": "h",
+      "final": "ua",
+      "alt_pinyin": [],
+      "stroke_count": 7,
+      "radical_main": "艹",
+      "components": "艹 + 化",
+      "freq_rank": 250,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "flor",
+      "game_ready": true,
+      "word_ids": [
+        "w215"
+      ]
+    },
+    {
+      "id": "c251",
+      "char": "树",
+      "pinyin_tone": "shù",
+      "pinyin_plain": "shu",
+      "initial": "sh",
+      "final": "u",
+      "alt_pinyin": [],
+      "stroke_count": 9,
+      "radical_main": "木",
+      "components": "木 + 对",
+      "freq_rank": 251,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "árbol",
+      "game_ready": true,
+      "word_ids": [
+        "w216"
+      ]
+    },
+    {
+      "id": "c252",
+      "char": "气",
+      "pinyin_tone": "qì",
+      "pinyin_plain": "qi",
+      "initial": "q",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 4,
+      "radical_main": "气",
+      "components": "亻",
+      "freq_rank": 252,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "aire",
+      "game_ready": true,
+      "word_ids": [
+        "w218"
+      ]
+    },
+    {
+      "id": "c253",
+      "char": "热",
+      "pinyin_tone": "rè",
+      "pinyin_plain": "re",
+      "initial": "r",
+      "final": "e",
+      "alt_pinyin": [],
+      "stroke_count": 10,
+      "radical_main": "灬",
+      "components": "执 + 灬",
+      "freq_rank": 253,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "caluroso",
+      "game_ready": true,
+      "word_ids": [
+        "w219"
+      ]
+    },
+    {
+      "id": "c254",
+      "char": "冷",
+      "pinyin_tone": "lěng",
+      "pinyin_plain": "leng",
+      "initial": "l",
+      "final": "eng",
+      "alt_pinyin": [],
+      "stroke_count": 7,
+      "radical_main": "冫",
+      "components": "冫 + 令",
+      "freq_rank": 254,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "frío",
+      "game_ready": true,
+      "word_ids": [
+        "w220"
+      ]
+    },
+    {
+      "id": "c255",
+      "char": "春",
+      "pinyin_tone": "chūn",
+      "pinyin_plain": "chun",
+      "initial": "ch",
+      "final": "un",
+      "alt_pinyin": [],
+      "stroke_count": 9,
+      "radical_main": "日",
+      "components": "日",
+      "freq_rank": 255,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "primavera",
+      "game_ready": true,
+      "word_ids": [
+        "w221"
+      ]
+    },
+    {
+      "id": "c256",
+      "char": "夏",
+      "pinyin_tone": "xià",
+      "pinyin_plain": "xia",
+      "initial": "x",
+      "final": "ia",
+      "alt_pinyin": [],
+      "stroke_count": 10,
+      "radical_main": "夊",
+      "components": "一 + 自 + 夂",
+      "freq_rank": 256,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "verano",
+      "game_ready": true,
+      "word_ids": [
+        "w222"
+      ]
+    },
+    {
+      "id": "c257",
+      "char": "秋",
+      "pinyin_tone": "qiū",
+      "pinyin_plain": "qiu",
+      "initial": "q",
+      "final": "iu",
+      "alt_pinyin": [],
+      "stroke_count": 9,
+      "radical_main": "禾",
+      "components": "禾 + 火",
+      "freq_rank": 257,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "otoño",
+      "game_ready": true,
+      "word_ids": [
+        "w223"
+      ]
+    },
+    {
+      "id": "c258",
+      "char": "冬",
+      "pinyin_tone": "dōng",
+      "pinyin_plain": "dong",
+      "initial": "d",
+      "final": "ong",
+      "alt_pinyin": [],
+      "stroke_count": 5,
+      "radical_main": "⺀",
+      "components": "夂 + ⺀",
+      "freq_rank": 258,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "invierno",
+      "game_ready": true,
+      "word_ids": [
+        "w224"
+      ]
+    },
+    {
+      "id": "c259",
+      "char": "海",
+      "pinyin_tone": "hǎi",
+      "pinyin_plain": "hai",
+      "initial": "h",
+      "final": "ai",
+      "alt_pinyin": [],
+      "stroke_count": 10,
+      "radical_main": "氵",
+      "components": "氵 + 每",
+      "freq_rank": 259,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "mar",
+      "game_ready": true,
+      "word_ids": [
+        "w227"
+      ]
+    },
+    {
+      "id": "c260",
+      "char": "火",
+      "pinyin_tone": "huǒ",
+      "pinyin_plain": "huo",
+      "initial": "h",
+      "final": "uo",
+      "alt_pinyin": [],
+      "stroke_count": 4,
+      "radical_main": "火",
+      "components": "丷 + 人",
+      "freq_rank": 260,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "fuego",
+      "game_ready": true,
+      "word_ids": [
+        "w228",
+        "w247",
+        "w287"
+      ]
+    },
+    {
+      "id": "c261",
+      "char": "土",
+      "pinyin_tone": "tǔ",
+      "pinyin_plain": "tu",
+      "initial": "t",
+      "final": "u",
+      "alt_pinyin": [],
+      "stroke_count": 3,
+      "radical_main": "土",
+      "components": "十 + 一",
+      "freq_rank": 261,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "tierra",
+      "game_ready": true,
+      "word_ids": [
+        "w229"
+      ]
+    },
+    {
+      "id": "c262",
+      "char": "晴",
+      "pinyin_tone": "qíng",
+      "pinyin_plain": "qing",
+      "initial": "q",
+      "final": "ing",
+      "alt_pinyin": [],
+      "stroke_count": 12,
+      "radical_main": "日",
+      "components": "日 + 青",
+      "freq_rank": 262,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "despejado",
+      "game_ready": true,
+      "word_ids": [
+        "w230"
+      ]
+    },
+    {
+      "id": "c263",
+      "char": "芒",
+      "pinyin_tone": "máng",
+      "pinyin_plain": "mang",
+      "initial": "m",
+      "final": "ang",
+      "alt_pinyin": [],
+      "stroke_count": 7,
+      "radical_main": "艹",
+      "components": "艹 + 亡",
+      "freq_rank": 263,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "mango (en 芒果)",
+      "game_ready": true,
+      "word_ids": [
+        "w231"
+      ]
+    },
+    {
+      "id": "c264",
+      "char": "菠",
+      "pinyin_tone": "bō",
+      "pinyin_plain": "bo",
+      "initial": "b",
+      "final": "o",
+      "alt_pinyin": [],
+      "stroke_count": 11,
+      "radical_main": "艹",
+      "components": "艹 + 波",
+      "freq_rank": 264,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "piña (en 菠萝)",
+      "game_ready": true,
+      "word_ids": [
+        "w232"
+      ]
+    },
+    {
+      "id": "c265",
+      "char": "萝",
+      "pinyin_tone": "luó",
+      "pinyin_plain": "luo",
+      "initial": "l",
+      "final": "uo",
+      "alt_pinyin": [],
+      "stroke_count": 11,
+      "radical_main": "艹",
+      "components": "艹 + 罗",
+      "freq_rank": 265,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "rábano / piña",
+      "game_ready": true,
+      "word_ids": [
+        "w232"
+      ]
+    },
+    {
+      "id": "c266",
+      "char": "柠",
+      "pinyin_tone": "níng",
+      "pinyin_plain": "ning",
+      "initial": "n",
+      "final": "ing",
+      "alt_pinyin": [],
+      "stroke_count": 9,
+      "radical_main": "木",
+      "components": "木 + 宁",
+      "freq_rank": 266,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "limón (en 柠檬)",
+      "game_ready": true,
+      "word_ids": [
+        "w233"
+      ]
+    },
+    {
+      "id": "c267",
+      "char": "檬",
+      "pinyin_tone": "méng",
+      "pinyin_plain": "meng",
+      "initial": "m",
+      "final": "eng",
+      "alt_pinyin": [],
+      "stroke_count": 17,
+      "radical_main": "木",
+      "components": "木 + 蒙",
+      "freq_rank": 267,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "limón (en 柠檬)",
+      "game_ready": true,
+      "word_ids": [
+        "w233"
+      ]
+    },
+    {
+      "id": "c268",
+      "char": "樱",
+      "pinyin_tone": "yīng",
+      "pinyin_plain": "ying",
+      "initial": "y",
+      "final": "ing",
+      "alt_pinyin": [],
+      "stroke_count": 15,
+      "radical_main": "木",
+      "components": "木 + 婴",
+      "freq_rank": 268,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "cerezo",
+      "game_ready": true,
+      "word_ids": [
+        "w234"
+      ]
+    },
+    {
+      "id": "c269",
+      "char": "橘",
+      "pinyin_tone": "jú",
+      "pinyin_plain": "ju",
+      "initial": "j",
+      "final": "ü",
+      "alt_pinyin": [],
+      "stroke_count": 16,
+      "radical_main": "木",
+      "components": "木 + 矞",
+      "freq_rank": 269,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "mandarina",
+      "game_ready": true,
+      "word_ids": [
+        "w235"
+      ]
+    },
+    {
+      "id": "c270",
+      "char": "柚",
+      "pinyin_tone": "yòu",
+      "pinyin_plain": "you",
+      "initial": "y",
+      "final": "ou",
+      "alt_pinyin": [
+        "yóu"
+      ],
+      "stroke_count": 9,
+      "radical_main": "木",
+      "components": "木 + 由",
+      "freq_rank": 270,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "pomelo",
+      "game_ready": true,
+      "word_ids": [
+        "w236"
+      ]
+    },
+    {
+      "id": "c271",
+      "char": "哈",
+      "pinyin_tone": "hā",
+      "pinyin_plain": "ha",
+      "initial": "h",
+      "final": "a",
+      "alt_pinyin": [
+        "hǎ",
+        "hà"
+      ],
+      "stroke_count": 9,
+      "radical_main": "口",
+      "components": "口 + 合",
+      "freq_rank": 271,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "reír / ha",
+      "game_ready": true,
+      "word_ids": [
+        "w237"
+      ]
+    },
+    {
+      "id": "c272",
+      "char": "密",
+      "pinyin_tone": "mì",
+      "pinyin_plain": "mi",
+      "initial": "m",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 11,
+      "radical_main": "宀",
+      "components": "宓 + 山",
+      "freq_rank": 272,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "denso / secreto",
+      "game_ready": true,
+      "word_ids": [
+        "w237"
+      ]
+    },
+    {
+      "id": "c273",
+      "char": "猕",
+      "pinyin_tone": "mí",
+      "pinyin_plain": "mi",
+      "initial": "m",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 11,
+      "radical_main": "犭",
+      "components": "犭 + 弥",
+      "freq_rank": 273,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "macaco (en 猕猴)",
+      "game_ready": true,
+      "word_ids": [
+        "w238"
+      ]
+    },
+    {
+      "id": "c274",
+      "char": "椰",
+      "pinyin_tone": "yē",
+      "pinyin_plain": "ye",
+      "initial": "y",
+      "final": "e",
+      "alt_pinyin": [],
+      "stroke_count": 12,
+      "radical_main": "木",
+      "components": "木 + 耶",
+      "freq_rank": 274,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "coco",
+      "game_ready": true,
+      "word_ids": [
+        "w239"
+      ]
+    },
+    {
+      "id": "c275",
+      "char": "枣",
+      "pinyin_tone": "zǎo",
+      "pinyin_plain": "zao",
+      "initial": "z",
+      "final": "ao",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "木",
+      "components": "朿 + ⺀",
+      "freq_rank": 275,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "azufaifa",
+      "game_ready": true,
+      "word_ids": [
+        "w240"
+      ]
+    },
+    {
+      "id": "c276",
+      "char": "石",
+      "pinyin_tone": "shí",
+      "pinyin_plain": "shi",
+      "initial": "sh",
+      "final": "i",
+      "alt_pinyin": [
+        "dàn"
+      ],
+      "stroke_count": 5,
+      "radical_main": "石",
+      "components": "厂 + 口",
+      "freq_rank": 276,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "piedra",
+      "game_ready": true,
+      "word_ids": [
+        "w241",
+        "w279"
+      ]
+    },
+    {
+      "id": "c277",
+      "char": "榴",
+      "pinyin_tone": "liú",
+      "pinyin_plain": "liu",
+      "initial": "l",
+      "final": "iu",
+      "alt_pinyin": [],
+      "stroke_count": 14,
+      "radical_main": "木",
+      "components": "木 + 留",
+      "freq_rank": 277,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "granado",
+      "game_ready": true,
+      "word_ids": [
+        "w241",
+        "w246"
+      ]
+    },
+    {
+      "id": "c278",
+      "char": "木",
+      "pinyin_tone": "mù",
+      "pinyin_plain": "mu",
+      "initial": "m",
+      "final": "u",
+      "alt_pinyin": [],
+      "stroke_count": 4,
+      "radical_main": "木",
+      "components": "十 + 八",
+      "freq_rank": 278,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "madera",
+      "game_ready": true,
+      "word_ids": [
+        "w242"
+      ]
+    },
+    {
+      "id": "c279",
+      "char": "李",
+      "pinyin_tone": "lǐ",
+      "pinyin_plain": "li",
+      "initial": "l",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 7,
+      "radical_main": "木",
+      "components": "木 + 子",
+      "freq_rank": 279,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "ciruelo",
+      "game_ready": true,
+      "word_ids": [
+        "w243"
+      ]
+    },
+    {
+      "id": "c280",
+      "char": "杏",
+      "pinyin_tone": "xìng",
+      "pinyin_plain": "xing",
+      "initial": "x",
+      "final": "ing",
+      "alt_pinyin": [],
+      "stroke_count": 7,
+      "radical_main": "木",
+      "components": "木 + 口",
+      "freq_rank": 280,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "albaricoque",
+      "game_ready": true,
+      "word_ids": [
+        "w244"
+      ]
+    },
+    {
+      "id": "c281",
+      "char": "莲",
+      "pinyin_tone": "lián",
+      "pinyin_plain": "lian",
+      "initial": "l",
+      "final": "ian",
+      "alt_pinyin": [],
+      "stroke_count": 10,
+      "radical_main": "艹",
+      "components": "艹 + 连",
+      "freq_rank": 281,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "loto",
+      "game_ready": true,
+      "word_ids": [
+        "w246"
+      ]
+    },
+    {
+      "id": "c282",
+      "char": "龙",
+      "pinyin_tone": "lóng",
+      "pinyin_plain": "long",
+      "initial": "l",
+      "final": "ong",
+      "alt_pinyin": [],
+      "stroke_count": 5,
+      "radical_main": "龙",
+      "components": "尤 + 丿",
+      "freq_rank": 282,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "dragón",
+      "game_ready": true,
+      "word_ids": [
+        "w247",
+        "w249"
+      ]
+    },
+    {
+      "id": "c283",
+      "char": "荔",
+      "pinyin_tone": "lì",
+      "pinyin_plain": "li",
+      "initial": "l",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 10,
+      "radical_main": "艹",
+      "components": "艹 + 劦",
+      "freq_rank": 283,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "lichi",
+      "game_ready": true,
+      "word_ids": [
+        "w248"
+      ]
+    },
+    {
+      "id": "c284",
+      "char": "枝",
+      "pinyin_tone": "zhī",
+      "pinyin_plain": "zhi",
+      "initial": "zh",
+      "final": "i",
+      "alt_pinyin": [
+        "qí"
+      ],
+      "stroke_count": 8,
+      "radical_main": "木",
+      "components": "木 + 支",
+      "freq_rank": 284,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "rama",
+      "game_ready": true,
+      "word_ids": [
+        "w248"
+      ]
+    },
+    {
+      "id": "c285",
+      "char": "柿",
+      "pinyin_tone": "shì",
+      "pinyin_plain": "shi",
+      "initial": "sh",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 9,
+      "radical_main": "木",
+      "components": "木 + 市",
+      "freq_rank": 285,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "caqui",
+      "game_ready": true,
+      "word_ids": [
+        "w250"
+      ]
+    },
+    {
+      "id": "c286",
+      "char": "甘",
+      "pinyin_tone": "gān",
+      "pinyin_plain": "gan",
+      "initial": "g",
+      "final": "an",
+      "alt_pinyin": [],
+      "stroke_count": 5,
+      "radical_main": "甘",
+      "components": "卄 + 二",
+      "freq_rank": 286,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "dulce",
+      "game_ready": true,
+      "word_ids": [
+        "w251"
+      ]
+    },
+    {
+      "id": "c287",
+      "char": "蔗",
+      "pinyin_tone": "zhè",
+      "pinyin_plain": "zhe",
+      "initial": "zh",
+      "final": "e",
+      "alt_pinyin": [],
+      "stroke_count": 14,
+      "radical_main": "艹",
+      "components": "艹 + 庶",
+      "freq_rank": 287,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "caña de azúcar",
+      "game_ready": true,
+      "word_ids": [
+        "w251"
+      ]
+    },
+    {
+      "id": "c288",
+      "char": "狮",
+      "pinyin_tone": "shī",
+      "pinyin_plain": "shi",
+      "initial": "sh",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 9,
+      "radical_main": "犭",
+      "components": "犭 + 师",
+      "freq_rank": 288,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "león",
+      "game_ready": true,
+      "word_ids": [
+        "w252"
+      ]
+    },
+    {
+      "id": "c289",
+      "char": "鼠",
+      "pinyin_tone": "shǔ",
+      "pinyin_plain": "shu",
+      "initial": "sh",
+      "final": "u",
+      "alt_pinyin": [],
+      "stroke_count": 13,
+      "radical_main": "鼠",
+      "components": "臼",
+      "freq_rank": 289,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "ratón",
+      "game_ready": true,
+      "word_ids": [
+        "w253"
+      ]
+    },
+    {
+      "id": "c290",
+      "char": "青",
+      "pinyin_tone": "qīng",
+      "pinyin_plain": "qing",
+      "initial": "q",
+      "final": "ing",
+      "alt_pinyin": [],
+      "stroke_count": 8,
+      "radical_main": "青",
+      "components": "龶 + 月",
+      "freq_rank": 290,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "verde / joven",
+      "game_ready": true,
+      "word_ids": [
+        "w254"
+      ]
+    },
+    {
+      "id": "c291",
+      "char": "蛙",
+      "pinyin_tone": "wā",
+      "pinyin_plain": "wa",
+      "initial": "w",
+      "final": "a",
+      "alt_pinyin": [],
+      "stroke_count": 12,
+      "radical_main": "虫",
+      "components": "虫 + 圭",
+      "freq_rank": 291,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "rana",
+      "game_ready": true,
+      "word_ids": [
+        "w254"
+      ]
+    },
+    {
+      "id": "c292",
+      "char": "蛇",
+      "pinyin_tone": "shé",
+      "pinyin_plain": "she",
+      "initial": "sh",
+      "final": "e",
+      "alt_pinyin": [
+        "yí"
+      ],
+      "stroke_count": 11,
+      "radical_main": "虫",
+      "components": "虫 + 它",
+      "freq_rank": 292,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "serpiente",
+      "game_ready": true,
+      "word_ids": [
+        "w255"
+      ]
+    },
+    {
+      "id": "c293",
+      "char": "乌",
+      "pinyin_tone": "wū",
+      "pinyin_plain": "wu",
+      "initial": "w",
+      "final": "u",
+      "alt_pinyin": [
+        "wù"
+      ],
+      "stroke_count": 4,
+      "radical_main": "丿",
+      "components": "丿",
+      "freq_rank": 293,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "negro / cuervo",
+      "game_ready": true,
+      "word_ids": [
+        "w256"
+      ]
+    },
+    {
+      "id": "c294",
+      "char": "龟",
+      "pinyin_tone": "guī",
+      "pinyin_plain": "gui",
+      "initial": "g",
+      "final": "ui",
+      "alt_pinyin": [
+        "jūn",
+        "qiū"
+      ],
+      "stroke_count": 7,
+      "radical_main": "龟",
+      "components": "⺈ + 电",
+      "freq_rank": 294,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "tortuga",
+      "game_ready": true,
+      "word_ids": [
+        "w256"
+      ]
+    },
+    {
+      "id": "c295",
+      "char": "蜜",
+      "pinyin_tone": "mì",
+      "pinyin_plain": "mi",
+      "initial": "m",
+      "final": "i",
+      "alt_pinyin": [],
+      "stroke_count": 14,
+      "radical_main": "虫",
+      "components": "宓 + 虫",
+      "freq_rank": 295,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "miel",
+      "game_ready": true,
+      "word_ids": [
+        "w257"
+      ]
+    },
+    {
+      "id": "c296",
+      "char": "蜂",
+      "pinyin_tone": "fēng",
+      "pinyin_plain": "feng",
+      "initial": "f",
+      "final": "eng",
+      "alt_pinyin": [],
+      "stroke_count": 13,
+      "radical_main": "虫",
+      "components": "虫 + 夆",
+      "freq_rank": 296,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "abeja",
+      "game_ready": true,
+      "word_ids": [
+        "w257"
+      ]
+    },
+    {
+      "id": "c297",
+      "char": "蝴",
+      "pinyin_tone": "hú",
+      "pinyin_plain": "hu",
+      "initial": "h",
+      "final": "u",
+      "alt_pinyin": [],
+      "stroke_count": 15,
+      "radical_main": "虫",
+      "components": "虫 + 胡",
+      "freq_rank": 297,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "mariposa (en 蝴蝶)",
+      "game_ready": true,
+      "word_ids": [
+        "w258"
+      ]
+    },
+    {
+      "id": "c298",
+      "char": "蝶",
+      "pinyin_tone": "dié",
+      "pinyin_plain": "die",
+      "initial": "d",
+      "final": "ie",
+      "alt_pinyin": [],
+      "stroke_count": 15,
+      "radical_main": "虫",
+      "components": "虫 + 枼",
+      "freq_rank": 298,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "mariposa",
+      "game_ready": true,
+      "word_ids": [
+        "w258"
+      ]
+    },
+    {
+      "id": "c299",
+      "char": "鹅",
+      "pinyin_tone": "é",
+      "pinyin_plain": "e",
+      "initial": "",
+      "final": "e",
+      "alt_pinyin": [],
+      "stroke_count": 12,
+      "radical_main": "鸟",
+      "components": "我 + 鸟",
+      "freq_rank": 299,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "ganso",
+      "game_ready": true,
+      "word_ids": [
+        "w259"
+      ]
+    },
+    {
+      "id": "c300",
+      "char": "什",
+      "pinyin_tone": "shén",
+      "pinyin_plain": "shen",
+      "initial": "sh",
+      "final": "en",
+      "alt_pinyin": [
+        "shí"
+      ],
+      "stroke_count": 4,
+      "radical_main": "亻",
+      "components": "亻 + 十",
+      "freq_rank": 300,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "qué (en 什么)",
+      "game_ready": true,
+      "word_ids": []
+    }
+  ]
+}
