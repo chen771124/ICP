@@ -18,6 +18,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "manzana",
+      "english": "apple",
       "game_ready": true
     },
     {
@@ -37,6 +38,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "plátano",
+      "english": "banana",
       "game_ready": true
     },
     {
@@ -56,6 +58,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "sandía",
+      "english": "watermelon",
       "game_ready": true
     },
     {
@@ -75,6 +78,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "uva",
+      "english": "grape",
       "game_ready": true
     },
     {
@@ -94,6 +98,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "fresa",
+      "english": "strawberry",
       "game_ready": true
     },
     {
@@ -113,6 +118,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "naranja",
+      "english": "orange",
       "game_ready": true
     },
     {
@@ -132,6 +138,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "melocotón",
+      "english": "peach",
       "game_ready": true
     },
     {
@@ -150,6 +157,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "pera",
+      "english": "pear",
       "game_ready": true
     },
     {
@@ -169,6 +177,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "fruta",
+      "english": "fruit",
       "game_ready": true
     },
     {
@@ -187,6 +196,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "gato",
+      "english": "cat",
       "game_ready": true
     },
     {
@@ -205,6 +215,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "perro",
+      "english": "dog",
       "game_ready": true
     },
     {
@@ -223,6 +234,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "pájaro",
+      "english": "bird",
       "game_ready": true
     },
     {
@@ -241,6 +253,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "pez",
+      "english": "fish",
       "game_ready": true
     },
     {
@@ -259,6 +272,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "caballo",
+      "english": "horse",
       "game_ready": true
     },
     {
@@ -277,6 +291,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "vaca",
+      "english": "cow",
       "game_ready": true
     },
     {
@@ -295,6 +310,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "oveja",
+      "english": "sheep",
       "game_ready": true
     },
     {
@@ -313,6 +329,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "cerdo",
+      "english": "pig",
       "game_ready": true
     },
     {
@@ -331,6 +348,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "gallina",
+      "english": "chicken",
       "game_ready": true
     },
     {
@@ -349,6 +367,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "pato",
+      "english": "duck",
       "game_ready": true
     },
     {
@@ -368,6 +387,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "conejo",
+      "english": "rabbit",
       "game_ready": true
     },
     {
@@ -387,6 +407,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "panda",
+      "english": "panda",
       "game_ready": true
     },
     {
@@ -406,6 +427,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "animal",
+      "english": "animal",
       "game_ready": true
     },
     {
@@ -425,6 +447,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "insecto",
+      "english": "insect",
       "game_ready": true
     },
     {
@@ -444,6 +467,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "tigre",
+      "english": "tiger",
       "game_ready": true
     },
     {
@@ -463,6 +487,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "elefante",
+      "english": "elephant",
       "game_ready": true
     },
     {
@@ -482,6 +507,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "mono",
+      "english": "monkey",
       "game_ready": true
     },
     {
@@ -500,6 +526,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "comer",
+      "english": "to eat",
       "game_ready": true
     },
     {
@@ -518,6 +545,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "beber",
+      "english": "to drink",
       "game_ready": true
     },
     {
@@ -536,6 +564,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "mirar",
+      "english": "to look",
       "game_ready": true
     },
     {
@@ -554,6 +583,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "escuchar",
+      "english": "to listen",
       "game_ready": true
     },
     {
@@ -572,6 +602,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "hablar",
+      "english": "to speak",
       "game_ready": true
     },
     {
@@ -590,6 +621,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "leer",
+      "english": "to read",
       "game_ready": true
     },
     {
@@ -608,6 +640,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "escribir",
+      "english": "to write",
       "game_ready": true
     },
     {
@@ -626,6 +659,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "caminar",
+      "english": "to walk",
       "game_ready": true
     },
     {
@@ -644,6 +678,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "correr",
+      "english": "to run",
       "game_ready": true
     },
     {
@@ -662,6 +697,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "saltar",
+      "english": "to jump",
       "game_ready": true
     },
     {
@@ -680,6 +716,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "sentarse",
+      "english": "to sit",
       "game_ready": true
     },
     {
@@ -698,6 +735,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "estar de pie",
+      "english": "to stand",
       "game_ready": true
     },
     {
@@ -716,6 +754,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "dormir",
+      "english": "to sleep",
       "game_ready": true
     },
     {
@@ -734,6 +773,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "comprar",
+      "english": "to buy",
       "game_ready": true
     },
     {
@@ -752,6 +792,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "vender",
+      "english": "to sell",
       "game_ready": true
     },
     {
@@ -770,6 +811,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "abrir",
+      "english": "to open",
       "game_ready": true
     },
     {
@@ -788,6 +830,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "cerrar",
+      "english": "to close",
       "game_ready": true
     },
     {
@@ -806,6 +849,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "venir",
+      "english": "to come",
       "game_ready": true
     },
     {
@@ -824,6 +868,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "ir",
+      "english": "to go",
       "game_ready": true
     },
     {
@@ -842,6 +887,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "volver",
+      "english": "to return",
       "game_ready": true
     },
     {
@@ -860,6 +906,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "hacer",
+      "english": "to do",
       "game_ready": true
     },
     {
@@ -878,6 +925,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "jugar",
+      "english": "to play",
       "game_ready": true
     },
     {
@@ -896,6 +944,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "estudiar",
+      "english": "to study",
       "game_ready": true
     },
     {
@@ -914,6 +963,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "lavar",
+      "english": "to wash",
       "game_ready": true
     },
     {
@@ -932,6 +982,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "ponerse",
+      "english": "to wear",
       "game_ready": true
     },
     {
@@ -950,6 +1001,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "tomar",
+      "english": "to take",
       "game_ready": true
     },
     {
@@ -968,6 +1020,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "dar",
+      "english": "to give",
       "game_ready": true
     },
     {
@@ -986,6 +1039,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "buscar",
+      "english": "to look for",
       "game_ready": true
     },
     {
@@ -1004,6 +1058,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "esperar",
+      "english": "to wait",
       "game_ready": true
     },
     {
@@ -1022,6 +1077,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "llamar",
+      "english": "to call",
       "game_ready": true
     },
     {
@@ -1041,6 +1097,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "levantarse",
+      "english": "to get up",
       "game_ready": true
     },
     {
@@ -1060,6 +1117,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "dormir",
+      "english": "to sleep",
       "game_ready": true
     },
     {
@@ -1079,6 +1137,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "comer",
+      "english": "to eat a meal",
       "game_ready": true
     },
     {
@@ -1098,6 +1157,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "beber agua",
+      "english": "to drink water",
       "game_ready": true
     },
     {
@@ -1117,6 +1177,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "lavarse las manos",
+      "english": "to wash hands",
       "game_ready": true
     },
     {
@@ -1136,6 +1197,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "volver a casa",
+      "english": "to go home",
       "game_ready": true
     },
     {
@@ -1155,6 +1217,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "ir a la escuela",
+      "english": "to go to school",
       "game_ready": true
     },
     {
@@ -1174,6 +1237,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "salir de clase",
+      "english": "to finish school",
       "game_ready": true
     },
     {
@@ -1193,6 +1257,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "abrir la puerta",
+      "english": "to open the door",
       "game_ready": true
     },
     {
@@ -1212,6 +1277,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "cerrar la puerta",
+      "english": "to close the door",
       "game_ready": true
     },
     {
@@ -1231,6 +1297,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "leer un libro",
+      "english": "to read a book",
       "game_ready": true
     },
     {
@@ -1250,6 +1317,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "hablar",
+      "english": "to talk",
       "game_ready": true
     },
     {
@@ -1269,6 +1337,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "caminar",
+      "english": "to walk",
       "game_ready": true
     },
     {
@@ -1288,6 +1357,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "correr",
+      "english": "to run",
       "game_ready": true
     },
     {
@@ -1307,6 +1377,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "estudiar",
+      "english": "to study",
       "game_ready": true
     },
     {
@@ -1326,6 +1397,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "trabajar",
+      "english": "to work",
       "game_ready": true
     },
     {
@@ -1345,6 +1417,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "descansar",
+      "english": "to rest",
       "game_ready": true
     },
     {
@@ -1364,6 +1437,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "papá",
+      "english": "dad",
       "game_ready": true
     },
     {
@@ -1383,6 +1457,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "mamá",
+      "english": "mom",
       "game_ready": true
     },
     {
@@ -1402,6 +1477,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "hermano mayor",
+      "english": "older brother",
       "game_ready": true
     },
     {
@@ -1421,6 +1497,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "hermana mayor",
+      "english": "older sister",
       "game_ready": true
     },
     {
@@ -1440,6 +1517,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "hermano menor",
+      "english": "younger brother",
       "game_ready": true
     },
     {
@@ -1459,6 +1537,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "hermana menor",
+      "english": "younger sister",
       "game_ready": true
     },
     {
@@ -1478,6 +1557,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "abuelo paterno",
+      "english": "paternal grandpa",
       "game_ready": true
     },
     {
@@ -1497,6 +1577,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "abuela paterna",
+      "english": "paternal grandma",
       "game_ready": true
     },
     {
@@ -1516,6 +1597,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "hijo",
+      "english": "son",
       "game_ready": true
     },
     {
@@ -1535,6 +1617,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "hija",
+      "english": "daughter",
       "game_ready": true
     },
     {
@@ -1554,6 +1637,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "familia",
+      "english": "family",
       "game_ready": true
     },
     {
@@ -1573,6 +1657,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "niño",
+      "english": "child",
       "game_ready": true
     },
     {
@@ -1592,6 +1677,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "tío",
+      "english": "uncle",
       "game_ready": true
     },
     {
@@ -1611,6 +1697,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "tía",
+      "english": "aunt",
       "game_ready": true
     },
     {
@@ -1630,6 +1717,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "padres",
+      "english": "parents",
       "game_ready": true
     },
     {
@@ -1649,6 +1737,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "bebé",
+      "english": "baby",
       "game_ready": true
     },
     {
@@ -1668,6 +1757,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "señor",
+      "english": "Mr. / husband",
       "game_ready": true
     },
     {
@@ -1687,6 +1777,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "amigo",
+      "english": "friend",
       "game_ready": true
     },
     {
@@ -1705,6 +1796,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "libro",
+      "english": "book",
       "game_ready": true
     },
     {
@@ -1723,6 +1815,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "bolígrafo",
+      "english": "pen",
       "game_ready": true
     },
     {
@@ -1742,6 +1835,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "cuaderno",
+      "english": "notebook",
       "game_ready": true
     },
     {
@@ -1761,6 +1855,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "lápiz",
+      "english": "pencil",
       "game_ready": true
     },
     {
@@ -1780,6 +1875,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "goma de borrar",
+      "english": "eraser",
       "game_ready": true
     },
     {
@@ -1799,6 +1895,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "regla",
+      "english": "ruler",
       "game_ready": true
     },
     {
@@ -1818,6 +1915,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "mochila",
+      "english": "schoolbag",
       "game_ready": true
     },
     {
@@ -1837,6 +1935,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "mesa",
+      "english": "table",
       "game_ready": true
     },
     {
@@ -1856,6 +1955,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "silla",
+      "english": "chair",
       "game_ready": true
     },
     {
@@ -1874,6 +1974,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "papel",
+      "english": "paper",
       "game_ready": true
     },
     {
@@ -1893,6 +1994,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "escuela",
+      "english": "school",
       "game_ready": true
     },
     {
@@ -1912,6 +2014,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "profesor",
+      "english": "teacher",
       "game_ready": true
     },
     {
@@ -1931,6 +2034,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "estudiante",
+      "english": "student",
       "game_ready": true
     },
     {
@@ -1949,6 +2053,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "clase",
+      "english": "class",
       "game_ready": true
     },
     {
@@ -1968,6 +2073,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "deberes",
+      "english": "homework",
       "game_ready": true
     },
     {
@@ -1987,6 +2093,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "carácter chino",
+      "english": "Chinese character",
       "game_ready": true
     },
     {
@@ -2006,6 +2113,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "ordenador",
+      "english": "computer",
       "game_ready": true
     },
     {
@@ -2024,6 +2132,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "uno",
+      "english": "one",
       "game_ready": true
     },
     {
@@ -2042,6 +2151,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "dos",
+      "english": "two",
       "game_ready": true
     },
     {
@@ -2060,6 +2170,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "tres",
+      "english": "three",
       "game_ready": true
     },
     {
@@ -2078,6 +2189,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "cuatro",
+      "english": "four",
       "game_ready": true
     },
     {
@@ -2096,6 +2208,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "cinco",
+      "english": "five",
       "game_ready": true
     },
     {
@@ -2114,6 +2227,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "seis",
+      "english": "six",
       "game_ready": true
     },
     {
@@ -2132,6 +2246,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "siete",
+      "english": "seven",
       "game_ready": true
     },
     {
@@ -2150,6 +2265,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "ocho",
+      "english": "eight",
       "game_ready": true
     },
     {
@@ -2168,6 +2284,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "nueve",
+      "english": "nine",
       "game_ready": true
     },
     {
@@ -2186,6 +2303,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "diez",
+      "english": "ten",
       "game_ready": true
     },
     {
@@ -2204,6 +2322,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "cien",
+      "english": "hundred",
       "game_ready": true
     },
     {
@@ -2222,6 +2341,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "mil",
+      "english": "thousand",
       "game_ready": true
     },
     {
@@ -2240,6 +2360,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "diez mil",
+      "english": "ten thousand",
       "game_ready": true
     },
     {
@@ -2258,6 +2379,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "cero",
+      "english": "zero",
       "game_ready": true
     },
     {
@@ -2276,6 +2398,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "dos",
+      "english": "two",
       "game_ready": true
     },
     {
@@ -2295,6 +2418,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "hoy",
+      "english": "today",
       "game_ready": true
     },
     {
@@ -2314,6 +2438,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "mañana",
+      "english": "tomorrow",
       "game_ready": true
     },
     {
@@ -2333,6 +2458,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "ayer",
+      "english": "yesterday",
       "game_ready": true
     },
     {
@@ -2352,6 +2478,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "por la mañana",
+      "english": "morning",
       "game_ready": true
     },
     {
@@ -2371,6 +2498,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "por la noche",
+      "english": "evening",
       "game_ready": true
     },
     {
@@ -2390,6 +2518,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "mediodía",
+      "english": "noon",
       "game_ready": true
     },
     {
@@ -2409,6 +2538,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "ahora",
+      "english": "now",
       "game_ready": true
     },
     {
@@ -2428,6 +2558,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "momento",
+      "english": "time / moment",
       "game_ready": true
     },
     {
@@ -2446,6 +2577,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "año",
+      "english": "year",
       "game_ready": true
     },
     {
@@ -2464,6 +2596,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "mes",
+      "english": "month",
       "game_ready": true
     },
     {
@@ -2482,6 +2615,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "día",
+      "english": "day",
       "game_ready": true
     },
     {
@@ -2501,6 +2635,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "semana",
+      "english": "week",
       "game_ready": true
     },
     {
@@ -2520,6 +2655,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "hora",
+      "english": "hour",
       "game_ready": true
     },
     {
@@ -2539,6 +2675,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "minuto",
+      "english": "minute",
       "game_ready": true
     },
     {
@@ -2557,6 +2694,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "en punto",
+      "english": "o'clock",
       "game_ready": true
     },
     {
@@ -2575,6 +2713,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "mitad",
+      "english": "half",
       "game_ready": true
     },
     {
@@ -2594,6 +2733,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "mañana",
+      "english": "morning",
       "game_ready": true
     },
     {
@@ -2613,6 +2753,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "tarde",
+      "english": "afternoon",
       "game_ready": true
     },
     {
@@ -2632,6 +2773,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "cumpleaños",
+      "english": "birthday",
       "game_ready": true
     },
     {
@@ -2651,6 +2793,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "fin de semana",
+      "english": "weekend",
       "game_ready": true
     },
     {
@@ -2669,6 +2812,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "rojo",
+      "english": "red",
       "game_ready": true
     },
     {
@@ -2687,6 +2831,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "amarillo",
+      "english": "yellow",
       "game_ready": true
     },
     {
@@ -2705,6 +2850,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "azul",
+      "english": "blue",
       "game_ready": true
     },
     {
@@ -2723,6 +2869,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "verde",
+      "english": "green",
       "game_ready": true
     },
     {
@@ -2741,6 +2888,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "blanco",
+      "english": "white",
       "game_ready": true
     },
     {
@@ -2759,6 +2907,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "negro",
+      "english": "black",
       "game_ready": true
     },
     {
@@ -2778,6 +2927,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "color",
+      "english": "color",
       "game_ready": true
     },
     {
@@ -2796,6 +2946,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "redondo",
+      "english": "round",
       "game_ready": true
     },
     {
@@ -2814,6 +2965,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "cuadrado",
+      "english": "square",
       "game_ready": true
     },
     {
@@ -2832,6 +2984,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "largo",
+      "english": "long",
       "game_ready": true
     },
     {
@@ -2850,6 +3003,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "corto",
+      "english": "short",
       "game_ready": true
     },
     {
@@ -2868,6 +3022,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "grande",
+      "english": "big",
       "game_ready": true
     },
     {
@@ -2886,6 +3041,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "pequeño",
+      "english": "small",
       "game_ready": true
     },
     {
@@ -2904,6 +3060,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "alto",
+      "english": "tall",
       "game_ready": true
     },
     {
@@ -2922,6 +3079,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "bajo",
+      "english": "short",
       "game_ready": true
     },
     {
@@ -2941,6 +3099,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "rojo",
+      "english": "red",
       "game_ready": true
     },
     {
@@ -2960,6 +3119,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "amarillo",
+      "english": "yellow",
       "game_ready": true
     },
     {
@@ -2979,6 +3139,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "azul",
+      "english": "blue",
       "game_ready": true
     },
     {
@@ -2998,6 +3159,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "verde",
+      "english": "green",
       "game_ready": true
     },
     {
@@ -3017,6 +3179,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "blanco",
+      "english": "white",
       "game_ready": true
     },
     {
@@ -3036,6 +3199,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "negro",
+      "english": "black",
       "game_ready": true
     },
     {
@@ -3054,6 +3218,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "cabeza",
+      "english": "head",
       "game_ready": true
     },
     {
@@ -3073,6 +3238,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "ojo",
+      "english": "eye",
       "game_ready": true
     },
     {
@@ -3092,6 +3258,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "oreja",
+      "english": "ear",
       "game_ready": true
     },
     {
@@ -3111,6 +3278,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "nariz",
+      "english": "nose",
       "game_ready": true
     },
     {
@@ -3129,6 +3297,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "boca",
+      "english": "mouth",
       "game_ready": true
     },
     {
@@ -3147,6 +3316,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "boca",
+      "english": "mouth",
       "game_ready": true
     },
     {
@@ -3165,6 +3335,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "mano",
+      "english": "hand",
       "game_ready": true
     },
     {
@@ -3183,6 +3354,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "pie",
+      "english": "foot",
       "game_ready": true
     },
     {
@@ -3201,6 +3373,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "cara",
+      "english": "face",
       "game_ready": true
     },
     {
@@ -3220,6 +3393,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "pelo",
+      "english": "hair",
       "game_ready": true
     },
     {
@@ -3239,6 +3413,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "diente",
+      "english": "tooth",
       "game_ready": true
     },
     {
@@ -3258,6 +3433,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "cuerpo",
+      "english": "body",
       "game_ready": true
     },
     {
@@ -3276,6 +3452,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "corazón",
+      "english": "heart",
       "game_ready": true
     },
     {
@@ -3294,6 +3471,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "pierna",
+      "english": "leg",
       "game_ready": true
     },
     {
@@ -3313,6 +3491,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "barriga",
+      "english": "belly",
       "game_ready": true
     },
     {
@@ -3332,6 +3511,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "dedo",
+      "english": "finger",
       "game_ready": true
     },
     {
@@ -3350,6 +3530,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "espalda",
+      "english": "back",
       "game_ready": true
     },
     {
@@ -3369,6 +3550,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "arroz",
+      "english": "rice",
       "game_ready": true
     },
     {
@@ -3388,6 +3570,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "fideos",
+      "english": "noodles",
       "game_ready": true
     },
     {
@@ -3407,6 +3590,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "pan",
+      "english": "bread",
       "game_ready": true
     },
     {
@@ -3426,6 +3610,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "empanadilla china",
+      "english": "dumpling",
       "game_ready": true
     },
     {
@@ -3445,6 +3630,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "huevo",
+      "english": "egg",
       "game_ready": true
     },
     {
@@ -3464,6 +3650,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "leche",
+      "english": "milk",
       "game_ready": true
     },
     {
@@ -3482,6 +3669,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "agua",
+      "english": "water",
       "game_ready": true
     },
     {
@@ -3500,6 +3688,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "té",
+      "english": "tea",
       "game_ready": true
     },
     {
@@ -3518,6 +3707,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "verdura",
+      "english": "vegetable",
       "game_ready": true
     },
     {
@@ -3536,6 +3726,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "carne",
+      "english": "meat",
       "game_ready": true
     },
     {
@@ -3554,6 +3745,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "sopa",
+      "english": "soup",
       "game_ready": true
     },
     {
@@ -3572,6 +3764,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "azúcar",
+      "english": "sugar",
       "game_ready": true
     },
     {
@@ -3590,6 +3783,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "sal",
+      "english": "salt",
       "game_ready": true
     },
     {
@@ -3608,6 +3802,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "aceite",
+      "english": "oil",
       "game_ready": true
     },
     {
@@ -3627,6 +3822,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "desayuno",
+      "english": "breakfast",
       "game_ready": true
     },
     {
@@ -3646,6 +3842,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "almuerzo",
+      "english": "lunch",
       "game_ready": true
     },
     {
@@ -3665,6 +3862,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "cena",
+      "english": "dinner",
       "game_ready": true
     },
     {
@@ -3684,6 +3882,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "rico",
+      "english": "delicious",
       "game_ready": true
     },
     {
@@ -3702,6 +3901,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "hambriento",
+      "english": "hungry",
       "game_ready": true
     },
     {
@@ -3720,6 +3920,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "sediento",
+      "english": "thirsty",
       "game_ready": true
     },
     {
@@ -3739,6 +3940,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "vaso",
+      "english": "cup",
       "game_ready": true
     },
     {
@@ -3757,6 +3959,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "cuenco",
+      "english": "bowl",
       "game_ready": true
     },
     {
@@ -3776,6 +3979,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "bollo relleno",
+      "english": "steamed bun",
       "game_ready": true
     },
     {
@@ -3794,6 +3998,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "cielo",
+      "english": "sky",
       "game_ready": true
     },
     {
@@ -3813,6 +4018,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "sol",
+      "english": "sun",
       "game_ready": true
     },
     {
@@ -3832,6 +4038,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "luna",
+      "english": "moon",
       "game_ready": true
     },
     {
@@ -3851,6 +4058,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "estrella",
+      "english": "star",
       "game_ready": true
     },
     {
@@ -3869,6 +4077,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "nube",
+      "english": "cloud",
       "game_ready": true
     },
     {
@@ -3887,6 +4096,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "lluvia",
+      "english": "rain",
       "game_ready": true
     },
     {
@@ -3905,6 +4115,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "nieve",
+      "english": "snow",
       "game_ready": true
     },
     {
@@ -3923,6 +4134,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "viento",
+      "english": "wind",
       "game_ready": true
     },
     {
@@ -3941,6 +4153,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "montaña",
+      "english": "mountain",
       "game_ready": true
     },
     {
@@ -3959,6 +4172,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "río",
+      "english": "river",
       "game_ready": true
     },
     {
@@ -3977,6 +4191,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "flor",
+      "english": "flower",
       "game_ready": true
     },
     {
@@ -3995,6 +4210,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "árbol",
+      "english": "tree",
       "game_ready": true
     },
     {
@@ -4013,6 +4229,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "hierba",
+      "english": "grass",
       "game_ready": true
     },
     {
@@ -4032,6 +4249,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "tiempo",
+      "english": "weather",
       "game_ready": true
     },
     {
@@ -4050,6 +4268,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "caluroso",
+      "english": "hot",
       "game_ready": true
     },
     {
@@ -4068,6 +4287,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "frío",
+      "english": "cold",
       "game_ready": true
     },
     {
@@ -4087,6 +4307,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "primavera",
+      "english": "spring",
       "game_ready": true
     },
     {
@@ -4106,6 +4327,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "verano",
+      "english": "summer",
       "game_ready": true
     },
     {
@@ -4125,6 +4347,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "otoño",
+      "english": "autumn",
       "game_ready": true
     },
     {
@@ -4144,6 +4367,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "invierno",
+      "english": "winter",
       "game_ready": true
     },
     {
@@ -4163,6 +4387,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "llover",
+      "english": "to rain",
       "game_ready": true
     },
     {
@@ -4182,6 +4407,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "nevar",
+      "english": "to snow",
       "game_ready": true
     },
     {
@@ -4200,6 +4426,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "mar",
+      "english": "sea",
       "game_ready": true
     },
     {
@@ -4218,6 +4445,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "fuego",
+      "english": "fire",
       "game_ready": true
     },
     {
@@ -4236,6 +4464,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "tierra",
+      "english": "earth",
       "game_ready": true
     },
     {
@@ -4255,6 +4484,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "día soleado",
+      "english": "sunny day",
       "game_ready": true
     },
     {
@@ -4274,6 +4504,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "mango",
+      "english": "mango",
       "game_ready": true
     },
     {
@@ -4293,6 +4524,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "piña",
+      "english": "pineapple",
       "game_ready": true
     },
     {
@@ -4312,6 +4544,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "limón",
+      "english": "lemon",
       "game_ready": true
     },
     {
@@ -4331,6 +4564,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "cereza",
+      "english": "cherry",
       "game_ready": true
     },
     {
@@ -4350,6 +4584,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "mandarina",
+      "english": "tangerine",
       "game_ready": true
     },
     {
@@ -4369,6 +4604,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "pomelo",
+      "english": "pomelo",
       "game_ready": true
     },
     {
@@ -4389,6 +4625,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "melón",
+      "english": "cantaloupe",
       "game_ready": true
     },
     {
@@ -4409,6 +4646,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "kiwi",
+      "english": "kiwi",
       "game_ready": true
     },
     {
@@ -4428,6 +4666,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "coco",
+      "english": "coconut",
       "game_ready": true
     },
     {
@@ -4447,6 +4686,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "azufaifa",
+      "english": "jujube",
       "game_ready": true
     },
     {
@@ -4466,6 +4706,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "granada",
+      "english": "pomegranate",
       "game_ready": true
     },
     {
@@ -4485,6 +4726,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "papaya",
+      "english": "papaya",
       "game_ready": true
     },
     {
@@ -4504,6 +4746,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "ciruela",
+      "english": "plum",
       "game_ready": true
     },
     {
@@ -4523,6 +4766,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "albaricoque",
+      "english": "apricot",
       "game_ready": true
     },
     {
@@ -4542,6 +4786,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "arándano",
+      "english": "blueberry",
       "game_ready": true
     },
     {
@@ -4561,6 +4806,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "durián",
+      "english": "durian",
       "game_ready": true
     },
     {
@@ -4581,6 +4827,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "pitahaya",
+      "english": "dragon fruit",
       "game_ready": true
     },
     {
@@ -4600,6 +4847,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "lichi",
+      "english": "lychee",
       "game_ready": true
     },
     {
@@ -4619,6 +4867,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "longan",
+      "english": "longan",
       "game_ready": true
     },
     {
@@ -4638,6 +4887,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "caqui",
+      "english": "persimmon",
       "game_ready": true
     },
     {
@@ -4657,6 +4907,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "caña de azúcar",
+      "english": "sugarcane",
       "game_ready": true
     },
     {
@@ -4676,6 +4927,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "león",
+      "english": "lion",
       "game_ready": true
     },
     {
@@ -4695,6 +4947,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "ratón",
+      "english": "mouse",
       "game_ready": true
     },
     {
@@ -4714,6 +4967,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "rana",
+      "english": "frog",
       "game_ready": true
     },
     {
@@ -4732,6 +4986,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "serpiente",
+      "english": "snake",
       "game_ready": true
     },
     {
@@ -4751,6 +5006,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "tortuga",
+      "english": "turtle",
       "game_ready": true
     },
     {
@@ -4770,6 +5026,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "abeja",
+      "english": "bee",
       "game_ready": true
     },
     {
@@ -4789,6 +5046,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "mariposa",
+      "english": "butterfly",
       "game_ready": true
     },
     {
@@ -4807,6 +5065,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "ganso",
+      "english": "goose",
       "game_ready": true
     },
     {
@@ -4825,6 +5084,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "oso",
+      "english": "bear",
       "game_ready": true
     },
     {
@@ -4844,6 +5104,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "huevo de ave",
+      "english": "bird egg",
       "game_ready": true
     },
     {
@@ -4863,6 +5124,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "gatito",
+      "english": "kitten",
       "game_ready": true
     },
     {
@@ -4882,6 +5144,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "perrito",
+      "english": "puppy",
       "game_ready": true
     },
     {
@@ -4901,6 +5164,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "cocinar",
+      "english": "to cook",
       "game_ready": true
     },
     {
@@ -4920,6 +5184,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "señora",
+      "english": "Mrs. / wife",
       "game_ready": true
     },
     {
@@ -4940,6 +5205,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "novia",
+      "english": "girlfriend",
       "game_ready": true
     },
     {
@@ -4961,6 +5227,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "hermanos mayores",
+      "english": "older siblings",
       "game_ready": true
     },
     {
@@ -4980,6 +5247,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "director",
+      "english": "principal",
       "game_ready": true
     },
     {
@@ -4999,6 +5267,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "este año",
+      "english": "this year",
       "game_ready": true
     },
     {
@@ -5019,6 +5288,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "lunes",
+      "english": "Monday",
       "game_ready": true
     },
     {
@@ -5039,6 +5309,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "martes",
+      "english": "Tuesday",
       "game_ready": true
     },
     {
@@ -5059,6 +5330,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "miércoles",
+      "english": "Wednesday",
       "game_ready": true
     },
     {
@@ -5079,6 +5351,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "jueves",
+      "english": "Thursday",
       "game_ready": true
     },
     {
@@ -5099,6 +5372,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "viernes",
+      "english": "Friday",
       "game_ready": true
     },
     {
@@ -5119,6 +5393,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "sábado",
+      "english": "Saturday",
       "game_ready": true
     },
     {
@@ -5139,6 +5414,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "domingo",
+      "english": "Sunday",
       "game_ready": true
     },
     {
@@ -5158,6 +5434,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "naranja",
+      "english": "orange",
       "game_ready": true
     },
     {
@@ -5178,6 +5455,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "cuenco de arroz",
+      "english": "rice bowl",
       "game_ready": true
     },
     {
@@ -5197,6 +5475,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "piedra",
+      "english": "stone",
       "game_ready": true
     },
     {
@@ -5216,6 +5495,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "adulto",
+      "english": "adult",
       "game_ready": true
     },
     {
@@ -5235,6 +5515,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "niño pequeño",
+      "english": "small child",
       "game_ready": true
     },
     {
@@ -5254,6 +5535,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "buena persona",
+      "english": "good person",
       "game_ready": true
     },
     {
@@ -5273,6 +5555,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "de día",
+      "english": "daytime",
       "game_ready": true
     },
     {
@@ -5292,6 +5575,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "en el cielo",
+      "english": "in the sky",
       "game_ready": true
     },
     {
@@ -5311,6 +5595,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "entrada",
+      "english": "doorway",
       "game_ready": true
     },
     {
@@ -5330,6 +5615,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "abrir la boca",
+      "english": "to open one's mouth",
       "game_ready": true
     },
     {
@@ -5349,6 +5635,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "volcán",
+      "english": "volcano",
       "game_ready": true
     },
     {
@@ -5368,6 +5655,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "paisaje",
+      "english": "landscape",
       "game_ready": true
     },
     {
@@ -5387,6 +5675,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "agua del río",
+      "english": "river water",
       "game_ready": true
     },
     {
@@ -5406,6 +5695,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "agua de lluvia",
+      "english": "rainwater",
       "game_ready": true
     },
     {
@@ -5425,6 +5715,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "muñeco de nieve",
+      "english": "snowman",
       "game_ready": true
     },
     {
@@ -5444,6 +5735,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "carne de vaca",
+      "english": "beef",
       "game_ready": true
     },
     {
@@ -5463,6 +5755,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "carne de oveja",
+      "english": "mutton",
       "game_ready": true
     },
     {
@@ -5482,6 +5775,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "carne de cerdo",
+      "english": "pork",
       "game_ready": true
     },
     {
@@ -5501,6 +5795,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "carne de pollo",
+      "english": "chicken",
       "game_ready": true
     },
     {
@@ -5520,6 +5815,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "carne de pescado",
+      "english": "fish meat",
       "game_ready": true
     },
     {
@@ -5539,6 +5835,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "escuela primaria",
+      "english": "elementary school",
       "game_ready": true
     },
     {
@@ -5558,6 +5855,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "escuela secundaria",
+      "english": "middle school",
       "game_ready": true
     },
     {
@@ -5577,6 +5875,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "universidad",
+      "english": "university",
       "game_ready": true
     },
     {
@@ -5596,6 +5895,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "teléfono",
+      "english": "telephone",
       "game_ready": true
     },
     {
@@ -5615,6 +5915,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "hola",
+      "english": "hello",
       "game_ready": true
     }
   ]
