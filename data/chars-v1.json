@@ -20,6 +20,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "de (posesivo)",
+      "english": "of / possessive particle",
       "game_ready": false,
       "word_ids": []
     },
@@ -40,6 +41,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "partícula de aspecto",
+      "english": "aspect particle",
       "game_ready": false,
       "word_ids": []
     },
@@ -58,6 +60,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "ser",
+      "english": "to be",
       "game_ready": true,
       "word_ids": []
     },
@@ -78,6 +81,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "no",
+      "english": "not",
       "game_ready": true,
       "word_ids": []
     },
@@ -96,6 +100,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "yo",
+      "english": "I / me",
       "game_ready": true,
       "word_ids": []
     },
@@ -114,6 +119,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "tú",
+      "english": "you",
       "game_ready": true,
       "word_ids": [
         "w301"
@@ -134,6 +140,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "él",
+      "english": "he / him",
       "game_ready": true,
       "word_ids": []
     },
@@ -154,6 +161,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "ella",
+      "english": "she / her",
       "game_ready": true,
       "word_ids": []
     },
@@ -174,6 +182,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "sufijo de plural",
+      "english": "plural suffix",
       "game_ready": true,
       "word_ids": []
     },
@@ -194,6 +203,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "este",
+      "english": "this",
       "game_ready": true,
       "word_ids": []
     },
@@ -215,6 +225,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "ese",
+      "english": "that",
       "game_ready": true,
       "word_ids": []
     },
@@ -235,6 +246,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "tener",
+      "english": "to have",
       "game_ready": true,
       "word_ids": []
     },
@@ -253,6 +265,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "estar en",
+      "english": "to be at",
       "game_ready": true,
       "word_ids": [
         "w130"
@@ -278,6 +291,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "y",
+      "english": "and",
       "game_ready": true,
       "word_ids": []
     },
@@ -296,6 +310,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "entonces",
+      "english": "then",
       "game_ready": true,
       "word_ids": []
     },
@@ -316,6 +331,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "todos",
+      "english": "all",
       "game_ready": true,
       "word_ids": []
     },
@@ -334,6 +350,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "muy",
+      "english": "very",
       "game_ready": true,
       "word_ids": []
     },
@@ -352,6 +369,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "también",
+      "english": "also",
       "game_ready": true,
       "word_ids": []
     },
@@ -372,6 +390,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "querer",
+      "english": "to want",
       "game_ready": true,
       "word_ids": []
     },
@@ -392,6 +411,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "saber / poder",
+      "english": "can / know how",
       "game_ready": true,
       "word_ids": []
     },
@@ -412,6 +432,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "poder",
+      "english": "can / be able",
       "game_ready": true,
       "word_ids": []
     },
@@ -433,6 +454,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "partícula interrogativa",
+      "english": "question particle",
       "game_ready": false,
       "word_ids": []
     },
@@ -453,6 +475,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "partícula modal",
+      "english": "modal particle",
       "game_ready": false,
       "word_ids": []
     },
@@ -473,6 +496,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "partícula de sugerencia",
+      "english": "suggestion particle",
       "game_ready": false,
       "word_ids": []
     },
@@ -495,6 +519,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "partícula de continuidad",
+      "english": "continuing-action particle",
       "game_ready": false,
       "word_ids": []
     },
@@ -516,6 +541,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "partícula de experiencia",
+      "english": "experience particle",
       "game_ready": false,
       "word_ids": []
     },
@@ -536,6 +562,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "no haber",
+      "english": "not have",
       "game_ready": true,
       "word_ids": []
     },
@@ -554,6 +581,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "persona",
+      "english": "person",
       "game_ready": true,
       "word_ids": [
         "w084",
@@ -580,6 +608,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "bueno",
+      "english": "good",
       "game_ready": true,
       "word_ids": [
         "w199",
@@ -605,6 +634,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "arriba",
+      "english": "up / above",
       "game_ready": true,
       "word_ids": [
         "w063",
@@ -629,6 +659,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "abajo",
+      "english": "down / below",
       "game_ready": true,
       "word_ids": [
         "w141",
@@ -653,6 +684,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "centro",
+      "english": "middle",
       "game_ready": true,
       "word_ids": [
         "w129",
@@ -676,6 +708,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "manzana (en 苹果)",
+      "english": "apple (in 苹果)",
       "game_ready": true,
       "word_ids": [
         "w001"
@@ -696,6 +729,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "fruta / resultado",
+      "english": "fruit / result",
       "game_ready": true,
       "word_ids": [
         "w001",
@@ -719,6 +753,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "fragante",
+      "english": "fragrant",
       "game_ready": true,
       "word_ids": [
         "w002"
@@ -739,6 +774,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "plátano (en 香蕉)",
+      "english": "banana (in 香蕉)",
       "game_ready": true,
       "word_ids": [
         "w002"
@@ -759,6 +795,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "oeste",
+      "english": "west",
       "game_ready": true,
       "word_ids": [
         "w003"
@@ -779,6 +816,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "melón",
+      "english": "melon",
       "game_ready": true,
       "word_ids": [
         "w003",
@@ -801,6 +839,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "uva (en 葡萄)",
+      "english": "grape (in 葡萄)",
       "game_ready": true,
       "word_ids": [
         "w004"
@@ -821,6 +860,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "uva (en 葡萄)",
+      "english": "grape (in 葡萄)",
       "game_ready": true,
       "word_ids": [
         "w004"
@@ -841,6 +881,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "hierba",
+      "english": "grass",
       "game_ready": true,
       "word_ids": [
         "w005",
@@ -862,6 +903,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "baya",
+      "english": "berry",
       "game_ready": true,
       "word_ids": [
         "w005",
@@ -883,6 +925,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "naranja",
+      "english": "orange",
       "game_ready": true,
       "word_ids": [
         "w006",
@@ -904,6 +947,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "hijo / sufijo",
+      "english": "child / suffix",
       "game_ready": true,
       "word_ids": [
         "w006",
@@ -947,6 +991,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "melocotón",
+      "english": "peach",
       "game_ready": true,
       "word_ids": [
         "w007",
@@ -969,6 +1014,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "pera",
+      "english": "pear",
       "game_ready": true,
       "word_ids": [
         "w008"
@@ -989,6 +1035,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "agua",
+      "english": "water",
       "game_ready": true,
       "word_ids": [
         "w009",
@@ -1016,6 +1063,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "gato",
+      "english": "cat",
       "game_ready": true,
       "word_ids": [
         "w010",
@@ -1038,6 +1086,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "perro",
+      "english": "dog",
       "game_ready": true,
       "word_ids": [
         "w011",
@@ -1059,6 +1108,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "pájaro",
+      "english": "bird",
       "game_ready": true,
       "word_ids": [
         "w012",
@@ -1080,6 +1130,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "pez",
+      "english": "fish",
       "game_ready": true,
       "word_ids": [
         "w013",
@@ -1101,6 +1152,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "caballo",
+      "english": "horse",
       "game_ready": true,
       "word_ids": [
         "w014"
@@ -1121,6 +1173,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "vaca",
+      "english": "cow",
       "game_ready": true,
       "word_ids": [
         "w015",
@@ -1145,6 +1198,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "oveja",
+      "english": "sheep",
       "game_ready": true,
       "word_ids": [
         "w016",
@@ -1166,6 +1220,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "cerdo",
+      "english": "pig",
       "game_ready": true,
       "word_ids": [
         "w017",
@@ -1187,6 +1242,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "gallina",
+      "english": "chicken",
       "game_ready": true,
       "word_ids": [
         "w018",
@@ -1209,6 +1265,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "pato",
+      "english": "duck",
       "game_ready": true,
       "word_ids": [
         "w019"
@@ -1229,6 +1286,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "conejo",
+      "english": "rabbit",
       "game_ready": true,
       "word_ids": [
         "w020"
@@ -1249,6 +1307,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "oso",
+      "english": "bear",
       "game_ready": true,
       "word_ids": [
         "w021",
@@ -1270,6 +1329,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "mover",
+      "english": "to move",
       "game_ready": true,
       "word_ids": [
         "w022"
@@ -1290,6 +1350,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "cosa",
+      "english": "thing",
       "game_ready": true,
       "word_ids": [
         "w022"
@@ -1310,6 +1371,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "insecto",
+      "english": "insect",
       "game_ready": true,
       "word_ids": [
         "w023"
@@ -1330,6 +1392,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "viejo",
+      "english": "old",
       "game_ready": true,
       "word_ids": [
         "w024",
@@ -1352,6 +1415,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "tigre",
+      "english": "tiger",
       "game_ready": true,
       "word_ids": [
         "w024"
@@ -1374,6 +1438,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "grande",
+      "english": "big",
       "game_ready": true,
       "word_ids": [
         "w025",
@@ -1397,6 +1462,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "elefante",
+      "english": "elephant",
       "game_ready": true,
       "word_ids": [
         "w025"
@@ -1417,6 +1483,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "mono",
+      "english": "monkey",
       "game_ready": true,
       "word_ids": [
         "w026",
@@ -1438,6 +1505,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "comer",
+      "english": "to eat",
       "game_ready": true,
       "word_ids": [
         "w027",
@@ -1463,6 +1531,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "beber",
+      "english": "to drink",
       "game_ready": true,
       "word_ids": [
         "w028",
@@ -1486,6 +1555,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "mirar",
+      "english": "to look",
       "game_ready": true,
       "word_ids": [
         "w029",
@@ -1507,6 +1577,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "escuchar",
+      "english": "to listen",
       "game_ready": true,
       "word_ids": [
         "w030"
@@ -1530,6 +1601,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "hablar",
+      "english": "to speak",
       "game_ready": true,
       "word_ids": [
         "w031",
@@ -1553,6 +1625,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "leer",
+      "english": "to read",
       "game_ready": true,
       "word_ids": [
         "w032"
@@ -1573,6 +1646,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "escribir",
+      "english": "to write",
       "game_ready": true,
       "word_ids": [
         "w033"
@@ -1593,6 +1667,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "caminar",
+      "english": "to walk",
       "game_ready": true,
       "word_ids": [
         "w034",
@@ -1616,6 +1691,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "correr",
+      "english": "to run",
       "game_ready": true,
       "word_ids": [
         "w035",
@@ -1639,6 +1715,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "saltar",
+      "english": "to jump",
       "game_ready": true,
       "word_ids": [
         "w036"
@@ -1659,6 +1736,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "sentarse",
+      "english": "to sit",
       "game_ready": true,
       "word_ids": [
         "w037"
@@ -1679,6 +1757,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "estar de pie",
+      "english": "to stand",
       "game_ready": true,
       "word_ids": [
         "w038"
@@ -1699,6 +1778,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "dormir",
+      "english": "to sleep",
       "game_ready": true,
       "word_ids": [
         "w039",
@@ -1720,6 +1800,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "comprar",
+      "english": "to buy",
       "game_ready": true,
       "word_ids": [
         "w040"
@@ -1740,6 +1821,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "vender",
+      "english": "to sell",
       "game_ready": true,
       "word_ids": [
         "w041"
@@ -1760,6 +1842,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "abrir",
+      "english": "to open",
       "game_ready": true,
       "word_ids": [
         "w042",
@@ -1782,6 +1865,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "cerrar / relación",
+      "english": "to close / relation",
       "game_ready": true,
       "word_ids": [
         "w043",
@@ -1803,6 +1887,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "venir",
+      "english": "to come",
       "game_ready": true,
       "word_ids": [
         "w044"
@@ -1823,6 +1908,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "ir",
+      "english": "to go",
       "game_ready": true,
       "word_ids": [
         "w045"
@@ -1843,6 +1929,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "volver",
+      "english": "to return",
       "game_ready": true,
       "word_ids": [
         "w046",
@@ -1864,6 +1951,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "hacer",
+      "english": "to do",
       "game_ready": true,
       "word_ids": [
         "w047",
@@ -1885,6 +1973,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "jugar",
+      "english": "to play",
       "game_ready": true,
       "word_ids": [
         "w048"
@@ -1905,6 +1994,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "estudiar",
+      "english": "to study",
       "game_ready": true,
       "word_ids": [
         "w049",
@@ -1935,6 +2025,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "lavar",
+      "english": "to wash",
       "game_ready": true,
       "word_ids": [
         "w050",
@@ -1956,6 +2047,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "ponerse",
+      "english": "to wear",
       "game_ready": true,
       "word_ids": [
         "w051"
@@ -1976,6 +2068,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "tomar",
+      "english": "to take",
       "game_ready": true,
       "word_ids": [
         "w052"
@@ -1998,6 +2091,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "dar",
+      "english": "to give",
       "game_ready": true,
       "word_ids": [
         "w053"
@@ -2018,6 +2112,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "buscar",
+      "english": "to look for",
       "game_ready": true,
       "word_ids": [
         "w054"
@@ -2038,6 +2133,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "esperar",
+      "english": "to wait",
       "game_ready": true,
       "word_ids": [
         "w055"
@@ -2058,6 +2154,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "llamar",
+      "english": "to call",
       "game_ready": true,
       "word_ids": [
         "w056"
@@ -2078,6 +2175,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "levantarse",
+      "english": "to get up",
       "game_ready": true,
       "word_ids": [
         "w057"
@@ -2098,6 +2196,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "cama",
+      "english": "bed",
       "game_ready": true,
       "word_ids": [
         "w057"
@@ -2120,6 +2219,7 @@
       "level": "L1",
       "chapter_first": "",
       "spanish": "sentir",
+      "english": "to feel",
       "game_ready": true,
       "word_ids": [
         "w058"
@@ -2140,6 +2240,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "comida",
+      "english": "meal",
       "game_ready": true,
       "word_ids": [
         "w059",
@@ -2166,6 +2267,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "mano",
+      "english": "hand",
       "game_ready": true,
       "word_ids": [
         "w061",
@@ -2191,6 +2293,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "casa",
+      "english": "home",
       "game_ready": true,
       "word_ids": [
         "w062",
@@ -2212,6 +2315,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "soltar / poner",
+      "english": "to put / release",
       "game_ready": true,
       "word_ids": [
         "w064"
@@ -2232,6 +2336,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "puerta",
+      "english": "door",
       "game_ready": true,
       "word_ids": [
         "w065",
@@ -2254,6 +2359,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "libro",
+      "english": "book",
       "game_ready": true,
       "word_ids": [
         "w067",
@@ -2276,6 +2382,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "palabra",
+      "english": "speech",
       "game_ready": true,
       "word_ids": [
         "w068",
@@ -2297,6 +2404,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "camino",
+      "english": "road",
       "game_ready": true,
       "word_ids": [
         "w069"
@@ -2317,6 +2425,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "paso",
+      "english": "step",
       "game_ready": true,
       "word_ids": [
         "w070"
@@ -2337,6 +2446,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "practicar",
+      "english": "to practice",
       "game_ready": true,
       "word_ids": [
         "w071"
@@ -2357,6 +2467,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "trabajo",
+      "english": "work",
       "game_ready": true,
       "word_ids": [
         "w072"
@@ -2379,6 +2490,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "hacer",
+      "english": "to do",
       "game_ready": true,
       "word_ids": [
         "w072",
@@ -2402,6 +2514,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "descansar",
+      "english": "to rest",
       "game_ready": true,
       "word_ids": [
         "w073"
@@ -2422,6 +2535,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "aliento / descanso",
+      "english": "breath / rest",
       "game_ready": true,
       "word_ids": [
         "w073"
@@ -2442,6 +2556,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "papá",
+      "english": "dad",
       "game_ready": true,
       "word_ids": [
         "w074"
@@ -2462,6 +2577,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "mamá",
+      "english": "mom",
       "game_ready": true,
       "word_ids": [
         "w075"
@@ -2482,6 +2598,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "hermano mayor",
+      "english": "older brother",
       "game_ready": true,
       "word_ids": [
         "w076",
@@ -2503,6 +2620,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "hermana mayor",
+      "english": "older sister",
       "game_ready": true,
       "word_ids": [
         "w077",
@@ -2527,6 +2645,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "hermano menor",
+      "english": "younger brother",
       "game_ready": true,
       "word_ids": [
         "w078"
@@ -2547,6 +2666,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "hermana menor",
+      "english": "younger sister",
       "game_ready": true,
       "word_ids": [
         "w079"
@@ -2567,6 +2687,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "abuelo",
+      "english": "grandpa",
       "game_ready": true,
       "word_ids": [
         "w080"
@@ -2587,6 +2708,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "leche",
+      "english": "milk",
       "game_ready": true,
       "word_ids": [
         "w081",
@@ -2608,6 +2730,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "hijo",
+      "english": "son",
       "game_ready": true,
       "word_ids": [
         "w082",
@@ -2631,6 +2754,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "mujer",
+      "english": "woman",
       "game_ready": true,
       "word_ids": [
         "w083",
@@ -2652,6 +2776,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "niño",
+      "english": "child",
       "game_ready": true,
       "word_ids": [
         "w085"
@@ -2672,6 +2797,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "tío",
+      "english": "uncle",
       "game_ready": true,
       "word_ids": [
         "w086"
@@ -2694,6 +2820,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "prefijo de parentesco",
+      "english": "kinship prefix",
       "game_ready": true,
       "word_ids": [
         "w087"
@@ -2714,6 +2841,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "tía",
+      "english": "aunt",
       "game_ready": true,
       "word_ids": [
         "w087"
@@ -2736,6 +2864,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "padre",
+      "english": "father",
       "game_ready": true,
       "word_ids": [
         "w088"
@@ -2756,6 +2885,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "madre",
+      "english": "mother",
       "game_ready": true,
       "word_ids": [
         "w088"
@@ -2776,6 +2906,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "tesoro",
+      "english": "treasure",
       "game_ready": true,
       "word_ids": [
         "w089"
@@ -2796,6 +2927,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "primero",
+      "english": "first",
       "game_ready": true,
       "word_ids": [
         "w090"
@@ -2816,6 +2948,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "nacer / vida",
+      "english": "to be born / life",
       "game_ready": true,
       "word_ids": [
         "w090",
@@ -2838,6 +2971,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "amigo",
+      "english": "friend",
       "game_ready": true,
       "word_ids": [
         "w091",
@@ -2859,6 +2993,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "amigo",
+      "english": "friend",
       "game_ready": true,
       "word_ids": [
         "w091",
@@ -2880,6 +3015,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "bolígrafo",
+      "english": "pen",
       "game_ready": true,
       "word_ids": [
         "w093",
@@ -2901,6 +3037,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "libro / origen",
+      "english": "notebook / origin",
       "game_ready": true,
       "word_ids": [
         "w094"
@@ -2923,6 +3060,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "plomo",
+      "english": "lead",
       "game_ready": true,
       "word_ids": [
         "w095"
@@ -2943,6 +3081,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "roble / goma",
+      "english": "oak / rubber",
       "game_ready": true,
       "word_ids": [
         "w096"
@@ -2963,6 +3102,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "piel",
+      "english": "skin",
       "game_ready": true,
       "word_ids": [
         "w096"
@@ -2985,6 +3125,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "regla",
+      "english": "ruler",
       "game_ready": true,
       "word_ids": [
         "w097"
@@ -3005,6 +3146,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "bolsa",
+      "english": "bag",
       "game_ready": true,
       "word_ids": [
         "w098",
@@ -3027,6 +3169,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "mesa",
+      "english": "table",
       "game_ready": true,
       "word_ids": [
         "w099"
@@ -3049,6 +3192,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "silla",
+      "english": "chair",
       "game_ready": true,
       "word_ids": [
         "w100"
@@ -3069,6 +3213,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "papel",
+      "english": "paper",
       "game_ready": true,
       "word_ids": [
         "w101"
@@ -3091,6 +3236,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "escuela",
+      "english": "school",
       "game_ready": true,
       "word_ids": [
         "w102",
@@ -3112,6 +3258,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "maestro",
+      "english": "teacher",
       "game_ready": true,
       "word_ids": [
         "w103"
@@ -3132,6 +3279,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "clase",
+      "english": "class",
       "game_ready": true,
       "word_ids": [
         "w105"
@@ -3152,6 +3300,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "oficio / deberes",
+      "english": "work / homework",
       "game_ready": true,
       "word_ids": [
         "w106"
@@ -3172,6 +3321,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "han",
+      "english": "Han",
       "game_ready": true,
       "word_ids": [
         "w107"
@@ -3192,6 +3342,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "carácter",
+      "english": "character",
       "game_ready": true,
       "word_ids": [
         "w107"
@@ -3212,6 +3363,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "electricidad",
+      "english": "electricity",
       "game_ready": true,
       "word_ids": [
         "w108",
@@ -3233,6 +3385,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "cerebro",
+      "english": "brain",
       "game_ready": true,
       "word_ids": [
         "w108"
@@ -3253,6 +3406,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "uno",
+      "english": "one",
       "game_ready": true,
       "word_ids": [
         "w109",
@@ -3274,6 +3428,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "dos",
+      "english": "two",
       "game_ready": true,
       "word_ids": [
         "w110",
@@ -3295,6 +3450,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "tres",
+      "english": "three",
       "game_ready": true,
       "word_ids": [
         "w111",
@@ -3316,6 +3472,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "cuatro",
+      "english": "four",
       "game_ready": true,
       "word_ids": [
         "w112",
@@ -3337,6 +3494,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "cinco",
+      "english": "five",
       "game_ready": true,
       "word_ids": [
         "w113",
@@ -3360,6 +3518,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "seis",
+      "english": "six",
       "game_ready": true,
       "word_ids": [
         "w114",
@@ -3381,6 +3540,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "siete",
+      "english": "seven",
       "game_ready": true,
       "word_ids": [
         "w115"
@@ -3401,6 +3561,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "ocho",
+      "english": "eight",
       "game_ready": true,
       "word_ids": [
         "w116"
@@ -3421,6 +3582,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "nueve",
+      "english": "nine",
       "game_ready": true,
       "word_ids": [
         "w117"
@@ -3441,6 +3603,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "diez",
+      "english": "ten",
       "game_ready": true,
       "word_ids": [
         "w118"
@@ -3461,6 +3624,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "cien",
+      "english": "hundred",
       "game_ready": true,
       "word_ids": [
         "w119"
@@ -3481,6 +3645,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "mil",
+      "english": "thousand",
       "game_ready": true,
       "word_ids": [
         "w120"
@@ -3503,6 +3668,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "diez mil",
+      "english": "ten thousand",
       "game_ready": true,
       "word_ids": [
         "w121"
@@ -3523,6 +3689,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "cero",
+      "english": "zero",
       "game_ready": true,
       "word_ids": [
         "w122"
@@ -3543,6 +3710,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "dos",
+      "english": "two",
       "game_ready": true,
       "word_ids": [
         "w123"
@@ -3563,6 +3731,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "ahora / hoy",
+      "english": "now / today",
       "game_ready": true,
       "word_ids": [
         "w124",
@@ -3584,6 +3753,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "cielo / día",
+      "english": "sky / day",
       "game_ready": true,
       "word_ids": [
         "w124",
@@ -3616,6 +3786,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "brillante / mañana",
+      "english": "bright / tomorrow",
       "game_ready": true,
       "word_ids": [
         "w125"
@@ -3636,6 +3807,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "ayer",
+      "english": "yesterday",
       "game_ready": true,
       "word_ids": [
         "w126"
@@ -3656,6 +3828,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "temprano",
+      "english": "early",
       "game_ready": true,
       "word_ids": [
         "w127",
@@ -3677,6 +3850,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "tarde",
+      "english": "late",
       "game_ready": true,
       "word_ids": [
         "w128",
@@ -3698,6 +3872,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "mediodía",
+      "english": "noon",
       "game_ready": true,
       "word_ids": [
         "w129",
@@ -3721,6 +3896,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "aparecer / ahora",
+      "english": "to appear / now",
       "game_ready": true,
       "word_ids": [
         "w130"
@@ -3741,6 +3917,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "tiempo",
+      "english": "time",
       "game_ready": true,
       "word_ids": [
         "w131",
@@ -3762,6 +3939,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "esperar / momento",
+      "english": "to wait / moment",
       "game_ready": true,
       "word_ids": [
         "w131"
@@ -3782,6 +3960,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "año",
+      "english": "year",
       "game_ready": true,
       "word_ids": [
         "w132",
@@ -3803,6 +3982,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "luna / mes",
+      "english": "moon / month",
       "game_ready": true,
       "word_ids": [
         "w133",
@@ -3824,6 +4004,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "sol / día",
+      "english": "sun / day",
       "game_ready": true,
       "word_ids": [
         "w134",
@@ -3845,6 +4026,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "estrella",
+      "english": "star",
       "game_ready": true,
       "word_ids": [
         "w135",
@@ -3875,6 +4057,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "periodo",
+      "english": "period",
       "game_ready": true,
       "word_ids": [
         "w135",
@@ -3902,6 +4085,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "pequeño",
+      "english": "small",
       "game_ready": true,
       "word_ids": [
         "w136",
@@ -3929,6 +4113,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "dividir / minuto",
+      "english": "to divide / minute",
       "game_ready": true,
       "word_ids": [
         "w137"
@@ -3949,6 +4134,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "reloj",
+      "english": "clock",
       "game_ready": true,
       "word_ids": [
         "w137"
@@ -3969,6 +4155,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "punto",
+      "english": "dot / o'clock",
       "game_ready": true,
       "word_ids": [
         "w138"
@@ -3989,6 +4176,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "mitad",
+      "english": "half",
       "game_ready": true,
       "word_ids": [
         "w139"
@@ -4009,6 +4197,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "semana",
+      "english": "week",
       "game_ready": true,
       "word_ids": [
         "w143"
@@ -4029,6 +4218,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "end",
+      "english": "end",
       "game_ready": true,
       "word_ids": [
         "w143"
@@ -4051,6 +4241,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "rojo",
+      "english": "red",
       "game_ready": true,
       "word_ids": [
         "w144",
@@ -4072,6 +4263,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "amarillo",
+      "english": "yellow",
       "game_ready": true,
       "word_ids": [
         "w145",
@@ -4093,6 +4285,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "azul",
+      "english": "blue",
       "game_ready": true,
       "word_ids": [
         "w146",
@@ -4117,6 +4310,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "verde",
+      "english": "green",
       "game_ready": true,
       "word_ids": [
         "w147",
@@ -4138,6 +4332,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "blanco",
+      "english": "white",
       "game_ready": true,
       "word_ids": [
         "w148",
@@ -4160,6 +4355,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "negro",
+      "english": "black",
       "game_ready": true,
       "word_ids": [
         "w149",
@@ -4181,6 +4377,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "color",
+      "english": "color",
       "game_ready": true,
       "word_ids": [
         "w150"
@@ -4203,6 +4400,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "color",
+      "english": "color",
       "game_ready": true,
       "word_ids": [
         "w150",
@@ -4230,6 +4428,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "redondo",
+      "english": "round",
       "game_ready": true,
       "word_ids": [
         "w151"
@@ -4250,6 +4449,7 @@
       "level": "L2",
       "chapter_first": "",
       "spanish": "dirección / cuadrado",
+      "english": "direction / square",
       "game_ready": true,
       "word_ids": [
         "w152"
@@ -4272,6 +4472,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "largo / jefe",
+      "english": "long / chief",
       "game_ready": true,
       "word_ids": [
         "w153",
@@ -4293,6 +4494,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "corto",
+      "english": "short",
       "game_ready": true,
       "word_ids": [
         "w154"
@@ -4313,6 +4515,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "alto",
+      "english": "tall",
       "game_ready": true,
       "word_ids": [
         "w157"
@@ -4333,6 +4536,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "bajo",
+      "english": "short (height)",
       "game_ready": true,
       "word_ids": [
         "w158"
@@ -4355,6 +4559,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "cabeza",
+      "english": "head",
       "game_ready": true,
       "word_ids": [
         "w165",
@@ -4377,6 +4582,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "ojo",
+      "english": "eye",
       "game_ready": true,
       "word_ids": [
         "w166",
@@ -4398,6 +4604,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "pupila",
+      "english": "pupil",
       "game_ready": true,
       "word_ids": [
         "w166"
@@ -4418,6 +4625,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "oreja",
+      "english": "ear",
       "game_ready": true,
       "word_ids": [
         "w167"
@@ -4438,6 +4646,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "clasificador de flores",
+      "english": "flower classifier",
       "game_ready": true,
       "word_ids": [
         "w167"
@@ -4458,6 +4667,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "nariz",
+      "english": "nose",
       "game_ready": true,
       "word_ids": [
         "w168"
@@ -4478,6 +4688,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "boca",
+      "english": "mouth",
       "game_ready": true,
       "word_ids": [
         "w169"
@@ -4498,6 +4709,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "boca",
+      "english": "mouth",
       "game_ready": true,
       "word_ids": [
         "w170",
@@ -4522,6 +4734,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "pie",
+      "english": "foot",
       "game_ready": true,
       "word_ids": [
         "w172"
@@ -4542,6 +4755,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "cara",
+      "english": "face",
       "game_ready": true,
       "word_ids": [
         "w173"
@@ -4564,6 +4778,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "pelo / enviar",
+      "english": "hair / to send",
       "game_ready": true,
       "word_ids": [
         "w174"
@@ -4584,6 +4799,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "diente",
+      "english": "tooth",
       "game_ready": true,
       "word_ids": [
         "w175"
@@ -4604,6 +4820,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "diente",
+      "english": "tooth",
       "game_ready": true,
       "word_ids": [
         "w175"
@@ -4624,6 +4841,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "cuerpo",
+      "english": "body",
       "game_ready": true,
       "word_ids": [
         "w176"
@@ -4646,6 +4864,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "cuerpo",
+      "english": "body",
       "game_ready": true,
       "word_ids": [
         "w176"
@@ -4666,6 +4885,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "corazón",
+      "english": "heart",
       "game_ready": true,
       "word_ids": [
         "w177"
@@ -4686,6 +4906,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "pierna",
+      "english": "leg",
       "game_ready": true,
       "word_ids": [
         "w178"
@@ -4708,6 +4929,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "barriga",
+      "english": "belly",
       "game_ready": true,
       "word_ids": [
         "w179"
@@ -4728,6 +4950,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "dedo / señalar",
+      "english": "finger / to point",
       "game_ready": true,
       "word_ids": [
         "w180"
@@ -4750,6 +4973,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "espalda",
+      "english": "back",
       "game_ready": true,
       "word_ids": [
         "w181"
@@ -4770,6 +4994,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "arroz",
+      "english": "rice",
       "game_ready": true,
       "word_ids": [
         "w182",
@@ -4791,6 +5016,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "fideo / cara",
+      "english": "noodle / face",
       "game_ready": true,
       "word_ids": [
         "w183",
@@ -4814,6 +5040,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "tira",
+      "english": "strip",
       "game_ready": true,
       "word_ids": [
         "w183"
@@ -4834,6 +5061,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "empanadilla",
+      "english": "dumpling",
       "game_ready": true,
       "word_ids": [
         "w185"
@@ -4854,6 +5082,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "huevo",
+      "english": "egg",
       "game_ready": true,
       "word_ids": [
         "w186",
@@ -4875,6 +5104,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "té",
+      "english": "tea",
       "game_ready": true,
       "word_ids": [
         "w189"
@@ -4895,6 +5125,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "verdura",
+      "english": "vegetable",
       "game_ready": true,
       "word_ids": [
         "w190"
@@ -4915,6 +5146,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "carne",
+      "english": "meat",
       "game_ready": true,
       "word_ids": [
         "w191",
@@ -4942,6 +5174,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "sopa",
+      "english": "soup",
       "game_ready": true,
       "word_ids": [
         "w192"
@@ -4962,6 +5195,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "azúcar",
+      "english": "sugar",
       "game_ready": true,
       "word_ids": [
         "w193"
@@ -4982,6 +5216,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "sal",
+      "english": "salt",
       "game_ready": true,
       "word_ids": [
         "w194"
@@ -5002,6 +5237,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "aceite",
+      "english": "oil",
       "game_ready": true,
       "word_ids": [
         "w195"
@@ -5022,6 +5258,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "hambriento",
+      "english": "hungry",
       "game_ready": true,
       "word_ids": [
         "w200"
@@ -5042,6 +5279,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "sediento",
+      "english": "thirsty",
       "game_ready": true,
       "word_ids": [
         "w201"
@@ -5062,6 +5300,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "vaso",
+      "english": "cup",
       "game_ready": true,
       "word_ids": [
         "w202"
@@ -5082,6 +5321,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "cuenco",
+      "english": "bowl",
       "game_ready": true,
       "word_ids": [
         "w203",
@@ -5103,6 +5343,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "sol / demasiado",
+      "english": "sun / too",
       "game_ready": true,
       "word_ids": [
         "w206",
@@ -5124,6 +5365,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "sol / yang",
+      "english": "sun / yang",
       "game_ready": true,
       "word_ids": [
         "w206"
@@ -5144,6 +5386,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "brillante",
+      "english": "bright",
       "game_ready": true,
       "word_ids": [
         "w207"
@@ -5164,6 +5407,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "nube",
+      "english": "cloud",
       "game_ready": true,
       "word_ids": [
         "w209"
@@ -5186,6 +5430,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "lluvia",
+      "english": "rain",
       "game_ready": true,
       "word_ids": [
         "w210",
@@ -5208,6 +5453,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "nieve",
+      "english": "snow",
       "game_ready": true,
       "word_ids": [
         "w211",
@@ -5232,6 +5478,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "viento",
+      "english": "wind",
       "game_ready": true,
       "word_ids": [
         "w212"
@@ -5252,6 +5499,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "montaña",
+      "english": "mountain",
       "game_ready": true,
       "word_ids": [
         "w213",
@@ -5274,6 +5522,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "río",
+      "english": "river",
       "game_ready": true,
       "word_ids": [
         "w214",
@@ -5295,6 +5544,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "flor",
+      "english": "flower",
       "game_ready": true,
       "word_ids": [
         "w215"
@@ -5315,6 +5565,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "árbol",
+      "english": "tree",
       "game_ready": true,
       "word_ids": [
         "w216"
@@ -5335,6 +5586,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "aire",
+      "english": "air",
       "game_ready": true,
       "word_ids": [
         "w218"
@@ -5355,6 +5607,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "caluroso",
+      "english": "hot",
       "game_ready": true,
       "word_ids": [
         "w219"
@@ -5375,6 +5628,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "frío",
+      "english": "cold",
       "game_ready": true,
       "word_ids": [
         "w220"
@@ -5395,6 +5649,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "primavera",
+      "english": "spring",
       "game_ready": true,
       "word_ids": [
         "w221"
@@ -5415,6 +5670,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "verano",
+      "english": "summer",
       "game_ready": true,
       "word_ids": [
         "w222"
@@ -5435,6 +5691,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "otoño",
+      "english": "autumn",
       "game_ready": true,
       "word_ids": [
         "w223"
@@ -5455,6 +5712,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "invierno",
+      "english": "winter",
       "game_ready": true,
       "word_ids": [
         "w224"
@@ -5475,6 +5733,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "mar",
+      "english": "sea",
       "game_ready": true,
       "word_ids": [
         "w227"
@@ -5495,6 +5754,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "fuego",
+      "english": "fire",
       "game_ready": true,
       "word_ids": [
         "w228",
@@ -5517,6 +5777,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "tierra",
+      "english": "earth",
       "game_ready": true,
       "word_ids": [
         "w229"
@@ -5537,6 +5798,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "despejado",
+      "english": "clear (weather)",
       "game_ready": true,
       "word_ids": [
         "w230"
@@ -5557,6 +5819,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "mango (en 芒果)",
+      "english": "mango (in 芒果)",
       "game_ready": true,
       "word_ids": [
         "w231"
@@ -5577,6 +5840,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "piña (en 菠萝)",
+      "english": "pineapple (in 菠萝)",
       "game_ready": true,
       "word_ids": [
         "w232"
@@ -5597,6 +5861,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "rábano / piña",
+      "english": "radish / pineapple",
       "game_ready": true,
       "word_ids": [
         "w232"
@@ -5617,6 +5882,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "limón (en 柠檬)",
+      "english": "lemon (in 柠檬)",
       "game_ready": true,
       "word_ids": [
         "w233"
@@ -5637,6 +5903,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "limón (en 柠檬)",
+      "english": "lemon (in 柠檬)",
       "game_ready": true,
       "word_ids": [
         "w233"
@@ -5657,6 +5924,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "cerezo",
+      "english": "cherry",
       "game_ready": true,
       "word_ids": [
         "w234"
@@ -5677,6 +5945,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "mandarina",
+      "english": "tangerine",
       "game_ready": true,
       "word_ids": [
         "w235"
@@ -5699,6 +5968,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "pomelo",
+      "english": "pomelo",
       "game_ready": true,
       "word_ids": [
         "w236"
@@ -5722,6 +5992,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "reír / ha",
+      "english": "to laugh / ha",
       "game_ready": true,
       "word_ids": [
         "w237"
@@ -5742,6 +6013,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "denso / secreto",
+      "english": "dense / secret",
       "game_ready": true,
       "word_ids": [
         "w237"
@@ -5762,6 +6034,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "macaco (en 猕猴)",
+      "english": "macaque (in 猕猴)",
       "game_ready": true,
       "word_ids": [
         "w238"
@@ -5782,6 +6055,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "coco",
+      "english": "coconut",
       "game_ready": true,
       "word_ids": [
         "w239"
@@ -5802,6 +6076,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "azufaifa",
+      "english": "jujube",
       "game_ready": true,
       "word_ids": [
         "w240"
@@ -5824,6 +6099,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "piedra",
+      "english": "stone",
       "game_ready": true,
       "word_ids": [
         "w241",
@@ -5845,6 +6121,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "granado",
+      "english": "pomegranate",
       "game_ready": true,
       "word_ids": [
         "w241",
@@ -5866,6 +6143,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "madera",
+      "english": "wood",
       "game_ready": true,
       "word_ids": [
         "w242"
@@ -5886,6 +6164,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "ciruelo",
+      "english": "plum",
       "game_ready": true,
       "word_ids": [
         "w243"
@@ -5906,6 +6185,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "albaricoque",
+      "english": "apricot",
       "game_ready": true,
       "word_ids": [
         "w244"
@@ -5926,6 +6206,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "loto",
+      "english": "lotus",
       "game_ready": true,
       "word_ids": [
         "w246"
@@ -5946,6 +6227,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "dragón",
+      "english": "dragon",
       "game_ready": true,
       "word_ids": [
         "w247",
@@ -5967,6 +6249,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "lichi",
+      "english": "lychee",
       "game_ready": true,
       "word_ids": [
         "w248"
@@ -5989,6 +6272,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "rama",
+      "english": "branch",
       "game_ready": true,
       "word_ids": [
         "w248"
@@ -6009,6 +6293,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "caqui",
+      "english": "persimmon",
       "game_ready": true,
       "word_ids": [
         "w250"
@@ -6029,6 +6314,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "dulce",
+      "english": "sweet",
       "game_ready": true,
       "word_ids": [
         "w251"
@@ -6049,6 +6335,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "caña de azúcar",
+      "english": "sugarcane",
       "game_ready": true,
       "word_ids": [
         "w251"
@@ -6069,6 +6356,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "león",
+      "english": "lion",
       "game_ready": true,
       "word_ids": [
         "w252"
@@ -6089,6 +6377,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "ratón",
+      "english": "mouse",
       "game_ready": true,
       "word_ids": [
         "w253"
@@ -6109,6 +6398,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "verde / joven",
+      "english": "green / young",
       "game_ready": true,
       "word_ids": [
         "w254"
@@ -6129,6 +6419,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "rana",
+      "english": "frog",
       "game_ready": true,
       "word_ids": [
         "w254"
@@ -6151,6 +6442,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "serpiente",
+      "english": "snake",
       "game_ready": true,
       "word_ids": [
         "w255"
@@ -6173,6 +6465,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "negro / cuervo",
+      "english": "black / crow",
       "game_ready": true,
       "word_ids": [
         "w256"
@@ -6196,6 +6489,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "tortuga",
+      "english": "turtle",
       "game_ready": true,
       "word_ids": [
         "w256"
@@ -6216,6 +6510,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "miel",
+      "english": "honey",
       "game_ready": true,
       "word_ids": [
         "w257"
@@ -6236,6 +6531,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "abeja",
+      "english": "bee",
       "game_ready": true,
       "word_ids": [
         "w257"
@@ -6256,6 +6552,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "mariposa (en 蝴蝶)",
+      "english": "butterfly (in 蝴蝶)",
       "game_ready": true,
       "word_ids": [
         "w258"
@@ -6276,6 +6573,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "mariposa",
+      "english": "butterfly",
       "game_ready": true,
       "word_ids": [
         "w258"
@@ -6296,6 +6594,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "ganso",
+      "english": "goose",
       "game_ready": true,
       "word_ids": [
         "w259"
@@ -6318,6 +6617,7 @@
       "level": "L3",
       "chapter_first": "",
       "spanish": "qué (en 什么)",
+      "english": "what (in 什么)",
       "game_ready": true,
       "word_ids": []
     }
