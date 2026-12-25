@@ -1,0 +1,5621 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "id": "w001",
+      "word": "苹果",
+      "char_ids": [
+        "c033",
+        "c034"
+      ],
+      "pinyin_tone": "píng guǒ",
+      "pinyin_plain": "pingguo",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 1,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "manzana",
+      "game_ready": true
+    },
+    {
+      "id": "w002",
+      "word": "香蕉",
+      "char_ids": [
+        "c035",
+        "c036"
+      ],
+      "pinyin_tone": "xiāng jiāo",
+      "pinyin_plain": "xiangjiao",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 2,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "plátano",
+      "game_ready": true
+    },
+    {
+      "id": "w003",
+      "word": "西瓜",
+      "char_ids": [
+        "c037",
+        "c038"
+      ],
+      "pinyin_tone": "xī guā",
+      "pinyin_plain": "xigua",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 3,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "sandía",
+      "game_ready": true
+    },
+    {
+      "id": "w004",
+      "word": "葡萄",
+      "char_ids": [
+        "c039",
+        "c040"
+      ],
+      "pinyin_tone": "pú táo",
+      "pinyin_plain": "putao",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 4,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "uva",
+      "game_ready": true
+    },
+    {
+      "id": "w005",
+      "word": "草莓",
+      "char_ids": [
+        "c041",
+        "c042"
+      ],
+      "pinyin_tone": "cǎo méi",
+      "pinyin_plain": "caomei",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 5,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "fresa",
+      "game_ready": true
+    },
+    {
+      "id": "w006",
+      "word": "橙子",
+      "char_ids": [
+        "c043",
+        "c044"
+      ],
+      "pinyin_tone": "chéng zǐ",
+      "pinyin_plain": "chengzi",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 6,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "naranja",
+      "game_ready": true
+    },
+    {
+      "id": "w007",
+      "word": "桃子",
+      "char_ids": [
+        "c045",
+        "c044"
+      ],
+      "pinyin_tone": "táo zǐ",
+      "pinyin_plain": "taozi",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 7,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "melocotón",
+      "game_ready": true
+    },
+    {
+      "id": "w008",
+      "word": "梨",
+      "char_ids": [
+        "c046"
+      ],
+      "pinyin_tone": "lí",
+      "pinyin_plain": "li",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 8,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "pera",
+      "game_ready": true
+    },
+    {
+      "id": "w009",
+      "word": "水果",
+      "char_ids": [
+        "c047",
+        "c034"
+      ],
+      "pinyin_tone": "shuǐ guǒ",
+      "pinyin_plain": "shuiguo",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 9,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "fruta",
+      "game_ready": true
+    },
+    {
+      "id": "w010",
+      "word": "猫",
+      "char_ids": [
+        "c048"
+      ],
+      "pinyin_tone": "māo",
+      "pinyin_plain": "mao",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 10,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "gato",
+      "game_ready": true
+    },
+    {
+      "id": "w011",
+      "word": "狗",
+      "char_ids": [
+        "c049"
+      ],
+      "pinyin_tone": "gǒu",
+      "pinyin_plain": "gou",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 11,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "perro",
+      "game_ready": true
+    },
+    {
+      "id": "w012",
+      "word": "鸟",
+      "char_ids": [
+        "c050"
+      ],
+      "pinyin_tone": "niǎo",
+      "pinyin_plain": "niao",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 12,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "pájaro",
+      "game_ready": true
+    },
+    {
+      "id": "w013",
+      "word": "鱼",
+      "char_ids": [
+        "c051"
+      ],
+      "pinyin_tone": "yú",
+      "pinyin_plain": "yu",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 13,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "pez",
+      "game_ready": true
+    },
+    {
+      "id": "w014",
+      "word": "马",
+      "char_ids": [
+        "c052"
+      ],
+      "pinyin_tone": "mǎ",
+      "pinyin_plain": "ma",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 14,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "caballo",
+      "game_ready": true
+    },
+    {
+      "id": "w015",
+      "word": "牛",
+      "char_ids": [
+        "c053"
+      ],
+      "pinyin_tone": "niú",
+      "pinyin_plain": "niu",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 15,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "vaca",
+      "game_ready": true
+    },
+    {
+      "id": "w016",
+      "word": "羊",
+      "char_ids": [
+        "c054"
+      ],
+      "pinyin_tone": "yáng",
+      "pinyin_plain": "yang",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 16,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "oveja",
+      "game_ready": true
+    },
+    {
+      "id": "w017",
+      "word": "猪",
+      "char_ids": [
+        "c055"
+      ],
+      "pinyin_tone": "zhū",
+      "pinyin_plain": "zhu",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 17,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "cerdo",
+      "game_ready": true
+    },
+    {
+      "id": "w018",
+      "word": "鸡",
+      "char_ids": [
+        "c056"
+      ],
+      "pinyin_tone": "jī",
+      "pinyin_plain": "ji",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 18,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "gallina",
+      "game_ready": true
+    },
+    {
+      "id": "w019",
+      "word": "鸭",
+      "char_ids": [
+        "c057"
+      ],
+      "pinyin_tone": "yā",
+      "pinyin_plain": "ya",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 19,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "pato",
+      "game_ready": true
+    },
+    {
+      "id": "w020",
+      "word": "兔子",
+      "char_ids": [
+        "c058",
+        "c044"
+      ],
+      "pinyin_tone": "tù zi",
+      "pinyin_plain": "tuzi",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 20,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "conejo",
+      "game_ready": true
+    },
+    {
+      "id": "w021",
+      "word": "熊猫",
+      "char_ids": [
+        "c059",
+        "c048"
+      ],
+      "pinyin_tone": "xióng māo",
+      "pinyin_plain": "xiongmao",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 21,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "panda",
+      "game_ready": true
+    },
+    {
+      "id": "w022",
+      "word": "动物",
+      "char_ids": [
+        "c060",
+        "c061"
+      ],
+      "pinyin_tone": "dòng wù",
+      "pinyin_plain": "dongwu",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 22,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "animal",
+      "game_ready": true
+    },
+    {
+      "id": "w023",
+      "word": "虫子",
+      "char_ids": [
+        "c062",
+        "c044"
+      ],
+      "pinyin_tone": "chóng zǐ",
+      "pinyin_plain": "chongzi",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 23,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "insecto",
+      "game_ready": true
+    },
+    {
+      "id": "w024",
+      "word": "老虎",
+      "char_ids": [
+        "c063",
+        "c064"
+      ],
+      "pinyin_tone": "lǎo hǔ",
+      "pinyin_plain": "laohu",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 24,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "tigre",
+      "game_ready": true
+    },
+    {
+      "id": "w025",
+      "word": "大象",
+      "char_ids": [
+        "c065",
+        "c066"
+      ],
+      "pinyin_tone": "dà xiàng",
+      "pinyin_plain": "daxiang",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 25,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "elefante",
+      "game_ready": true
+    },
+    {
+      "id": "w026",
+      "word": "猴子",
+      "char_ids": [
+        "c067",
+        "c044"
+      ],
+      "pinyin_tone": "hóu zi",
+      "pinyin_plain": "houzi",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 26,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "mono",
+      "game_ready": true
+    },
+    {
+      "id": "w027",
+      "word": "吃",
+      "char_ids": [
+        "c068"
+      ],
+      "pinyin_tone": "chī",
+      "pinyin_plain": "chi",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 27,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "comer",
+      "game_ready": true
+    },
+    {
+      "id": "w028",
+      "word": "喝",
+      "char_ids": [
+        "c069"
+      ],
+      "pinyin_tone": "hē",
+      "pinyin_plain": "he",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 28,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "beber",
+      "game_ready": true
+    },
+    {
+      "id": "w029",
+      "word": "看",
+      "char_ids": [
+        "c070"
+      ],
+      "pinyin_tone": "kàn",
+      "pinyin_plain": "kan",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 29,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "mirar",
+      "game_ready": true
+    },
+    {
+      "id": "w030",
+      "word": "听",
+      "char_ids": [
+        "c071"
+      ],
+      "pinyin_tone": "tīng",
+      "pinyin_plain": "ting",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 30,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "escuchar",
+      "game_ready": true
+    },
+    {
+      "id": "w031",
+      "word": "说",
+      "char_ids": [
+        "c072"
+      ],
+      "pinyin_tone": "shuō",
+      "pinyin_plain": "shuo",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 31,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "hablar",
+      "game_ready": true
+    },
+    {
+      "id": "w032",
+      "word": "读",
+      "char_ids": [
+        "c073"
+      ],
+      "pinyin_tone": "dú",
+      "pinyin_plain": "du",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 32,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "leer",
+      "game_ready": true
+    },
+    {
+      "id": "w033",
+      "word": "写",
+      "char_ids": [
+        "c074"
+      ],
+      "pinyin_tone": "xiě",
+      "pinyin_plain": "xie",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 33,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "escribir",
+      "game_ready": true
+    },
+    {
+      "id": "w034",
+      "word": "走",
+      "char_ids": [
+        "c075"
+      ],
+      "pinyin_tone": "zǒu",
+      "pinyin_plain": "zou",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 34,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "caminar",
+      "game_ready": true
+    },
+    {
+      "id": "w035",
+      "word": "跑",
+      "char_ids": [
+        "c076"
+      ],
+      "pinyin_tone": "pǎo",
+      "pinyin_plain": "pao",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 35,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "correr",
+      "game_ready": true
+    },
+    {
+      "id": "w036",
+      "word": "跳",
+      "char_ids": [
+        "c077"
+      ],
+      "pinyin_tone": "tiào",
+      "pinyin_plain": "tiao",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 36,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "saltar",
+      "game_ready": true
+    },
+    {
+      "id": "w037",
+      "word": "坐",
+      "char_ids": [
+        "c078"
+      ],
+      "pinyin_tone": "zuò",
+      "pinyin_plain": "zuo",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 37,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "sentarse",
+      "game_ready": true
+    },
+    {
+      "id": "w038",
+      "word": "站",
+      "char_ids": [
+        "c079"
+      ],
+      "pinyin_tone": "zhàn",
+      "pinyin_plain": "zhan",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 38,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "estar de pie",
+      "game_ready": true
+    },
+    {
+      "id": "w039",
+      "word": "睡",
+      "char_ids": [
+        "c080"
+      ],
+      "pinyin_tone": "shuì",
+      "pinyin_plain": "shui",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 39,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "dormir",
+      "game_ready": true
+    },
+    {
+      "id": "w040",
+      "word": "买",
+      "char_ids": [
+        "c081"
+      ],
+      "pinyin_tone": "mǎi",
+      "pinyin_plain": "mai",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 40,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "comprar",
+      "game_ready": true
+    },
+    {
+      "id": "w041",
+      "word": "卖",
+      "char_ids": [
+        "c082"
+      ],
+      "pinyin_tone": "mài",
+      "pinyin_plain": "mai",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 41,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "vender",
+      "game_ready": true
+    },
+    {
+      "id": "w042",
+      "word": "开",
+      "char_ids": [
+        "c083"
+      ],
+      "pinyin_tone": "kāi",
+      "pinyin_plain": "kai",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 42,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "abrir",
+      "game_ready": true
+    },
+    {
+      "id": "w043",
+      "word": "关",
+      "char_ids": [
+        "c084"
+      ],
+      "pinyin_tone": "guān",
+      "pinyin_plain": "guan",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 43,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "cerrar",
+      "game_ready": true
+    },
+    {
+      "id": "w044",
+      "word": "来",
+      "char_ids": [
+        "c085"
+      ],
+      "pinyin_tone": "lái",
+      "pinyin_plain": "lai",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 44,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "venir",
+      "game_ready": true
+    },
+    {
+      "id": "w045",
+      "word": "去",
+      "char_ids": [
+        "c086"
+      ],
+      "pinyin_tone": "qù",
+      "pinyin_plain": "qu",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 45,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "ir",
+      "game_ready": true
+    },
+    {
+      "id": "w046",
+      "word": "回",
+      "char_ids": [
+        "c087"
+      ],
+      "pinyin_tone": "huí",
+      "pinyin_plain": "hui",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 46,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "volver",
+      "game_ready": true
+    },
+    {
+      "id": "w047",
+      "word": "做",
+      "char_ids": [
+        "c088"
+      ],
+      "pinyin_tone": "zuò",
+      "pinyin_plain": "zuo",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 47,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "hacer",
+      "game_ready": true
+    },
+    {
+      "id": "w048",
+      "word": "玩",
+      "char_ids": [
+        "c089"
+      ],
+      "pinyin_tone": "wán",
+      "pinyin_plain": "wan",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 48,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "jugar",
+      "game_ready": true
+    },
+    {
+      "id": "w049",
+      "word": "学",
+      "char_ids": [
+        "c090"
+      ],
+      "pinyin_tone": "xué",
+      "pinyin_plain": "xue",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 49,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "estudiar",
+      "game_ready": true
+    },
+    {
+      "id": "w050",
+      "word": "洗",
+      "char_ids": [
+        "c091"
+      ],
+      "pinyin_tone": "xǐ",
+      "pinyin_plain": "xi",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 50,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "lavar",
+      "game_ready": true
+    },
+    {
+      "id": "w051",
+      "word": "穿",
+      "char_ids": [
+        "c092"
+      ],
+      "pinyin_tone": "chuān",
+      "pinyin_plain": "chuan",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 51,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "ponerse",
+      "game_ready": true
+    },
+    {
+      "id": "w052",
+      "word": "拿",
+      "char_ids": [
+        "c093"
+      ],
+      "pinyin_tone": "ná",
+      "pinyin_plain": "na",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 52,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "tomar",
+      "game_ready": true
+    },
+    {
+      "id": "w053",
+      "word": "给",
+      "char_ids": [
+        "c094"
+      ],
+      "pinyin_tone": "gěi",
+      "pinyin_plain": "gei",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 53,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "dar",
+      "game_ready": true
+    },
+    {
+      "id": "w054",
+      "word": "找",
+      "char_ids": [
+        "c095"
+      ],
+      "pinyin_tone": "zhǎo",
+      "pinyin_plain": "zhao",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 54,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "buscar",
+      "game_ready": true
+    },
+    {
+      "id": "w055",
+      "word": "等",
+      "char_ids": [
+        "c096"
+      ],
+      "pinyin_tone": "děng",
+      "pinyin_plain": "deng",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 55,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "esperar",
+      "game_ready": true
+    },
+    {
+      "id": "w056",
+      "word": "叫",
+      "char_ids": [
+        "c097"
+      ],
+      "pinyin_tone": "jiào",
+      "pinyin_plain": "jiao",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 56,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "llamar",
+      "game_ready": true
+    },
+    {
+      "id": "w057",
+      "word": "起床",
+      "char_ids": [
+        "c098",
+        "c099"
+      ],
+      "pinyin_tone": "qǐ chuáng",
+      "pinyin_plain": "qichuang",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 57,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "levantarse",
+      "game_ready": true
+    },
+    {
+      "id": "w058",
+      "word": "睡觉",
+      "char_ids": [
+        "c080",
+        "c100"
+      ],
+      "pinyin_tone": "shuì jiào",
+      "pinyin_plain": "shuijiao",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 58,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "dormir",
+      "game_ready": true
+    },
+    {
+      "id": "w059",
+      "word": "吃饭",
+      "char_ids": [
+        "c068",
+        "c101"
+      ],
+      "pinyin_tone": "chī fàn",
+      "pinyin_plain": "chifan",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 59,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "comer",
+      "game_ready": true
+    },
+    {
+      "id": "w060",
+      "word": "喝水",
+      "char_ids": [
+        "c069",
+        "c047"
+      ],
+      "pinyin_tone": "hē shuǐ",
+      "pinyin_plain": "heshui",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 60,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "beber agua",
+      "game_ready": true
+    },
+    {
+      "id": "w061",
+      "word": "洗手",
+      "char_ids": [
+        "c091",
+        "c102"
+      ],
+      "pinyin_tone": "xǐ shǒu",
+      "pinyin_plain": "xishou",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 61,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "lavarse las manos",
+      "game_ready": true
+    },
+    {
+      "id": "w062",
+      "word": "回家",
+      "char_ids": [
+        "c087",
+        "c103"
+      ],
+      "pinyin_tone": "huí jiā",
+      "pinyin_plain": "huijia",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 62,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "volver a casa",
+      "game_ready": true
+    },
+    {
+      "id": "w063",
+      "word": "上学",
+      "char_ids": [
+        "c030",
+        "c090"
+      ],
+      "pinyin_tone": "shàng xué",
+      "pinyin_plain": "shangxue",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 63,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "ir a la escuela",
+      "game_ready": true
+    },
+    {
+      "id": "w064",
+      "word": "放学",
+      "char_ids": [
+        "c104",
+        "c090"
+      ],
+      "pinyin_tone": "fàng xué",
+      "pinyin_plain": "fangxue",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 64,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "salir de clase",
+      "game_ready": true
+    },
+    {
+      "id": "w065",
+      "word": "开门",
+      "char_ids": [
+        "c083",
+        "c105"
+      ],
+      "pinyin_tone": "kāi mén",
+      "pinyin_plain": "kaimen",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 65,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "abrir la puerta",
+      "game_ready": true
+    },
+    {
+      "id": "w066",
+      "word": "关门",
+      "char_ids": [
+        "c084",
+        "c105"
+      ],
+      "pinyin_tone": "guān mén",
+      "pinyin_plain": "guanmen",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 66,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "cerrar la puerta",
+      "game_ready": true
+    },
+    {
+      "id": "w067",
+      "word": "看书",
+      "char_ids": [
+        "c070",
+        "c106"
+      ],
+      "pinyin_tone": "kàn shū",
+      "pinyin_plain": "kanshu",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 67,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "leer un libro",
+      "game_ready": true
+    },
+    {
+      "id": "w068",
+      "word": "说话",
+      "char_ids": [
+        "c072",
+        "c107"
+      ],
+      "pinyin_tone": "shuō huà",
+      "pinyin_plain": "shuohua",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 68,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "hablar",
+      "game_ready": true
+    },
+    {
+      "id": "w069",
+      "word": "走路",
+      "char_ids": [
+        "c075",
+        "c108"
+      ],
+      "pinyin_tone": "zǒu lù",
+      "pinyin_plain": "zoulu",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 69,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "caminar",
+      "game_ready": true
+    },
+    {
+      "id": "w070",
+      "word": "跑步",
+      "char_ids": [
+        "c076",
+        "c109"
+      ],
+      "pinyin_tone": "pǎo bù",
+      "pinyin_plain": "paobu",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 70,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "correr",
+      "game_ready": true
+    },
+    {
+      "id": "w071",
+      "word": "学习",
+      "char_ids": [
+        "c090",
+        "c110"
+      ],
+      "pinyin_tone": "xué xí",
+      "pinyin_plain": "xuexi",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 71,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "estudiar",
+      "game_ready": true
+    },
+    {
+      "id": "w072",
+      "word": "工作",
+      "char_ids": [
+        "c111",
+        "c112"
+      ],
+      "pinyin_tone": "gōng zuò",
+      "pinyin_plain": "gongzuo",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 72,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "trabajar",
+      "game_ready": true
+    },
+    {
+      "id": "w073",
+      "word": "休息",
+      "char_ids": [
+        "c113",
+        "c114"
+      ],
+      "pinyin_tone": "xiū xi",
+      "pinyin_plain": "xiuxi",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 73,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "descansar",
+      "game_ready": true
+    },
+    {
+      "id": "w074",
+      "word": "爸爸",
+      "char_ids": [
+        "c115",
+        "c115"
+      ],
+      "pinyin_tone": "bà ba",
+      "pinyin_plain": "baba",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 74,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "papá",
+      "game_ready": true
+    },
+    {
+      "id": "w075",
+      "word": "妈妈",
+      "char_ids": [
+        "c116",
+        "c116"
+      ],
+      "pinyin_tone": "mā ma",
+      "pinyin_plain": "mama",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 75,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "mamá",
+      "game_ready": true
+    },
+    {
+      "id": "w076",
+      "word": "哥哥",
+      "char_ids": [
+        "c117",
+        "c117"
+      ],
+      "pinyin_tone": "gē ge",
+      "pinyin_plain": "gege",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 76,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "hermano mayor",
+      "game_ready": true
+    },
+    {
+      "id": "w077",
+      "word": "姐姐",
+      "char_ids": [
+        "c118",
+        "c118"
+      ],
+      "pinyin_tone": "jiě jie",
+      "pinyin_plain": "jiejie",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 77,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "hermana mayor",
+      "game_ready": true
+    },
+    {
+      "id": "w078",
+      "word": "弟弟",
+      "char_ids": [
+        "c119",
+        "c119"
+      ],
+      "pinyin_tone": "dì di",
+      "pinyin_plain": "didi",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 78,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "hermano menor",
+      "game_ready": true
+    },
+    {
+      "id": "w079",
+      "word": "妹妹",
+      "char_ids": [
+        "c120",
+        "c120"
+      ],
+      "pinyin_tone": "mèi mei",
+      "pinyin_plain": "meimei",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 79,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "hermana menor",
+      "game_ready": true
+    },
+    {
+      "id": "w080",
+      "word": "爷爷",
+      "char_ids": [
+        "c121",
+        "c121"
+      ],
+      "pinyin_tone": "yé ye",
+      "pinyin_plain": "yeye",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 80,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "abuelo paterno",
+      "game_ready": true
+    },
+    {
+      "id": "w081",
+      "word": "奶奶",
+      "char_ids": [
+        "c122",
+        "c122"
+      ],
+      "pinyin_tone": "nǎi nai",
+      "pinyin_plain": "nainai",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 81,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "abuela paterna",
+      "game_ready": true
+    },
+    {
+      "id": "w082",
+      "word": "儿子",
+      "char_ids": [
+        "c123",
+        "c044"
+      ],
+      "pinyin_tone": "ér zi",
+      "pinyin_plain": "erzi",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 82,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "hijo",
+      "game_ready": true
+    },
+    {
+      "id": "w083",
+      "word": "女儿",
+      "char_ids": [
+        "c124",
+        "c123"
+      ],
+      "pinyin_tone": "nǚ ér",
+      "pinyin_plain": "nüer",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 83,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "hija",
+      "game_ready": true
+    },
+    {
+      "id": "w084",
+      "word": "家人",
+      "char_ids": [
+        "c103",
+        "c028"
+      ],
+      "pinyin_tone": "jiā rén",
+      "pinyin_plain": "jiaren",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 84,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "familia",
+      "game_ready": true
+    },
+    {
+      "id": "w085",
+      "word": "孩子",
+      "char_ids": [
+        "c125",
+        "c044"
+      ],
+      "pinyin_tone": "hái zi",
+      "pinyin_plain": "haizi",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 85,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "niño",
+      "game_ready": true
+    },
+    {
+      "id": "w086",
+      "word": "叔叔",
+      "char_ids": [
+        "c126",
+        "c126"
+      ],
+      "pinyin_tone": "shū shu",
+      "pinyin_plain": "shushu",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 86,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "tío",
+      "game_ready": true
+    },
+    {
+      "id": "w087",
+      "word": "阿姨",
+      "char_ids": [
+        "c127",
+        "c128"
+      ],
+      "pinyin_tone": "ā yí",
+      "pinyin_plain": "ayi",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 87,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "tía",
+      "game_ready": true
+    },
+    {
+      "id": "w088",
+      "word": "父母",
+      "char_ids": [
+        "c129",
+        "c130"
+      ],
+      "pinyin_tone": "fù mǔ",
+      "pinyin_plain": "fumu",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 88,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "padres",
+      "game_ready": true
+    },
+    {
+      "id": "w089",
+      "word": "宝宝",
+      "char_ids": [
+        "c131",
+        "c131"
+      ],
+      "pinyin_tone": "bǎo bao",
+      "pinyin_plain": "baobao",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 89,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "bebé",
+      "game_ready": true
+    },
+    {
+      "id": "w090",
+      "word": "先生",
+      "char_ids": [
+        "c132",
+        "c133"
+      ],
+      "pinyin_tone": "xiān shēng",
+      "pinyin_plain": "xiansheng",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 90,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "señor",
+      "game_ready": true
+    },
+    {
+      "id": "w091",
+      "word": "朋友",
+      "char_ids": [
+        "c134",
+        "c135"
+      ],
+      "pinyin_tone": "péng yǒu",
+      "pinyin_plain": "pengyou",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 91,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "amigo",
+      "game_ready": true
+    },
+    {
+      "id": "w092",
+      "word": "书",
+      "char_ids": [
+        "c106"
+      ],
+      "pinyin_tone": "shū",
+      "pinyin_plain": "shu",
+      "pos": "名词",
+      "categories": [
+        "学校-文具"
+      ],
+      "freq_rank": 92,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "libro",
+      "game_ready": true
+    },
+    {
+      "id": "w093",
+      "word": "笔",
+      "char_ids": [
+        "c136"
+      ],
+      "pinyin_tone": "bǐ",
+      "pinyin_plain": "bi",
+      "pos": "名词",
+      "categories": [
+        "学校-文具"
+      ],
+      "freq_rank": 93,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "bolígrafo",
+      "game_ready": true
+    },
+    {
+      "id": "w094",
+      "word": "本子",
+      "char_ids": [
+        "c137",
+        "c044"
+      ],
+      "pinyin_tone": "běn zi",
+      "pinyin_plain": "benzi",
+      "pos": "名词",
+      "categories": [
+        "学校-文具"
+      ],
+      "freq_rank": 94,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "cuaderno",
+      "game_ready": true
+    },
+    {
+      "id": "w095",
+      "word": "铅笔",
+      "char_ids": [
+        "c138",
+        "c136"
+      ],
+      "pinyin_tone": "qiān bǐ",
+      "pinyin_plain": "qianbi",
+      "pos": "名词",
+      "categories": [
+        "学校-文具"
+      ],
+      "freq_rank": 95,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "lápiz",
+      "game_ready": true
+    },
+    {
+      "id": "w096",
+      "word": "橡皮",
+      "char_ids": [
+        "c139",
+        "c140"
+      ],
+      "pinyin_tone": "xiàng pí",
+      "pinyin_plain": "xiangpi",
+      "pos": "名词",
+      "categories": [
+        "学校-文具"
+      ],
+      "freq_rank": 96,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "goma de borrar",
+      "game_ready": true
+    },
+    {
+      "id": "w097",
+      "word": "尺子",
+      "char_ids": [
+        "c141",
+        "c044"
+      ],
+      "pinyin_tone": "chǐ zi",
+      "pinyin_plain": "chizi",
+      "pos": "名词",
+      "categories": [
+        "学校-文具"
+      ],
+      "freq_rank": 97,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "regla",
+      "game_ready": true
+    },
+    {
+      "id": "w098",
+      "word": "书包",
+      "char_ids": [
+        "c106",
+        "c142"
+      ],
+      "pinyin_tone": "shū bāo",
+      "pinyin_plain": "shubao",
+      "pos": "名词",
+      "categories": [
+        "学校-文具"
+      ],
+      "freq_rank": 98,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "mochila",
+      "game_ready": true
+    },
+    {
+      "id": "w099",
+      "word": "桌子",
+      "char_ids": [
+        "c143",
+        "c044"
+      ],
+      "pinyin_tone": "zhuō zi",
+      "pinyin_plain": "zhuozi",
+      "pos": "名词",
+      "categories": [
+        "学校-文具"
+      ],
+      "freq_rank": 99,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "mesa",
+      "game_ready": true
+    },
+    {
+      "id": "w100",
+      "word": "椅子",
+      "char_ids": [
+        "c144",
+        "c044"
+      ],
+      "pinyin_tone": "yǐ zi",
+      "pinyin_plain": "yizi",
+      "pos": "名词",
+      "categories": [
+        "学校-文具"
+      ],
+      "freq_rank": 100,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "silla",
+      "game_ready": true
+    },
+    {
+      "id": "w101",
+      "word": "纸",
+      "char_ids": [
+        "c145"
+      ],
+      "pinyin_tone": "zhǐ",
+      "pinyin_plain": "zhi",
+      "pos": "名词",
+      "categories": [
+        "学校-文具"
+      ],
+      "freq_rank": 101,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "papel",
+      "game_ready": true
+    },
+    {
+      "id": "w102",
+      "word": "学校",
+      "char_ids": [
+        "c090",
+        "c146"
+      ],
+      "pinyin_tone": "xué xiào",
+      "pinyin_plain": "xuexiao",
+      "pos": "名词",
+      "categories": [
+        "学校-文具"
+      ],
+      "freq_rank": 102,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "escuela",
+      "game_ready": true
+    },
+    {
+      "id": "w103",
+      "word": "老师",
+      "char_ids": [
+        "c063",
+        "c147"
+      ],
+      "pinyin_tone": "lǎo shī",
+      "pinyin_plain": "laoshi",
+      "pos": "名词",
+      "categories": [
+        "学校-文具"
+      ],
+      "freq_rank": 103,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "profesor",
+      "game_ready": true
+    },
+    {
+      "id": "w104",
+      "word": "学生",
+      "char_ids": [
+        "c090",
+        "c133"
+      ],
+      "pinyin_tone": "xué shēng",
+      "pinyin_plain": "xuesheng",
+      "pos": "名词",
+      "categories": [
+        "学校-文具"
+      ],
+      "freq_rank": 104,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "estudiante",
+      "game_ready": true
+    },
+    {
+      "id": "w105",
+      "word": "课",
+      "char_ids": [
+        "c148"
+      ],
+      "pinyin_tone": "kè",
+      "pinyin_plain": "ke",
+      "pos": "名词",
+      "categories": [
+        "学校-文具"
+      ],
+      "freq_rank": 105,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "clase",
+      "game_ready": true
+    },
+    {
+      "id": "w106",
+      "word": "作业",
+      "char_ids": [
+        "c112",
+        "c149"
+      ],
+      "pinyin_tone": "zuò yè",
+      "pinyin_plain": "zuoye",
+      "pos": "名词",
+      "categories": [
+        "学校-文具"
+      ],
+      "freq_rank": 106,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "deberes",
+      "game_ready": true
+    },
+    {
+      "id": "w107",
+      "word": "汉字",
+      "char_ids": [
+        "c150",
+        "c151"
+      ],
+      "pinyin_tone": "hàn zì",
+      "pinyin_plain": "hanzi",
+      "pos": "名词",
+      "categories": [
+        "学校-文具"
+      ],
+      "freq_rank": 107,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "carácter chino",
+      "game_ready": true
+    },
+    {
+      "id": "w108",
+      "word": "电脑",
+      "char_ids": [
+        "c152",
+        "c153"
+      ],
+      "pinyin_tone": "diàn nǎo",
+      "pinyin_plain": "diannao",
+      "pos": "名词",
+      "categories": [
+        "学校-文具"
+      ],
+      "freq_rank": 108,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "ordenador",
+      "game_ready": true
+    },
+    {
+      "id": "w109",
+      "word": "一",
+      "char_ids": [
+        "c154"
+      ],
+      "pinyin_tone": "yī",
+      "pinyin_plain": "yi",
+      "pos": "数词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 109,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "uno",
+      "game_ready": true
+    },
+    {
+      "id": "w110",
+      "word": "二",
+      "char_ids": [
+        "c155"
+      ],
+      "pinyin_tone": "èr",
+      "pinyin_plain": "er",
+      "pos": "数词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 110,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "dos",
+      "game_ready": true
+    },
+    {
+      "id": "w111",
+      "word": "三",
+      "char_ids": [
+        "c156"
+      ],
+      "pinyin_tone": "sān",
+      "pinyin_plain": "san",
+      "pos": "数词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 111,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "tres",
+      "game_ready": true
+    },
+    {
+      "id": "w112",
+      "word": "四",
+      "char_ids": [
+        "c157"
+      ],
+      "pinyin_tone": "sì",
+      "pinyin_plain": "si",
+      "pos": "数词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 112,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "cuatro",
+      "game_ready": true
+    },
+    {
+      "id": "w113",
+      "word": "五",
+      "char_ids": [
+        "c158"
+      ],
+      "pinyin_tone": "wǔ",
+      "pinyin_plain": "wu",
+      "pos": "数词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 113,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "cinco",
+      "game_ready": true
+    },
+    {
+      "id": "w114",
+      "word": "六",
+      "char_ids": [
+        "c159"
+      ],
+      "pinyin_tone": "liù",
+      "pinyin_plain": "liu",
+      "pos": "数词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 114,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "seis",
+      "game_ready": true
+    },
+    {
+      "id": "w115",
+      "word": "七",
+      "char_ids": [
+        "c160"
+      ],
+      "pinyin_tone": "qī",
+      "pinyin_plain": "qi",
+      "pos": "数词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 115,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "siete",
+      "game_ready": true
+    },
+    {
+      "id": "w116",
+      "word": "八",
+      "char_ids": [
+        "c161"
+      ],
+      "pinyin_tone": "bā",
+      "pinyin_plain": "ba",
+      "pos": "数词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 116,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "ocho",
+      "game_ready": true
+    },
+    {
+      "id": "w117",
+      "word": "九",
+      "char_ids": [
+        "c162"
+      ],
+      "pinyin_tone": "jiǔ",
+      "pinyin_plain": "jiu",
+      "pos": "数词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 117,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "nueve",
+      "game_ready": true
+    },
+    {
+      "id": "w118",
+      "word": "十",
+      "char_ids": [
+        "c163"
+      ],
+      "pinyin_tone": "shí",
+      "pinyin_plain": "shi",
+      "pos": "数词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 118,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "diez",
+      "game_ready": true
+    },
+    {
+      "id": "w119",
+      "word": "百",
+      "char_ids": [
+        "c164"
+      ],
+      "pinyin_tone": "bǎi",
+      "pinyin_plain": "bai",
+      "pos": "数词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 119,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "cien",
+      "game_ready": true
+    },
+    {
+      "id": "w120",
+      "word": "千",
+      "char_ids": [
+        "c165"
+      ],
+      "pinyin_tone": "qiān",
+      "pinyin_plain": "qian",
+      "pos": "数词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 120,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "mil",
+      "game_ready": true
+    },
+    {
+      "id": "w121",
+      "word": "万",
+      "char_ids": [
+        "c166"
+      ],
+      "pinyin_tone": "wàn",
+      "pinyin_plain": "wan",
+      "pos": "数词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 121,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "diez mil",
+      "game_ready": true
+    },
+    {
+      "id": "w122",
+      "word": "零",
+      "char_ids": [
+        "c167"
+      ],
+      "pinyin_tone": "líng",
+      "pinyin_plain": "ling",
+      "pos": "数词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 122,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "cero",
+      "game_ready": true
+    },
+    {
+      "id": "w123",
+      "word": "两",
+      "char_ids": [
+        "c168"
+      ],
+      "pinyin_tone": "liǎng",
+      "pinyin_plain": "liang",
+      "pos": "数词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 123,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "dos",
+      "game_ready": true
+    },
+    {
+      "id": "w124",
+      "word": "今天",
+      "char_ids": [
+        "c169",
+        "c170"
+      ],
+      "pinyin_tone": "jīn tiān",
+      "pinyin_plain": "jintian",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 124,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "hoy",
+      "game_ready": true
+    },
+    {
+      "id": "w125",
+      "word": "明天",
+      "char_ids": [
+        "c171",
+        "c170"
+      ],
+      "pinyin_tone": "míng tiān",
+      "pinyin_plain": "mingtian",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 125,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "mañana",
+      "game_ready": true
+    },
+    {
+      "id": "w126",
+      "word": "昨天",
+      "char_ids": [
+        "c172",
+        "c170"
+      ],
+      "pinyin_tone": "zuó tiān",
+      "pinyin_plain": "zuotian",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 126,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "ayer",
+      "game_ready": true
+    },
+    {
+      "id": "w127",
+      "word": "早上",
+      "char_ids": [
+        "c173",
+        "c030"
+      ],
+      "pinyin_tone": "zǎo shàng",
+      "pinyin_plain": "zaoshang",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 127,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "por la mañana",
+      "game_ready": true
+    },
+    {
+      "id": "w128",
+      "word": "晚上",
+      "char_ids": [
+        "c174",
+        "c030"
+      ],
+      "pinyin_tone": "wǎn shàng",
+      "pinyin_plain": "wanshang",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 128,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "por la noche",
+      "game_ready": true
+    },
+    {
+      "id": "w129",
+      "word": "中午",
+      "char_ids": [
+        "c032",
+        "c175"
+      ],
+      "pinyin_tone": "zhōng wǔ",
+      "pinyin_plain": "zhongwu",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 129,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "mediodía",
+      "game_ready": true
+    },
+    {
+      "id": "w130",
+      "word": "现在",
+      "char_ids": [
+        "c176",
+        "c013"
+      ],
+      "pinyin_tone": "xiàn zài",
+      "pinyin_plain": "xianzai",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 130,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "ahora",
+      "game_ready": true
+    },
+    {
+      "id": "w131",
+      "word": "时候",
+      "char_ids": [
+        "c177",
+        "c178"
+      ],
+      "pinyin_tone": "shí hòu",
+      "pinyin_plain": "shihou",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 131,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "momento",
+      "game_ready": true
+    },
+    {
+      "id": "w132",
+      "word": "年",
+      "char_ids": [
+        "c179"
+      ],
+      "pinyin_tone": "nián",
+      "pinyin_plain": "nian",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 132,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "año",
+      "game_ready": true
+    },
+    {
+      "id": "w133",
+      "word": "月",
+      "char_ids": [
+        "c180"
+      ],
+      "pinyin_tone": "yuè",
+      "pinyin_plain": "yue",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 133,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "mes",
+      "game_ready": true
+    },
+    {
+      "id": "w134",
+      "word": "日",
+      "char_ids": [
+        "c181"
+      ],
+      "pinyin_tone": "rì",
+      "pinyin_plain": "ri",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 134,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "día",
+      "game_ready": true
+    },
+    {
+      "id": "w135",
+      "word": "星期",
+      "char_ids": [
+        "c182",
+        "c183"
+      ],
+      "pinyin_tone": "xīng qī",
+      "pinyin_plain": "xingqi",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 135,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "semana",
+      "game_ready": true
+    },
+    {
+      "id": "w136",
+      "word": "小时",
+      "char_ids": [
+        "c184",
+        "c177"
+      ],
+      "pinyin_tone": "xiǎo shí",
+      "pinyin_plain": "xiaoshi",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 136,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "hora",
+      "game_ready": true
+    },
+    {
+      "id": "w137",
+      "word": "分钟",
+      "char_ids": [
+        "c185",
+        "c186"
+      ],
+      "pinyin_tone": "fēn zhōng",
+      "pinyin_plain": "fenzhong",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 137,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "minuto",
+      "game_ready": true
+    },
+    {
+      "id": "w138",
+      "word": "点",
+      "char_ids": [
+        "c187"
+      ],
+      "pinyin_tone": "diǎn",
+      "pinyin_plain": "dian",
+      "pos": "量词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 138,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "en punto",
+      "game_ready": true
+    },
+    {
+      "id": "w139",
+      "word": "半",
+      "char_ids": [
+        "c188"
+      ],
+      "pinyin_tone": "bàn",
+      "pinyin_plain": "ban",
+      "pos": "数词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 139,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "mitad",
+      "game_ready": true
+    },
+    {
+      "id": "w140",
+      "word": "上午",
+      "char_ids": [
+        "c030",
+        "c175"
+      ],
+      "pinyin_tone": "shàng wǔ",
+      "pinyin_plain": "shangwu",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 140,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "mañana",
+      "game_ready": true
+    },
+    {
+      "id": "w141",
+      "word": "下午",
+      "char_ids": [
+        "c031",
+        "c175"
+      ],
+      "pinyin_tone": "xià wǔ",
+      "pinyin_plain": "xiawu",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 141,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "tarde",
+      "game_ready": true
+    },
+    {
+      "id": "w142",
+      "word": "生日",
+      "char_ids": [
+        "c133",
+        "c181"
+      ],
+      "pinyin_tone": "shēng rì",
+      "pinyin_plain": "shengri",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 142,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "cumpleaños",
+      "game_ready": true
+    },
+    {
+      "id": "w143",
+      "word": "周末",
+      "char_ids": [
+        "c189",
+        "c190"
+      ],
+      "pinyin_tone": "zhōu mò",
+      "pinyin_plain": "zhoumo",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 143,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "fin de semana",
+      "game_ready": true
+    },
+    {
+      "id": "w144",
+      "word": "红",
+      "char_ids": [
+        "c191"
+      ],
+      "pinyin_tone": "hóng",
+      "pinyin_plain": "hong",
+      "pos": "形容词",
+      "categories": [
+        "颜色与形状"
+      ],
+      "freq_rank": 144,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "rojo",
+      "game_ready": true
+    },
+    {
+      "id": "w145",
+      "word": "黄",
+      "char_ids": [
+        "c192"
+      ],
+      "pinyin_tone": "huáng",
+      "pinyin_plain": "huang",
+      "pos": "形容词",
+      "categories": [
+        "颜色与形状"
+      ],
+      "freq_rank": 145,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "amarillo",
+      "game_ready": true
+    },
+    {
+      "id": "w146",
+      "word": "蓝",
+      "char_ids": [
+        "c193"
+      ],
+      "pinyin_tone": "lán",
+      "pinyin_plain": "lan",
+      "pos": "形容词",
+      "categories": [
+        "颜色与形状"
+      ],
+      "freq_rank": 146,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "azul",
+      "game_ready": true
+    },
+    {
+      "id": "w147",
+      "word": "绿",
+      "char_ids": [
+        "c194"
+      ],
+      "pinyin_tone": "lǜ",
+      "pinyin_plain": "lü",
+      "pos": "形容词",
+      "categories": [
+        "颜色与形状"
+      ],
+      "freq_rank": 147,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "verde",
+      "game_ready": true
+    },
+    {
+      "id": "w148",
+      "word": "白",
+      "char_ids": [
+        "c195"
+      ],
+      "pinyin_tone": "bái",
+      "pinyin_plain": "bai",
+      "pos": "形容词",
+      "categories": [
+        "颜色与形状"
+      ],
+      "freq_rank": 148,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "blanco",
+      "game_ready": true
+    },
+    {
+      "id": "w149",
+      "word": "黑",
+      "char_ids": [
+        "c196"
+      ],
+      "pinyin_tone": "hēi",
+      "pinyin_plain": "hei",
+      "pos": "形容词",
+      "categories": [
+        "颜色与形状"
+      ],
+      "freq_rank": 149,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "negro",
+      "game_ready": true
+    },
+    {
+      "id": "w150",
+      "word": "颜色",
+      "char_ids": [
+        "c197",
+        "c198"
+      ],
+      "pinyin_tone": "yán sè",
+      "pinyin_plain": "yanse",
+      "pos": "名词",
+      "categories": [
+        "颜色与形状"
+      ],
+      "freq_rank": 150,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "color",
+      "game_ready": true
+    },
+    {
+      "id": "w151",
+      "word": "圆",
+      "char_ids": [
+        "c199"
+      ],
+      "pinyin_tone": "yuán",
+      "pinyin_plain": "yuan",
+      "pos": "形容词",
+      "categories": [
+        "颜色与形状"
+      ],
+      "freq_rank": 151,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "redondo",
+      "game_ready": true
+    },
+    {
+      "id": "w152",
+      "word": "方",
+      "char_ids": [
+        "c200"
+      ],
+      "pinyin_tone": "fāng",
+      "pinyin_plain": "fang",
+      "pos": "形容词",
+      "categories": [
+        "颜色与形状"
+      ],
+      "freq_rank": 152,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "cuadrado",
+      "game_ready": true
+    },
+    {
+      "id": "w153",
+      "word": "长",
+      "char_ids": [
+        "c201"
+      ],
+      "pinyin_tone": "cháng",
+      "pinyin_plain": "chang",
+      "pos": "形容词",
+      "categories": [
+        "颜色与形状"
+      ],
+      "freq_rank": 153,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "largo",
+      "game_ready": true
+    },
+    {
+      "id": "w154",
+      "word": "短",
+      "char_ids": [
+        "c202"
+      ],
+      "pinyin_tone": "duǎn",
+      "pinyin_plain": "duan",
+      "pos": "形容词",
+      "categories": [
+        "颜色与形状"
+      ],
+      "freq_rank": 154,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "corto",
+      "game_ready": true
+    },
+    {
+      "id": "w155",
+      "word": "大",
+      "char_ids": [
+        "c065"
+      ],
+      "pinyin_tone": "dà",
+      "pinyin_plain": "da",
+      "pos": "形容词",
+      "categories": [
+        "颜色与形状"
+      ],
+      "freq_rank": 155,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "grande",
+      "game_ready": true
+    },
+    {
+      "id": "w156",
+      "word": "小",
+      "char_ids": [
+        "c184"
+      ],
+      "pinyin_tone": "xiǎo",
+      "pinyin_plain": "xiao",
+      "pos": "形容词",
+      "categories": [
+        "颜色与形状"
+      ],
+      "freq_rank": 156,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "pequeño",
+      "game_ready": true
+    },
+    {
+      "id": "w157",
+      "word": "高",
+      "char_ids": [
+        "c203"
+      ],
+      "pinyin_tone": "gāo",
+      "pinyin_plain": "gao",
+      "pos": "形容词",
+      "categories": [
+        "颜色与形状"
+      ],
+      "freq_rank": 157,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "alto",
+      "game_ready": true
+    },
+    {
+      "id": "w158",
+      "word": "矮",
+      "char_ids": [
+        "c204"
+      ],
+      "pinyin_tone": "ǎi",
+      "pinyin_plain": "ai",
+      "pos": "形容词",
+      "categories": [
+        "颜色与形状"
+      ],
+      "freq_rank": 158,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "bajo",
+      "game_ready": true
+    },
+    {
+      "id": "w159",
+      "word": "红色",
+      "char_ids": [
+        "c191",
+        "c198"
+      ],
+      "pinyin_tone": "hóng sè",
+      "pinyin_plain": "hongse",
+      "pos": "名词",
+      "categories": [
+        "颜色与形状"
+      ],
+      "freq_rank": 159,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "rojo",
+      "game_ready": true
+    },
+    {
+      "id": "w160",
+      "word": "黄色",
+      "char_ids": [
+        "c192",
+        "c198"
+      ],
+      "pinyin_tone": "huáng sè",
+      "pinyin_plain": "huangse",
+      "pos": "名词",
+      "categories": [
+        "颜色与形状"
+      ],
+      "freq_rank": 160,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "amarillo",
+      "game_ready": true
+    },
+    {
+      "id": "w161",
+      "word": "蓝色",
+      "char_ids": [
+        "c193",
+        "c198"
+      ],
+      "pinyin_tone": "lán sè",
+      "pinyin_plain": "lanse",
+      "pos": "名词",
+      "categories": [
+        "颜色与形状"
+      ],
+      "freq_rank": 161,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "azul",
+      "game_ready": true
+    },
+    {
+      "id": "w162",
+      "word": "绿色",
+      "char_ids": [
+        "c194",
+        "c198"
+      ],
+      "pinyin_tone": "lǜ sè",
+      "pinyin_plain": "lüse",
+      "pos": "名词",
+      "categories": [
+        "颜色与形状"
+      ],
+      "freq_rank": 162,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "verde",
+      "game_ready": true
+    },
+    {
+      "id": "w163",
+      "word": "白色",
+      "char_ids": [
+        "c195",
+        "c198"
+      ],
+      "pinyin_tone": "bái sè",
+      "pinyin_plain": "baise",
+      "pos": "名词",
+      "categories": [
+        "颜色与形状"
+      ],
+      "freq_rank": 163,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "blanco",
+      "game_ready": true
+    },
+    {
+      "id": "w164",
+      "word": "黑色",
+      "char_ids": [
+        "c196",
+        "c198"
+      ],
+      "pinyin_tone": "hēi sè",
+      "pinyin_plain": "heise",
+      "pos": "名词",
+      "categories": [
+        "颜色与形状"
+      ],
+      "freq_rank": 164,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "negro",
+      "game_ready": true
+    },
+    {
+      "id": "w165",
+      "word": "头",
+      "char_ids": [
+        "c205"
+      ],
+      "pinyin_tone": "tóu",
+      "pinyin_plain": "tou",
+      "pos": "名词",
+      "categories": [
+        "身体部位"
+      ],
+      "freq_rank": 165,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "cabeza",
+      "game_ready": true
+    },
+    {
+      "id": "w166",
+      "word": "眼睛",
+      "char_ids": [
+        "c206",
+        "c207"
+      ],
+      "pinyin_tone": "yǎn jīng",
+      "pinyin_plain": "yanjing",
+      "pos": "名词",
+      "categories": [
+        "身体部位"
+      ],
+      "freq_rank": 166,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "ojo",
+      "game_ready": true
+    },
+    {
+      "id": "w167",
+      "word": "耳朵",
+      "char_ids": [
+        "c208",
+        "c209"
+      ],
+      "pinyin_tone": "ěr duo",
+      "pinyin_plain": "erduo",
+      "pos": "名词",
+      "categories": [
+        "身体部位"
+      ],
+      "freq_rank": 167,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "oreja",
+      "game_ready": true
+    },
+    {
+      "id": "w168",
+      "word": "鼻子",
+      "char_ids": [
+        "c210",
+        "c044"
+      ],
+      "pinyin_tone": "bí zi",
+      "pinyin_plain": "bizi",
+      "pos": "名词",
+      "categories": [
+        "身体部位"
+      ],
+      "freq_rank": 168,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "nariz",
+      "game_ready": true
+    },
+    {
+      "id": "w169",
+      "word": "嘴",
+      "char_ids": [
+        "c211"
+      ],
+      "pinyin_tone": "zuǐ",
+      "pinyin_plain": "zui",
+      "pos": "名词",
+      "categories": [
+        "身体部位"
+      ],
+      "freq_rank": 169,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "boca",
+      "game_ready": true
+    },
+    {
+      "id": "w170",
+      "word": "口",
+      "char_ids": [
+        "c212"
+      ],
+      "pinyin_tone": "kǒu",
+      "pinyin_plain": "kou",
+      "pos": "名词",
+      "categories": [
+        "身体部位"
+      ],
+      "freq_rank": 170,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "boca",
+      "game_ready": true
+    },
+    {
+      "id": "w171",
+      "word": "手",
+      "char_ids": [
+        "c102"
+      ],
+      "pinyin_tone": "shǒu",
+      "pinyin_plain": "shou",
+      "pos": "名词",
+      "categories": [
+        "身体部位"
+      ],
+      "freq_rank": 171,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "mano",
+      "game_ready": true
+    },
+    {
+      "id": "w172",
+      "word": "脚",
+      "char_ids": [
+        "c213"
+      ],
+      "pinyin_tone": "jiǎo",
+      "pinyin_plain": "jiao",
+      "pos": "名词",
+      "categories": [
+        "身体部位"
+      ],
+      "freq_rank": 172,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "pie",
+      "game_ready": true
+    },
+    {
+      "id": "w173",
+      "word": "脸",
+      "char_ids": [
+        "c214"
+      ],
+      "pinyin_tone": "liǎn",
+      "pinyin_plain": "lian",
+      "pos": "名词",
+      "categories": [
+        "身体部位"
+      ],
+      "freq_rank": 173,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "cara",
+      "game_ready": true
+    },
+    {
+      "id": "w174",
+      "word": "头发",
+      "char_ids": [
+        "c205",
+        "c215"
+      ],
+      "pinyin_tone": "tóu fa",
+      "pinyin_plain": "toufa",
+      "pos": "名词",
+      "categories": [
+        "身体部位"
+      ],
+      "freq_rank": 174,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "pelo",
+      "game_ready": true
+    },
+    {
+      "id": "w175",
+      "word": "牙齿",
+      "char_ids": [
+        "c216",
+        "c217"
+      ],
+      "pinyin_tone": "yá chǐ",
+      "pinyin_plain": "yachi",
+      "pos": "名词",
+      "categories": [
+        "身体部位"
+      ],
+      "freq_rank": 175,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "diente",
+      "game_ready": true
+    },
+    {
+      "id": "w176",
+      "word": "身体",
+      "char_ids": [
+        "c218",
+        "c219"
+      ],
+      "pinyin_tone": "shēn tǐ",
+      "pinyin_plain": "shenti",
+      "pos": "名词",
+      "categories": [
+        "身体部位"
+      ],
+      "freq_rank": 176,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "cuerpo",
+      "game_ready": true
+    },
+    {
+      "id": "w177",
+      "word": "心",
+      "char_ids": [
+        "c220"
+      ],
+      "pinyin_tone": "xīn",
+      "pinyin_plain": "xin",
+      "pos": "名词",
+      "categories": [
+        "身体部位"
+      ],
+      "freq_rank": 177,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "corazón",
+      "game_ready": true
+    },
+    {
+      "id": "w178",
+      "word": "腿",
+      "char_ids": [
+        "c221"
+      ],
+      "pinyin_tone": "tuǐ",
+      "pinyin_plain": "tui",
+      "pos": "名词",
+      "categories": [
+        "身体部位"
+      ],
+      "freq_rank": 178,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "pierna",
+      "game_ready": true
+    },
+    {
+      "id": "w179",
+      "word": "肚子",
+      "char_ids": [
+        "c222",
+        "c044"
+      ],
+      "pinyin_tone": "dù zǐ",
+      "pinyin_plain": "duzi",
+      "pos": "名词",
+      "categories": [
+        "身体部位"
+      ],
+      "freq_rank": 179,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "barriga",
+      "game_ready": true
+    },
+    {
+      "id": "w180",
+      "word": "手指",
+      "char_ids": [
+        "c102",
+        "c223"
+      ],
+      "pinyin_tone": "shǒu zhǐ",
+      "pinyin_plain": "shouzhi",
+      "pos": "名词",
+      "categories": [
+        "身体部位"
+      ],
+      "freq_rank": 180,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "dedo",
+      "game_ready": true
+    },
+    {
+      "id": "w181",
+      "word": "背",
+      "char_ids": [
+        "c224"
+      ],
+      "pinyin_tone": "bèi",
+      "pinyin_plain": "bei",
+      "pos": "名词",
+      "categories": [
+        "身体部位"
+      ],
+      "freq_rank": 181,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "espalda",
+      "game_ready": true
+    },
+    {
+      "id": "w182",
+      "word": "米饭",
+      "char_ids": [
+        "c225",
+        "c101"
+      ],
+      "pinyin_tone": "mǐ fàn",
+      "pinyin_plain": "mifan",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 182,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "arroz",
+      "game_ready": true
+    },
+    {
+      "id": "w183",
+      "word": "面条",
+      "char_ids": [
+        "c226",
+        "c227"
+      ],
+      "pinyin_tone": "miàn tiáo",
+      "pinyin_plain": "miantiao",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 183,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "fideos",
+      "game_ready": true
+    },
+    {
+      "id": "w184",
+      "word": "面包",
+      "char_ids": [
+        "c226",
+        "c142"
+      ],
+      "pinyin_tone": "miàn bāo",
+      "pinyin_plain": "mianbao",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 184,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "pan",
+      "game_ready": true
+    },
+    {
+      "id": "w185",
+      "word": "饺子",
+      "char_ids": [
+        "c228",
+        "c044"
+      ],
+      "pinyin_tone": "jiǎo zǐ",
+      "pinyin_plain": "jiaozi",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 185,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "empanadilla china",
+      "game_ready": true
+    },
+    {
+      "id": "w186",
+      "word": "鸡蛋",
+      "char_ids": [
+        "c056",
+        "c229"
+      ],
+      "pinyin_tone": "jī dàn",
+      "pinyin_plain": "jidan",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 186,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "huevo",
+      "game_ready": true
+    },
+    {
+      "id": "w187",
+      "word": "牛奶",
+      "char_ids": [
+        "c053",
+        "c122"
+      ],
+      "pinyin_tone": "niú nǎi",
+      "pinyin_plain": "niunai",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 187,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "leche",
+      "game_ready": true
+    },
+    {
+      "id": "w188",
+      "word": "水",
+      "char_ids": [
+        "c047"
+      ],
+      "pinyin_tone": "shuǐ",
+      "pinyin_plain": "shui",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 188,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "agua",
+      "game_ready": true
+    },
+    {
+      "id": "w189",
+      "word": "茶",
+      "char_ids": [
+        "c230"
+      ],
+      "pinyin_tone": "chá",
+      "pinyin_plain": "cha",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 189,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "té",
+      "game_ready": true
+    },
+    {
+      "id": "w190",
+      "word": "菜",
+      "char_ids": [
+        "c231"
+      ],
+      "pinyin_tone": "cài",
+      "pinyin_plain": "cai",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 190,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "verdura",
+      "game_ready": true
+    },
+    {
+      "id": "w191",
+      "word": "肉",
+      "char_ids": [
+        "c232"
+      ],
+      "pinyin_tone": "ròu",
+      "pinyin_plain": "rou",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 191,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "carne",
+      "game_ready": true
+    },
+    {
+      "id": "w192",
+      "word": "汤",
+      "char_ids": [
+        "c233"
+      ],
+      "pinyin_tone": "tāng",
+      "pinyin_plain": "tang",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 192,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "sopa",
+      "game_ready": true
+    },
+    {
+      "id": "w193",
+      "word": "糖",
+      "char_ids": [
+        "c234"
+      ],
+      "pinyin_tone": "táng",
+      "pinyin_plain": "tang",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 193,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "azúcar",
+      "game_ready": true
+    },
+    {
+      "id": "w194",
+      "word": "盐",
+      "char_ids": [
+        "c235"
+      ],
+      "pinyin_tone": "yán",
+      "pinyin_plain": "yan",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 194,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "sal",
+      "game_ready": true
+    },
+    {
+      "id": "w195",
+      "word": "油",
+      "char_ids": [
+        "c236"
+      ],
+      "pinyin_tone": "yóu",
+      "pinyin_plain": "you",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 195,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "aceite",
+      "game_ready": true
+    },
+    {
+      "id": "w196",
+      "word": "早饭",
+      "char_ids": [
+        "c173",
+        "c101"
+      ],
+      "pinyin_tone": "zǎo fàn",
+      "pinyin_plain": "zaofan",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 196,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "desayuno",
+      "game_ready": true
+    },
+    {
+      "id": "w197",
+      "word": "午饭",
+      "char_ids": [
+        "c175",
+        "c101"
+      ],
+      "pinyin_tone": "wǔ fàn",
+      "pinyin_plain": "wufan",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 197,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "almuerzo",
+      "game_ready": true
+    },
+    {
+      "id": "w198",
+      "word": "晚饭",
+      "char_ids": [
+        "c174",
+        "c101"
+      ],
+      "pinyin_tone": "wǎn fàn",
+      "pinyin_plain": "wanfan",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 198,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "cena",
+      "game_ready": true
+    },
+    {
+      "id": "w199",
+      "word": "好吃",
+      "char_ids": [
+        "c029",
+        "c068"
+      ],
+      "pinyin_tone": "hǎo chī",
+      "pinyin_plain": "haochi",
+      "pos": "形容词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 199,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "rico",
+      "game_ready": true
+    },
+    {
+      "id": "w200",
+      "word": "饿",
+      "char_ids": [
+        "c237"
+      ],
+      "pinyin_tone": "è",
+      "pinyin_plain": "e",
+      "pos": "形容词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 200,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "hambriento",
+      "game_ready": true
+    },
+    {
+      "id": "w201",
+      "word": "渴",
+      "char_ids": [
+        "c238"
+      ],
+      "pinyin_tone": "kě",
+      "pinyin_plain": "ke",
+      "pos": "形容词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 201,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "sediento",
+      "game_ready": true
+    },
+    {
+      "id": "w202",
+      "word": "杯子",
+      "char_ids": [
+        "c239",
+        "c044"
+      ],
+      "pinyin_tone": "bēi zi",
+      "pinyin_plain": "beizi",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 202,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "vaso",
+      "game_ready": true
+    },
+    {
+      "id": "w203",
+      "word": "碗",
+      "char_ids": [
+        "c240"
+      ],
+      "pinyin_tone": "wǎn",
+      "pinyin_plain": "wan",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 203,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "cuenco",
+      "game_ready": true
+    },
+    {
+      "id": "w204",
+      "word": "包子",
+      "char_ids": [
+        "c142",
+        "c044"
+      ],
+      "pinyin_tone": "bāo zǐ",
+      "pinyin_plain": "baozi",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 204,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "bollo relleno",
+      "game_ready": true
+    },
+    {
+      "id": "w205",
+      "word": "天",
+      "char_ids": [
+        "c170"
+      ],
+      "pinyin_tone": "tiān",
+      "pinyin_plain": "tian",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 205,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "cielo",
+      "game_ready": true
+    },
+    {
+      "id": "w206",
+      "word": "太阳",
+      "char_ids": [
+        "c241",
+        "c242"
+      ],
+      "pinyin_tone": "tài yáng",
+      "pinyin_plain": "taiyang",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 206,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "sol",
+      "game_ready": true
+    },
+    {
+      "id": "w207",
+      "word": "月亮",
+      "char_ids": [
+        "c180",
+        "c243"
+      ],
+      "pinyin_tone": "yuè liàng",
+      "pinyin_plain": "yueliang",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 207,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "luna",
+      "game_ready": true
+    },
+    {
+      "id": "w208",
+      "word": "星星",
+      "char_ids": [
+        "c182",
+        "c182"
+      ],
+      "pinyin_tone": "xīng xīng",
+      "pinyin_plain": "xingxing",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 208,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "estrella",
+      "game_ready": true
+    },
+    {
+      "id": "w209",
+      "word": "云",
+      "char_ids": [
+        "c244"
+      ],
+      "pinyin_tone": "yún",
+      "pinyin_plain": "yun",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 209,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "nube",
+      "game_ready": true
+    },
+    {
+      "id": "w210",
+      "word": "雨",
+      "char_ids": [
+        "c245"
+      ],
+      "pinyin_tone": "yǔ",
+      "pinyin_plain": "yu",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 210,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "lluvia",
+      "game_ready": true
+    },
+    {
+      "id": "w211",
+      "word": "雪",
+      "char_ids": [
+        "c246"
+      ],
+      "pinyin_tone": "xuě",
+      "pinyin_plain": "xue",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 211,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "nieve",
+      "game_ready": true
+    },
+    {
+      "id": "w212",
+      "word": "风",
+      "char_ids": [
+        "c247"
+      ],
+      "pinyin_tone": "fēng",
+      "pinyin_plain": "feng",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 212,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "viento",
+      "game_ready": true
+    },
+    {
+      "id": "w213",
+      "word": "山",
+      "char_ids": [
+        "c248"
+      ],
+      "pinyin_tone": "shān",
+      "pinyin_plain": "shan",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 213,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "montaña",
+      "game_ready": true
+    },
+    {
+      "id": "w214",
+      "word": "河",
+      "char_ids": [
+        "c249"
+      ],
+      "pinyin_tone": "hé",
+      "pinyin_plain": "he",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 214,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "río",
+      "game_ready": true
+    },
+    {
+      "id": "w215",
+      "word": "花",
+      "char_ids": [
+        "c250"
+      ],
+      "pinyin_tone": "huā",
+      "pinyin_plain": "hua",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 215,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "flor",
+      "game_ready": true
+    },
+    {
+      "id": "w216",
+      "word": "树",
+      "char_ids": [
+        "c251"
+      ],
+      "pinyin_tone": "shù",
+      "pinyin_plain": "shu",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 216,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "árbol",
+      "game_ready": true
+    },
+    {
+      "id": "w217",
+      "word": "草",
+      "char_ids": [
+        "c041"
+      ],
+      "pinyin_tone": "cǎo",
+      "pinyin_plain": "cao",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 217,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "hierba",
+      "game_ready": true
+    },
+    {
+      "id": "w218",
+      "word": "天气",
+      "char_ids": [
+        "c170",
+        "c252"
+      ],
+      "pinyin_tone": "tiān qì",
+      "pinyin_plain": "tianqi",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 218,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "tiempo",
+      "game_ready": true
+    },
+    {
+      "id": "w219",
+      "word": "热",
+      "char_ids": [
+        "c253"
+      ],
+      "pinyin_tone": "rè",
+      "pinyin_plain": "re",
+      "pos": "形容词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 219,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "caluroso",
+      "game_ready": true
+    },
+    {
+      "id": "w220",
+      "word": "冷",
+      "char_ids": [
+        "c254"
+      ],
+      "pinyin_tone": "lěng",
+      "pinyin_plain": "leng",
+      "pos": "形容词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 220,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "frío",
+      "game_ready": true
+    },
+    {
+      "id": "w221",
+      "word": "春天",
+      "char_ids": [
+        "c255",
+        "c170"
+      ],
+      "pinyin_tone": "chūn tiān",
+      "pinyin_plain": "chuntian",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 221,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "primavera",
+      "game_ready": true
+    },
+    {
+      "id": "w222",
+      "word": "夏天",
+      "char_ids": [
+        "c256",
+        "c170"
+      ],
+      "pinyin_tone": "xià tiān",
+      "pinyin_plain": "xiatian",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 222,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "verano",
+      "game_ready": true
+    },
+    {
+      "id": "w223",
+      "word": "秋天",
+      "char_ids": [
+        "c257",
+        "c170"
+      ],
+      "pinyin_tone": "qiū tiān",
+      "pinyin_plain": "qiutian",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 223,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "otoño",
+      "game_ready": true
+    },
+    {
+      "id": "w224",
+      "word": "冬天",
+      "char_ids": [
+        "c258",
+        "c170"
+      ],
+      "pinyin_tone": "dōng tiān",
+      "pinyin_plain": "dongtian",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 224,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "invierno",
+      "game_ready": true
+    },
+    {
+      "id": "w225",
+      "word": "下雨",
+      "char_ids": [
+        "c031",
+        "c245"
+      ],
+      "pinyin_tone": "xià yǔ",
+      "pinyin_plain": "xiayu",
+      "pos": "动词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 225,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "llover",
+      "game_ready": true
+    },
+    {
+      "id": "w226",
+      "word": "下雪",
+      "char_ids": [
+        "c031",
+        "c246"
+      ],
+      "pinyin_tone": "xià xuě",
+      "pinyin_plain": "xiaxue",
+      "pos": "动词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 226,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "nevar",
+      "game_ready": true
+    },
+    {
+      "id": "w227",
+      "word": "海",
+      "char_ids": [
+        "c259"
+      ],
+      "pinyin_tone": "hǎi",
+      "pinyin_plain": "hai",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 227,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "mar",
+      "game_ready": true
+    },
+    {
+      "id": "w228",
+      "word": "火",
+      "char_ids": [
+        "c260"
+      ],
+      "pinyin_tone": "huǒ",
+      "pinyin_plain": "huo",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 228,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "fuego",
+      "game_ready": true
+    },
+    {
+      "id": "w229",
+      "word": "土",
+      "char_ids": [
+        "c261"
+      ],
+      "pinyin_tone": "tǔ",
+      "pinyin_plain": "tu",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 229,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "tierra",
+      "game_ready": true
+    },
+    {
+      "id": "w230",
+      "word": "晴天",
+      "char_ids": [
+        "c262",
+        "c170"
+      ],
+      "pinyin_tone": "qíng tiān",
+      "pinyin_plain": "qingtian",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 230,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "día soleado",
+      "game_ready": true
+    },
+    {
+      "id": "w231",
+      "word": "芒果",
+      "char_ids": [
+        "c263",
+        "c034"
+      ],
+      "pinyin_tone": "máng guǒ",
+      "pinyin_plain": "mangguo",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 231,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "mango",
+      "game_ready": true
+    },
+    {
+      "id": "w232",
+      "word": "菠萝",
+      "char_ids": [
+        "c264",
+        "c265"
+      ],
+      "pinyin_tone": "bō luó",
+      "pinyin_plain": "boluo",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 232,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "piña",
+      "game_ready": true
+    },
+    {
+      "id": "w233",
+      "word": "柠檬",
+      "char_ids": [
+        "c266",
+        "c267"
+      ],
+      "pinyin_tone": "níng méng",
+      "pinyin_plain": "ningmeng",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 233,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "limón",
+      "game_ready": true
+    },
+    {
+      "id": "w234",
+      "word": "樱桃",
+      "char_ids": [
+        "c268",
+        "c045"
+      ],
+      "pinyin_tone": "yīng táo",
+      "pinyin_plain": "yingtao",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 234,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "cereza",
+      "game_ready": true
+    },
+    {
+      "id": "w235",
+      "word": "橘子",
+      "char_ids": [
+        "c269",
+        "c044"
+      ],
+      "pinyin_tone": "jú zǐ",
+      "pinyin_plain": "juzi",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 235,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "mandarina",
+      "game_ready": true
+    },
+    {
+      "id": "w236",
+      "word": "柚子",
+      "char_ids": [
+        "c270",
+        "c044"
+      ],
+      "pinyin_tone": "yòu zǐ",
+      "pinyin_plain": "youzi",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 236,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "pomelo",
+      "game_ready": true
+    },
+    {
+      "id": "w237",
+      "word": "哈密瓜",
+      "char_ids": [
+        "c271",
+        "c272",
+        "c038"
+      ],
+      "pinyin_tone": "hā mì guā",
+      "pinyin_plain": "hamigua",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 237,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "melón",
+      "game_ready": true
+    },
+    {
+      "id": "w238",
+      "word": "猕猴桃",
+      "char_ids": [
+        "c273",
+        "c067",
+        "c045"
+      ],
+      "pinyin_tone": "mí hóu táo",
+      "pinyin_plain": "mihoutao",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 238,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "kiwi",
+      "game_ready": true
+    },
+    {
+      "id": "w239",
+      "word": "椰子",
+      "char_ids": [
+        "c274",
+        "c044"
+      ],
+      "pinyin_tone": "yē zǐ",
+      "pinyin_plain": "yezi",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 239,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "coco",
+      "game_ready": true
+    },
+    {
+      "id": "w240",
+      "word": "枣子",
+      "char_ids": [
+        "c275",
+        "c044"
+      ],
+      "pinyin_tone": "zǎo zǐ",
+      "pinyin_plain": "zaozi",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 240,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "azufaifa",
+      "game_ready": true
+    },
+    {
+      "id": "w241",
+      "word": "石榴",
+      "char_ids": [
+        "c276",
+        "c277"
+      ],
+      "pinyin_tone": "shí liú",
+      "pinyin_plain": "shiliu",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 241,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "granada",
+      "game_ready": true
+    },
+    {
+      "id": "w242",
+      "word": "木瓜",
+      "char_ids": [
+        "c278",
+        "c038"
+      ],
+      "pinyin_tone": "mù guā",
+      "pinyin_plain": "mugua",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 242,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "papaya",
+      "game_ready": true
+    },
+    {
+      "id": "w243",
+      "word": "李子",
+      "char_ids": [
+        "c279",
+        "c044"
+      ],
+      "pinyin_tone": "lǐ zǐ",
+      "pinyin_plain": "lizi",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 243,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "ciruela",
+      "game_ready": true
+    },
+    {
+      "id": "w244",
+      "word": "杏子",
+      "char_ids": [
+        "c280",
+        "c044"
+      ],
+      "pinyin_tone": "xìng zǐ",
+      "pinyin_plain": "xingzi",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 244,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "albaricoque",
+      "game_ready": true
+    },
+    {
+      "id": "w245",
+      "word": "蓝莓",
+      "char_ids": [
+        "c193",
+        "c042"
+      ],
+      "pinyin_tone": "lán méi",
+      "pinyin_plain": "lanmei",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 245,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "arándano",
+      "game_ready": true
+    },
+    {
+      "id": "w246",
+      "word": "榴莲",
+      "char_ids": [
+        "c277",
+        "c281"
+      ],
+      "pinyin_tone": "liú lián",
+      "pinyin_plain": "liulian",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 246,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "durián",
+      "game_ready": true
+    },
+    {
+      "id": "w247",
+      "word": "火龙果",
+      "char_ids": [
+        "c260",
+        "c282",
+        "c034"
+      ],
+      "pinyin_tone": "huǒ lóng guǒ",
+      "pinyin_plain": "huolongguo",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 247,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "pitahaya",
+      "game_ready": true
+    },
+    {
+      "id": "w248",
+      "word": "荔枝",
+      "char_ids": [
+        "c283",
+        "c284"
+      ],
+      "pinyin_tone": "lì zhī",
+      "pinyin_plain": "lizhi",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 248,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "lichi",
+      "game_ready": true
+    },
+    {
+      "id": "w249",
+      "word": "龙眼",
+      "char_ids": [
+        "c282",
+        "c206"
+      ],
+      "pinyin_tone": "lóng yǎn",
+      "pinyin_plain": "longyan",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 249,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "longan",
+      "game_ready": true
+    },
+    {
+      "id": "w250",
+      "word": "柿子",
+      "char_ids": [
+        "c285",
+        "c044"
+      ],
+      "pinyin_tone": "shì zi",
+      "pinyin_plain": "shizi",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 250,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "caqui",
+      "game_ready": true
+    },
+    {
+      "id": "w251",
+      "word": "甘蔗",
+      "char_ids": [
+        "c286",
+        "c287"
+      ],
+      "pinyin_tone": "gān zhè",
+      "pinyin_plain": "ganzhe",
+      "pos": "名词",
+      "categories": [
+        "生活-水果"
+      ],
+      "freq_rank": 251,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "caña de azúcar",
+      "game_ready": true
+    },
+    {
+      "id": "w252",
+      "word": "狮子",
+      "char_ids": [
+        "c288",
+        "c044"
+      ],
+      "pinyin_tone": "shī zi",
+      "pinyin_plain": "shizi",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 252,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "león",
+      "game_ready": true
+    },
+    {
+      "id": "w253",
+      "word": "老鼠",
+      "char_ids": [
+        "c063",
+        "c289"
+      ],
+      "pinyin_tone": "lǎo shǔ",
+      "pinyin_plain": "laoshu",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 253,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "ratón",
+      "game_ready": true
+    },
+    {
+      "id": "w254",
+      "word": "青蛙",
+      "char_ids": [
+        "c290",
+        "c291"
+      ],
+      "pinyin_tone": "qīng wā",
+      "pinyin_plain": "qingwa",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 254,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "rana",
+      "game_ready": true
+    },
+    {
+      "id": "w255",
+      "word": "蛇",
+      "char_ids": [
+        "c292"
+      ],
+      "pinyin_tone": "shé",
+      "pinyin_plain": "she",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 255,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "serpiente",
+      "game_ready": true
+    },
+    {
+      "id": "w256",
+      "word": "乌龟",
+      "char_ids": [
+        "c293",
+        "c294"
+      ],
+      "pinyin_tone": "wū guī",
+      "pinyin_plain": "wugui",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 256,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "tortuga",
+      "game_ready": true
+    },
+    {
+      "id": "w257",
+      "word": "蜜蜂",
+      "char_ids": [
+        "c295",
+        "c296"
+      ],
+      "pinyin_tone": "mì fēng",
+      "pinyin_plain": "mifeng",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 257,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "abeja",
+      "game_ready": true
+    },
+    {
+      "id": "w258",
+      "word": "蝴蝶",
+      "char_ids": [
+        "c297",
+        "c298"
+      ],
+      "pinyin_tone": "hú dié",
+      "pinyin_plain": "hudie",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 258,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "mariposa",
+      "game_ready": true
+    },
+    {
+      "id": "w259",
+      "word": "鹅",
+      "char_ids": [
+        "c299"
+      ],
+      "pinyin_tone": "é",
+      "pinyin_plain": "e",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 259,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "ganso",
+      "game_ready": true
+    },
+    {
+      "id": "w260",
+      "word": "熊",
+      "char_ids": [
+        "c059"
+      ],
+      "pinyin_tone": "xióng",
+      "pinyin_plain": "xiong",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 260,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "oso",
+      "game_ready": true
+    },
+    {
+      "id": "w261",
+      "word": "鸟蛋",
+      "char_ids": [
+        "c050",
+        "c229"
+      ],
+      "pinyin_tone": "niǎo dàn",
+      "pinyin_plain": "niaodan",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 261,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "huevo de ave",
+      "game_ready": true
+    },
+    {
+      "id": "w262",
+      "word": "小猫",
+      "char_ids": [
+        "c184",
+        "c048"
+      ],
+      "pinyin_tone": "xiǎo māo",
+      "pinyin_plain": "xiaomao",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 262,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "gatito",
+      "game_ready": true
+    },
+    {
+      "id": "w263",
+      "word": "小狗",
+      "char_ids": [
+        "c184",
+        "c049"
+      ],
+      "pinyin_tone": "xiǎo gǒu",
+      "pinyin_plain": "xiaogou",
+      "pos": "名词",
+      "categories": [
+        "生活-动物"
+      ],
+      "freq_rank": 263,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "perrito",
+      "game_ready": true
+    },
+    {
+      "id": "w264",
+      "word": "做饭",
+      "char_ids": [
+        "c088",
+        "c101"
+      ],
+      "pinyin_tone": "zuò fàn",
+      "pinyin_plain": "zuofan",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 264,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "cocinar",
+      "game_ready": true
+    },
+    {
+      "id": "w265",
+      "word": "太太",
+      "char_ids": [
+        "c241",
+        "c241"
+      ],
+      "pinyin_tone": "tài tài",
+      "pinyin_plain": "taitai",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 265,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "señora",
+      "game_ready": true
+    },
+    {
+      "id": "w266",
+      "word": "女朋友",
+      "char_ids": [
+        "c124",
+        "c134",
+        "c135"
+      ],
+      "pinyin_tone": "nǚ péng yǒu",
+      "pinyin_plain": "nüpengyou",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 266,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "novia",
+      "game_ready": true
+    },
+    {
+      "id": "w267",
+      "word": "哥哥姐姐",
+      "char_ids": [
+        "c117",
+        "c117",
+        "c118",
+        "c118"
+      ],
+      "pinyin_tone": "gē ge jiě jie",
+      "pinyin_plain": "gegejiejie",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 267,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "hermanos mayores",
+      "game_ready": true
+    },
+    {
+      "id": "w268",
+      "word": "校长",
+      "char_ids": [
+        "c146",
+        "c201"
+      ],
+      "pinyin_tone": "xiào zhǎng",
+      "pinyin_plain": "xiaozhang",
+      "pos": "名词",
+      "categories": [
+        "学校-文具"
+      ],
+      "freq_rank": 268,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "director",
+      "game_ready": true
+    },
+    {
+      "id": "w269",
+      "word": "今年",
+      "char_ids": [
+        "c169",
+        "c179"
+      ],
+      "pinyin_tone": "jīn nián",
+      "pinyin_plain": "jinnian",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 269,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "este año",
+      "game_ready": true
+    },
+    {
+      "id": "w270",
+      "word": "星期一",
+      "char_ids": [
+        "c182",
+        "c183",
+        "c154"
+      ],
+      "pinyin_tone": "xīng qī yī",
+      "pinyin_plain": "xingqiyi",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 270,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "lunes",
+      "game_ready": true
+    },
+    {
+      "id": "w271",
+      "word": "星期二",
+      "char_ids": [
+        "c182",
+        "c183",
+        "c155"
+      ],
+      "pinyin_tone": "xīng qī èr",
+      "pinyin_plain": "xingqier",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 271,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "martes",
+      "game_ready": true
+    },
+    {
+      "id": "w272",
+      "word": "星期三",
+      "char_ids": [
+        "c182",
+        "c183",
+        "c156"
+      ],
+      "pinyin_tone": "xīng qī sān",
+      "pinyin_plain": "xingqisan",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 272,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "miércoles",
+      "game_ready": true
+    },
+    {
+      "id": "w273",
+      "word": "星期四",
+      "char_ids": [
+        "c182",
+        "c183",
+        "c157"
+      ],
+      "pinyin_tone": "xīng qī sì",
+      "pinyin_plain": "xingqisi",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 273,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "jueves",
+      "game_ready": true
+    },
+    {
+      "id": "w274",
+      "word": "星期五",
+      "char_ids": [
+        "c182",
+        "c183",
+        "c158"
+      ],
+      "pinyin_tone": "xīng qī wǔ",
+      "pinyin_plain": "xingqiwu",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 274,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "viernes",
+      "game_ready": true
+    },
+    {
+      "id": "w275",
+      "word": "星期六",
+      "char_ids": [
+        "c182",
+        "c183",
+        "c159"
+      ],
+      "pinyin_tone": "xīng qī liù",
+      "pinyin_plain": "xingqiliu",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 275,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "sábado",
+      "game_ready": true
+    },
+    {
+      "id": "w276",
+      "word": "星期天",
+      "char_ids": [
+        "c182",
+        "c183",
+        "c170"
+      ],
+      "pinyin_tone": "xīng qī tiān",
+      "pinyin_plain": "xingqitian",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 276,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "domingo",
+      "game_ready": true
+    },
+    {
+      "id": "w277",
+      "word": "橙色",
+      "char_ids": [
+        "c043",
+        "c198"
+      ],
+      "pinyin_tone": "chéng sè",
+      "pinyin_plain": "chengse",
+      "pos": "名词",
+      "categories": [
+        "颜色与形状"
+      ],
+      "freq_rank": 277,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "naranja",
+      "game_ready": true
+    },
+    {
+      "id": "w278",
+      "word": "米饭碗",
+      "char_ids": [
+        "c225",
+        "c101",
+        "c240"
+      ],
+      "pinyin_tone": "mǐ fàn wǎn",
+      "pinyin_plain": "mifanwan",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 278,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "cuenco de arroz",
+      "game_ready": true
+    },
+    {
+      "id": "w279",
+      "word": "石头",
+      "char_ids": [
+        "c276",
+        "c205"
+      ],
+      "pinyin_tone": "shí tou",
+      "pinyin_plain": "shitou",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 279,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "piedra",
+      "game_ready": true
+    },
+    {
+      "id": "w280",
+      "word": "大人",
+      "char_ids": [
+        "c065",
+        "c028"
+      ],
+      "pinyin_tone": "dà rén",
+      "pinyin_plain": "daren",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 280,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "adulto",
+      "game_ready": true
+    },
+    {
+      "id": "w281",
+      "word": "小人",
+      "char_ids": [
+        "c184",
+        "c028"
+      ],
+      "pinyin_tone": "xiǎo rén",
+      "pinyin_plain": "xiaoren",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 281,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "niño pequeño",
+      "game_ready": true
+    },
+    {
+      "id": "w282",
+      "word": "好人",
+      "char_ids": [
+        "c029",
+        "c028"
+      ],
+      "pinyin_tone": "hǎo rén",
+      "pinyin_plain": "haoren",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 282,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "buena persona",
+      "game_ready": true
+    },
+    {
+      "id": "w283",
+      "word": "白天",
+      "char_ids": [
+        "c195",
+        "c170"
+      ],
+      "pinyin_tone": "bái tiān",
+      "pinyin_plain": "baitian",
+      "pos": "名词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 283,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "de día",
+      "game_ready": true
+    },
+    {
+      "id": "w284",
+      "word": "天上",
+      "char_ids": [
+        "c170",
+        "c030"
+      ],
+      "pinyin_tone": "tiān shàng",
+      "pinyin_plain": "tianshang",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 284,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "en el cielo",
+      "game_ready": true
+    },
+    {
+      "id": "w285",
+      "word": "门口",
+      "char_ids": [
+        "c105",
+        "c212"
+      ],
+      "pinyin_tone": "mén kǒu",
+      "pinyin_plain": "menkou",
+      "pos": "名词",
+      "categories": [
+        "学校-文具"
+      ],
+      "freq_rank": 285,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "entrada",
+      "game_ready": true
+    },
+    {
+      "id": "w286",
+      "word": "开口",
+      "char_ids": [
+        "c083",
+        "c212"
+      ],
+      "pinyin_tone": "kāi kǒu",
+      "pinyin_plain": "kaikou",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 286,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "abrir la boca",
+      "game_ready": true
+    },
+    {
+      "id": "w287",
+      "word": "火山",
+      "char_ids": [
+        "c260",
+        "c248"
+      ],
+      "pinyin_tone": "huǒ shān",
+      "pinyin_plain": "huoshan",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 287,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "volcán",
+      "game_ready": true
+    },
+    {
+      "id": "w288",
+      "word": "山水",
+      "char_ids": [
+        "c248",
+        "c047"
+      ],
+      "pinyin_tone": "shān shuǐ",
+      "pinyin_plain": "shanshui",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 288,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "paisaje",
+      "game_ready": true
+    },
+    {
+      "id": "w289",
+      "word": "河水",
+      "char_ids": [
+        "c249",
+        "c047"
+      ],
+      "pinyin_tone": "hé shuǐ",
+      "pinyin_plain": "heshui",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 289,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "agua del río",
+      "game_ready": true
+    },
+    {
+      "id": "w290",
+      "word": "雨水",
+      "char_ids": [
+        "c245",
+        "c047"
+      ],
+      "pinyin_tone": "yǔ shuǐ",
+      "pinyin_plain": "yushui",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 290,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "agua de lluvia",
+      "game_ready": true
+    },
+    {
+      "id": "w291",
+      "word": "雪人",
+      "char_ids": [
+        "c246",
+        "c028"
+      ],
+      "pinyin_tone": "xuě rén",
+      "pinyin_plain": "xueren",
+      "pos": "名词",
+      "categories": [
+        "自然与天气"
+      ],
+      "freq_rank": 291,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "muñeco de nieve",
+      "game_ready": true
+    },
+    {
+      "id": "w292",
+      "word": "牛肉",
+      "char_ids": [
+        "c053",
+        "c232"
+      ],
+      "pinyin_tone": "niú ròu",
+      "pinyin_plain": "niurou",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 292,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "carne de vaca",
+      "game_ready": true
+    },
+    {
+      "id": "w293",
+      "word": "羊肉",
+      "char_ids": [
+        "c054",
+        "c232"
+      ],
+      "pinyin_tone": "yáng ròu",
+      "pinyin_plain": "yangrou",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 293,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "carne de oveja",
+      "game_ready": true
+    },
+    {
+      "id": "w294",
+      "word": "猪肉",
+      "char_ids": [
+        "c055",
+        "c232"
+      ],
+      "pinyin_tone": "zhū ròu",
+      "pinyin_plain": "zhurou",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 294,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "carne de cerdo",
+      "game_ready": true
+    },
+    {
+      "id": "w295",
+      "word": "鸡肉",
+      "char_ids": [
+        "c056",
+        "c232"
+      ],
+      "pinyin_tone": "jī ròu",
+      "pinyin_plain": "jirou",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 295,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "carne de pollo",
+      "game_ready": true
+    },
+    {
+      "id": "w296",
+      "word": "鱼肉",
+      "char_ids": [
+        "c051",
+        "c232"
+      ],
+      "pinyin_tone": "yú ròu",
+      "pinyin_plain": "yurou",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 296,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "carne de pescado",
+      "game_ready": true
+    },
+    {
+      "id": "w297",
+      "word": "小学",
+      "char_ids": [
+        "c184",
+        "c090"
+      ],
+      "pinyin_tone": "xiǎo xué",
+      "pinyin_plain": "xiaoxue",
+      "pos": "名词",
+      "categories": [
+        "学校-文具"
+      ],
+      "freq_rank": 297,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "escuela primaria",
+      "game_ready": true
+    },
+    {
+      "id": "w298",
+      "word": "中学",
+      "char_ids": [
+        "c032",
+        "c090"
+      ],
+      "pinyin_tone": "zhōng xué",
+      "pinyin_plain": "zhongxue",
+      "pos": "名词",
+      "categories": [
+        "学校-文具"
+      ],
+      "freq_rank": 298,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "escuela secundaria",
+      "game_ready": true
+    },
+    {
+      "id": "w299",
+      "word": "大学",
+      "char_ids": [
+        "c065",
+        "c090"
+      ],
+      "pinyin_tone": "dà xué",
+      "pinyin_plain": "daxue",
+      "pos": "名词",
+      "categories": [
+        "学校-文具"
+      ],
+      "freq_rank": 299,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "universidad",
+      "game_ready": true
+    },
+    {
+      "id": "w300",
+      "word": "电话",
+      "char_ids": [
+        "c152",
+        "c107"
+      ],
+      "pinyin_tone": "diàn huà",
+      "pinyin_plain": "dianhua",
+      "pos": "名词",
+      "categories": [
+        "学校-文具"
+      ],
+      "freq_rank": 300,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "teléfono",
+      "game_ready": true
+    },
+    {
+      "id": "w301",
+      "word": "你好",
+      "char_ids": [
+        "c006",
+        "c029"
+      ],
+      "pinyin_tone": "nǐ hǎo",
+      "pinyin_plain": "nihao",
+      "pos": "形容词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 301,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "hola",
+      "game_ready": true
+    }
+  ]
+}
