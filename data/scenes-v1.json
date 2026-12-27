@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "scenes": [
+    {
+      "id": "supermarket",
+      "titleZh": "华人超市",
+      "titleEs": "Supermercado chino",
+      "titleEn": "Chinese supermarket",
+      "illustration": "supermarket",
+      "sentences": [
+        {
+          "id": "s01",
+          "zh": "你好，我要买米。",
+          "pinyin": "nǐ hǎo, wǒ yào mǎi mǐ.",
+          "es": "Hola, quiero comprar arroz.",
+          "en": "Hello, I want to buy rice."
+        },
+        {
+          "id": "s02",
+          "zh": "请问，鸡蛋在哪里？",
+          "pinyin": "qǐng wèn, jī dàn zài nǎ lǐ?",
+          "es": "Disculpe, ¿dónde están los huevos?",
+          "en": "Excuse me, where are the eggs?"
+        },
+        {
+          "id": "s03",
+          "zh": "有没有酱油？",
+          "pinyin": "yǒu méi yǒu jiàng yóu?",
+          "es": "¿Tienen salsa de soya?",
+          "en": "Do you have soy sauce?"
+        },
+        {
+          "id": "s04",
+          "zh": "这个多少钱？",
+          "pinyin": "zhè ge duō shao qián?",
+          "es": "¿Cuánto cuesta esto?",
+          "en": "How much is this?"
+        },
+        {
+          "id": "s05",
+          "zh": "我要两瓶水。",
+          "pinyin": "wǒ yào liǎng píng shuǐ.",
+          "es": "Quiero dos botellas de agua.",
+          "en": "I want two bottles of water."
+        },
+        {
+          "id": "s06",
+          "zh": "可以刷卡吗？",
+          "pinyin": "kě yǐ shuā kǎ ma?",
+          "es": "¿Puedo pagar con tarjeta?",
+          "en": "Can I pay by card?"
+        },
+        {
+          "id": "s07",
+          "zh": "谢谢，再见！",
+          "pinyin": "xiè xie, zài jiàn!",
+          "es": "Gracias, ¡adiós!",
+          "en": "Thank you, goodbye!"
+        }
+      ],
+      "words": [
+        { "id": "w-mi", "zh": "米", "pinyin": "mǐ", "es": "arroz", "en": "rice", "audio": "syl/mi3.mp3" },
+        { "id": "w-jidan", "zh": "鸡蛋", "pinyin": "jī dàn", "es": "huevos", "en": "eggs", "audio": "words/鸡蛋.mp3" },
+        { "id": "w-jiangyou", "zh": "酱油", "pinyin": "jiàng yóu", "es": "salsa de soya", "en": "soy sauce", "audio": "scenes/supermarket/words/酱油.mp3" },
+        { "id": "w-duoshao", "zh": "多少钱", "pinyin": "duō shao qián", "es": "cuánto cuesta", "en": "how much", "audio": "scenes/supermarket/words/多少钱.mp3" },
+        { "id": "w-ping", "zh": "瓶", "pinyin": "píng", "es": "botella", "en": "bottle", "audio": "syl/ping2.mp3" },
+        { "id": "w-shui", "zh": "水", "pinyin": "shuǐ", "es": "agua", "en": "water", "audio": "words/水.mp3" },
+        { "id": "w-shuaka", "zh": "刷卡", "pinyin": "shuā kǎ", "es": "pagar con tarjeta", "en": "pay by card", "audio": "scenes/supermarket/words/刷卡.mp3" }
+      ],
+      "challengeEs": "Esta semana, una persona de la familia hace de cajero y otra compra arroz y agua usando estas frases.",
+      "challengeEn": "This week, one family member plays the cashier and another buys rice and water using these sentences.",
+      "doneEs": "¡Ya puedes decir 7 frases en el supermercado!",
+      "doneEn": "You can already say 7 Chinese sentences at the supermarket!"
+    }
+  ]
+}
