@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "scenes": [
+    {
+      "id": "supermarket",
+      "titleZh": "华人超市",
+      "titleEs": "Supermercado chino",
+      "titleEn": "Chinese supermarket",
+      "illustration": "supermarket",
+      "sentences": [
+        {
+          "id": "s01",
+          "zh": "你好，我想买一个台灯。",
+          "pinyin": "nǐ hǎo, wǒ xiǎng mǎi yí ge tái dēng.",
+          "es": "Hola, quiero comprar una lámpara de mesa.",
+          "en": "Hello, I want to buy a desk lamp."
+        },
+        {
+          "id": "s02",
+          "zh": "请问，玩具在哪里？",
+          "pinyin": "qǐng wèn, wán jù zài nǎ lǐ?",
+          "es": "Disculpe, ¿dónde están los juguetes?",
+          "en": "Excuse me, where are the toys?"
+        },
+        {
+          "id": "s03",
+          "zh": "有没有床单？",
+          "pinyin": "yǒu méi yǒu chuáng dān?",
+          "es": "¿Tienen sábanas?",
+          "en": "Do you have bed sheets?"
+        },
+        {
+          "id": "s04",
+          "zh": "这个多少钱？",
+          "pinyin": "zhè ge duō shao qián?",
+          "es": "¿Cuánto cuesta esto?",
+          "en": "How much is this?"
+        },
+        {
+          "id": "s05",
+          "zh": "我要两支笔。",
+          "pinyin": "wǒ yào liǎng zhī bǐ.",
+          "es": "Quiero dos bolígrafos.",
+          "en": "I want two pens."
+        },
+        {
+          "id": "s06",
+          "zh": "可以刷卡吗？",
+          "pinyin": "kě yǐ shuā kǎ ma?",
+          "es": "¿Puedo pagar con tarjeta?",
+          "en": "Can I pay by card?"
+        },
+        {
+          "id": "s07",
+          "zh": "谢谢，再见！",
+          "pinyin": "xiè xie, zài jiàn!",
+          "es": "Gracias, ¡adiós!",
+          "en": "Thank you, goodbye!"
+        }
+      ],
+      "words": [
+        { "id": "w-taideng", "zh": "台灯", "pinyin": "tái dēng", "es": "lámpara de mesa", "en": "desk lamp", "audio": "scenes/supermarket/words/台灯.mp3" },
+        { "id": "w-wanju", "zh": "玩具", "pinyin": "wán jù", "es": "juguetes", "en": "toys", "audio": "scenes/supermarket/words/玩具.mp3" },
+        { "id": "w-chuangdan", "zh": "床单", "pinyin": "chuáng dān", "es": "sábanas", "en": "bed sheets", "audio": "words/床单.mp3" },
+        { "id": "w-duoshao", "zh": "多少钱", "pinyin": "duō shao qián", "es": "cuánto cuesta", "en": "how much", "audio": "scenes/supermarket/words/多少钱.mp3" },
+        { "id": "w-zhi", "zh": "支", "pinyin": "zhī", "es": "clasificador para bolígrafos", "en": "measure word for pens", "audio": "syl/zhi1.mp3" },
+        { "id": "w-bi", "zh": "笔", "pinyin": "bǐ", "es": "bolígrafo", "en": "pen", "audio": "words/笔.mp3" },
+        { "id": "w-shuaka", "zh": "刷卡", "pinyin": "shuā kǎ", "es": "pagar con tarjeta", "en": "pay by card", "audio": "scenes/supermarket/words/刷卡.mp3" }
+      ],
+      "challengeEs": "Esta semana, una persona de la familia hace de cajero y otra compra una lámpara y dos bolígrafos usando estas frases.",
+      "challengeEn": "This week, one family member plays the cashier and another buys a lamp and two pens using these sentences.",
+      "doneEs": "¡Ya puedes decir 7 frases en el supermercado!",
+      "doneEn": "You can already say 7 Chinese sentences at the supermarket!"
+    }
+  ]
+}
