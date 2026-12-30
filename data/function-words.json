@@ -1,0 +1,1356 @@
+{
+  "branches": [
+    {
+      "id": 1,
+      "zh": "会不会",
+      "es": "¿Puedes o sabes?",
+      "en": "Can you?"
+    },
+    {
+      "id": 2,
+      "zh": "想不想",
+      "es": "¿Quieres?",
+      "en": "Do you want to?"
+    },
+    {
+      "id": 3,
+      "zh": "喜不喜欢",
+      "es": "¿Te gusta?",
+      "en": "Do you like it?"
+    },
+    {
+      "id": 4,
+      "zh": "该不该",
+      "es": "¿Hace falta?",
+      "en": "Should you?"
+    },
+    {
+      "id": 5,
+      "zh": "可能和肯定",
+      "es": "Tal vez o seguro",
+      "en": "Maybe or sure"
+    },
+    {
+      "id": 6,
+      "zh": "做到哪一步",
+      "es": "Empezar o parar",
+      "en": "Start or stop"
+    },
+    {
+      "id": 7,
+      "zh": "请别人做",
+      "es": "Pedir o decir que no",
+      "en": "Ask or say don't"
+    },
+    {
+      "id": 8,
+      "zh": "高级",
+      "es": "Más adelante",
+      "en": "Later, with a teacher"
+    }
+  ],
+  "words": [
+    {
+      "id": "hui",
+      "branch": 1,
+      "zh": "会",
+      "pinyin": "huì",
+      "labelZh": "会不会",
+      "labelEs": "saber hacer",
+      "labelEn": "know how to",
+      "level": "core",
+      "negative": "不会",
+      "structure": "svo",
+      "es": "sé",
+      "en": "know how to",
+      "phrases": [
+        "shuohua",
+        "xuexi",
+        "kanshu"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "neng",
+      "branch": 1,
+      "zh": "能",
+      "pinyin": "néng",
+      "labelZh": "能不能",
+      "labelEs": "poder",
+      "labelEn": "be able to",
+      "level": "core",
+      "negative": "不能",
+      "structure": "svo",
+      "es": "puedo",
+      "en": "can",
+      "phrases": [
+        "heshui",
+        "chifan",
+        "kanshu",
+        "shuohua",
+        "huijia",
+        "xuexi",
+        "xiuxi",
+        "xishou"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "nenggou",
+      "branch": 1,
+      "zh": "能够",
+      "pinyin": "nénggòu",
+      "labelZh": "能不能",
+      "labelEs": "poder",
+      "labelEn": "be able to",
+      "level": "advanced",
+      "negative": "不能够",
+      "structure": "svo",
+      "es": "puedo",
+      "en": "am able to",
+      "phrases": [
+        "heshui",
+        "chifan",
+        "kanshu",
+        "shuohua",
+        "huijia",
+        "xuexi",
+        "xiuxi",
+        "xishou"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "keyi",
+      "branch": 1,
+      "zh": "可以",
+      "pinyin": "kěyǐ",
+      "labelZh": "可不可以",
+      "labelEs": "poder",
+      "labelEn": "may",
+      "level": "core",
+      "negative": "不可以",
+      "structure": "svo",
+      "es": "puedo",
+      "en": "may",
+      "phrases": [
+        "heshui",
+        "chifan",
+        "kanshu",
+        "shuohua",
+        "huijia",
+        "xuexi",
+        "xiuxi",
+        "xishou"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "gan",
+      "branch": 1,
+      "zh": "敢",
+      "pinyin": "gǎn",
+      "labelZh": "敢不敢",
+      "labelEs": "atreverse",
+      "labelEn": "dare",
+      "level": "core",
+      "negative": "不敢",
+      "structure": "svo",
+      "es": "me atrevo a",
+      "en": "dare to",
+      "phrases": [
+        "shuohua",
+        "xuexi",
+        "huijia"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "shanchang",
+      "branch": 1,
+      "zh": "擅长",
+      "pinyin": "shàncháng",
+      "labelZh": "会不会",
+      "labelEs": "ser bueno en",
+      "labelEn": "be good at",
+      "level": "advanced",
+      "negative": "不擅长",
+      "structure": "svo",
+      "es": "soy bueno para",
+      "en": "am good at",
+      "phrases": [
+        "shuohua",
+        "xuexi",
+        "kanshu"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "xiguan",
+      "branch": 1,
+      "zh": "习惯",
+      "pinyin": "xíguàn",
+      "labelZh": "会不会",
+      "labelEs": "acostumbrar",
+      "labelEn": "be used to",
+      "level": "advanced",
+      "negative": "不习惯",
+      "structure": "svo",
+      "es": "estoy acostumbrado a",
+      "en": "am used to",
+      "phrases": [
+        "heshui",
+        "chifan",
+        "kanshu",
+        "shuohua",
+        "huijia",
+        "xuexi",
+        "xiuxi",
+        "xishou"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "xiang",
+      "branch": 2,
+      "zh": "想",
+      "pinyin": "xiǎng",
+      "labelZh": "想不想",
+      "labelEs": "querer",
+      "labelEn": "want to",
+      "level": "core",
+      "negative": "不想",
+      "structure": "svo",
+      "es": "quiero",
+      "en": "want to",
+      "phrases": [
+        "heshui",
+        "chifan",
+        "kanshu",
+        "shuohua",
+        "huijia",
+        "xuexi",
+        "xiuxi",
+        "xishou"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "yao",
+      "branch": 2,
+      "zh": "要",
+      "pinyin": "yào",
+      "labelZh": "想不想",
+      "labelEs": "querer",
+      "labelEn": "want to",
+      "level": "advanced",
+      "negative": "不要",
+      "structure": "svo",
+      "es": "quiero",
+      "en": "want to",
+      "phrases": [
+        "heshui",
+        "chifan",
+        "kanshu",
+        "shuohua",
+        "huijia",
+        "xuexi",
+        "xiuxi",
+        "xishou"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "xiangyao",
+      "branch": 2,
+      "zh": "想要",
+      "pinyin": "xiǎngyào",
+      "labelZh": "想不想",
+      "labelEs": "querer",
+      "labelEn": "want to",
+      "level": "advanced",
+      "negative": "不想要",
+      "structure": "svo",
+      "es": "quiero",
+      "en": "want to",
+      "phrases": [
+        "heshui",
+        "chifan",
+        "kanshu",
+        "shuohua",
+        "huijia",
+        "xuexi",
+        "xiuxi",
+        "xishou"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "yuanyi",
+      "branch": 2,
+      "zh": "愿意",
+      "pinyin": "yuànyì",
+      "labelZh": "想不想",
+      "labelEs": "estar dispuesto",
+      "labelEn": "be willing to",
+      "level": "advanced",
+      "negative": "不愿意",
+      "structure": "svo",
+      "es": "estoy dispuesto a",
+      "en": "am willing to",
+      "phrases": [
+        "huijia",
+        "xuexi",
+        "shuohua"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "dasuan",
+      "branch": 2,
+      "zh": "打算",
+      "pinyin": "dǎsuàn",
+      "labelZh": "想不想",
+      "labelEs": "pensar",
+      "labelEn": "plan to",
+      "level": "core",
+      "negative": "不打算",
+      "structure": "svo",
+      "es": "pienso",
+      "en": "plan to",
+      "phrases": [
+        "heshui",
+        "chifan",
+        "kanshu",
+        "shuohua",
+        "huijia",
+        "xuexi",
+        "xiuxi",
+        "xishou"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "jihua",
+      "branch": 2,
+      "zh": "计划",
+      "pinyin": "jìhuà",
+      "labelZh": "想不想",
+      "labelEs": "planear",
+      "labelEn": "plan to",
+      "level": "advanced",
+      "negative": "不计划",
+      "structure": "svo",
+      "es": "planeo",
+      "en": "plan to",
+      "phrases": [
+        "huijia",
+        "xuexi",
+        "shuohua"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "zhunbei",
+      "branch": 2,
+      "zh": "准备",
+      "pinyin": "zhǔnbèi",
+      "labelZh": "想不想",
+      "labelEs": "prepararse",
+      "labelEn": "get ready to",
+      "level": "advanced",
+      "negative": "不准备",
+      "structure": "svo",
+      "es": "me preparo para",
+      "en": "am getting ready to",
+      "phrases": [
+        "heshui",
+        "chifan",
+        "kanshu",
+        "shuohua",
+        "huijia",
+        "xuexi",
+        "xiuxi",
+        "xishou"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "jueding",
+      "branch": 2,
+      "zh": "决定",
+      "pinyin": "juédìng",
+      "labelZh": "想不想",
+      "labelEs": "decidir",
+      "labelEn": "decide to",
+      "level": "advanced",
+      "negative": "不决定",
+      "structure": "svo",
+      "es": "decido",
+      "en": "decide to",
+      "phrases": [
+        "huijia",
+        "xuexi",
+        "shuohua"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "changshi",
+      "branch": 2,
+      "zh": "尝试",
+      "pinyin": "chángshì",
+      "labelZh": "想不想",
+      "labelEs": "intentar",
+      "labelEn": "try to",
+      "level": "advanced",
+      "negative": "不尝试",
+      "structure": "svo",
+      "es": "intento",
+      "en": "try to",
+      "phrases": [
+        "shuohua",
+        "xuexi",
+        "kanshu"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "xihuan",
+      "branch": 3,
+      "zh": "喜欢",
+      "pinyin": "xǐhuan",
+      "labelZh": "喜不喜欢",
+      "labelEs": "gustar",
+      "labelEn": "like",
+      "level": "core",
+      "negative": "不喜欢",
+      "structure": "svo",
+      "es": "me gusta",
+      "en": "like",
+      "phrases": [
+        "heshui",
+        "chifan",
+        "kanshu",
+        "xuexi",
+        "shuohua"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "ai",
+      "branch": 3,
+      "zh": "爱",
+      "pinyin": "ài",
+      "labelZh": "喜不喜欢",
+      "labelEs": "encantar",
+      "labelEn": "love",
+      "level": "advanced",
+      "negative": "不爱",
+      "structure": "svo",
+      "es": "me encanta",
+      "en": "love",
+      "phrases": [
+        "heshui",
+        "chifan",
+        "kanshu",
+        "xuexi",
+        "shuohua"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "taoyan",
+      "branch": 3,
+      "zh": "讨厌",
+      "pinyin": "tǎoyàn",
+      "labelZh": "喜不喜欢",
+      "labelEs": "no gustar",
+      "labelEn": "dislike",
+      "level": "advanced",
+      "negative": "不讨厌",
+      "structure": "svo",
+      "es": "no me gusta",
+      "en": "dislike",
+      "phrases": [
+        "chifan",
+        "xuexi",
+        "shuohua"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "pa",
+      "branch": 3,
+      "zh": "怕",
+      "pinyin": "pà",
+      "labelZh": "喜不喜欢",
+      "labelEs": "tener miedo",
+      "labelEn": "fear",
+      "level": "advanced",
+      "negative": "不怕",
+      "structure": "svo",
+      "es": "me da miedo",
+      "en": "am afraid to",
+      "phrases": [
+        "shuohua",
+        "huijia"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "haipa",
+      "branch": 3,
+      "zh": "害怕",
+      "pinyin": "hàipà",
+      "labelZh": "喜不喜欢",
+      "labelEs": "tener miedo",
+      "labelEn": "be afraid",
+      "level": "advanced",
+      "negative": "不害怕",
+      "structure": "svo",
+      "es": "tengo miedo de",
+      "en": "am afraid to",
+      "phrases": [
+        "shuohua",
+        "huijia"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "xiwang",
+      "branch": 3,
+      "zh": "希望",
+      "pinyin": "xīwàng",
+      "labelZh": "喜不喜欢",
+      "labelEs": "esperar",
+      "labelEn": "hope to",
+      "level": "advanced",
+      "negative": "不希望",
+      "structure": "svo",
+      "es": "espero",
+      "en": "hope to",
+      "phrases": [
+        "huijia",
+        "xuexi",
+        "shuohua"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "qidai",
+      "branch": 3,
+      "zh": "期待",
+      "pinyin": "qīdài",
+      "labelZh": "喜不喜欢",
+      "labelEs": "esperar con ganas",
+      "labelEn": "look forward to",
+      "level": "advanced",
+      "negative": "不期待",
+      "structure": "svo",
+      "es": "espero con ganas",
+      "en": "look forward to",
+      "phrases": [
+        "huijia",
+        "xuexi"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "yinggai",
+      "branch": 4,
+      "zh": "应该",
+      "pinyin": "yīnggāi",
+      "labelZh": "该不该",
+      "labelEs": "deber",
+      "labelEn": "should",
+      "level": "core",
+      "negative": "不应该",
+      "structure": "svo",
+      "es": "debo",
+      "en": "should",
+      "phrases": [
+        "heshui",
+        "chifan",
+        "kanshu",
+        "shuohua",
+        "huijia",
+        "xuexi",
+        "xiuxi",
+        "xishou"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "bixu",
+      "branch": 4,
+      "zh": "必须",
+      "pinyin": "bìxū",
+      "labelZh": "该不该",
+      "labelEs": "tener que",
+      "labelEn": "must",
+      "level": "core",
+      "negative": "不必",
+      "structure": "svo",
+      "es": "tengo que",
+      "en": "must",
+      "phrases": [
+        "heshui",
+        "chifan",
+        "kanshu",
+        "shuohua",
+        "huijia",
+        "xuexi",
+        "xiuxi",
+        "xishou"
+      ],
+      "warning": "必须的否定是不必，不是不必须。"
+    },
+    {
+      "id": "xuyao",
+      "branch": 4,
+      "zh": "需要",
+      "pinyin": "xūyào",
+      "labelZh": "该不该",
+      "labelEs": "necesitar",
+      "labelEn": "need to",
+      "level": "advanced",
+      "negative": "不需要",
+      "structure": "svo",
+      "es": "necesito",
+      "en": "need to",
+      "phrases": [
+        "heshui",
+        "chifan",
+        "xiuxi",
+        "xuexi"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "dei",
+      "branch": 4,
+      "zh": "得",
+      "pinyin": "děi",
+      "labelZh": "该不该",
+      "labelEs": "tener que",
+      "labelEn": "have to",
+      "level": "advanced",
+      "negative": "不用",
+      "structure": "svo",
+      "es": "tengo que",
+      "en": "have to",
+      "phrases": [
+        "heshui",
+        "chifan",
+        "kanshu",
+        "shuohua",
+        "huijia",
+        "xuexi",
+        "xiuxi",
+        "xishou"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "keneng",
+      "branch": 5,
+      "zh": "可能",
+      "pinyin": "kěnéng",
+      "labelZh": "可能和肯定",
+      "labelEs": "tal vez",
+      "labelEn": "might",
+      "level": "core",
+      "negative": "不可能",
+      "structure": "svo",
+      "es": "tal vez",
+      "en": "might",
+      "phrases": [
+        "huijia",
+        "xuexi",
+        "xiayu"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "hui-predict",
+      "branch": 5,
+      "zh": "会",
+      "pinyin": "huì",
+      "labelZh": "可能和肯定",
+      "labelEs": "va a",
+      "labelEn": "will",
+      "level": "advanced",
+      "negative": "不会",
+      "structure": "predict",
+      "es": "va a",
+      "en": "will",
+      "phrases": [
+        "xiayu"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "yexu",
+      "branch": 5,
+      "zh": "也许",
+      "pinyin": "yěxǔ",
+      "labelZh": "可能和肯定",
+      "labelEs": "quizá",
+      "labelEn": "maybe",
+      "level": "advanced",
+      "negative": "也许不",
+      "structure": "svo",
+      "es": "quizá",
+      "en": "maybe",
+      "phrases": [
+        "huijia",
+        "xuexi"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "dagai",
+      "branch": 5,
+      "zh": "大概",
+      "pinyin": "dàgài",
+      "labelZh": "可能和肯定",
+      "labelEs": "probablemente",
+      "labelEn": "probably",
+      "level": "advanced",
+      "negative": "大概不",
+      "structure": "svo",
+      "es": "probablemente",
+      "en": "probably",
+      "phrases": [
+        "huijia",
+        "xuexi"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "yiding",
+      "branch": 5,
+      "zh": "一定",
+      "pinyin": "yídìng",
+      "labelZh": "可能和肯定",
+      "labelEs": "seguro",
+      "labelEn": "surely",
+      "level": "advanced",
+      "negative": "不一定",
+      "structure": "svo",
+      "es": "seguro",
+      "en": "will surely",
+      "phrases": [
+        "huijia",
+        "xuexi"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "kaishi",
+      "branch": 6,
+      "zh": "开始",
+      "pinyin": "kāishǐ",
+      "labelZh": "做到哪一步",
+      "labelEs": "empezar",
+      "labelEn": "start",
+      "level": "core",
+      "negative": "不开始",
+      "structure": "svo",
+      "es": "empiezo a",
+      "en": "start to",
+      "phrases": [
+        "xuexi",
+        "shuohua",
+        "xiuxi",
+        "kanshu"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "jixu",
+      "branch": 6,
+      "zh": "继续",
+      "pinyin": "jìxù",
+      "labelZh": "做到哪一步",
+      "labelEs": "seguir",
+      "labelEn": "keep",
+      "level": "core",
+      "negative": "不继续",
+      "structure": "svo",
+      "es": "sigo",
+      "en": "keep",
+      "phrases": [
+        "xuexi",
+        "shuohua",
+        "xiuxi",
+        "kanshu"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "jianchi",
+      "branch": 6,
+      "zh": "坚持",
+      "pinyin": "jiānchí",
+      "labelZh": "做到哪一步",
+      "labelEs": "seguir con",
+      "labelEn": "keep on",
+      "level": "advanced",
+      "negative": "不坚持",
+      "structure": "svo",
+      "es": "sigo con",
+      "en": "keep on",
+      "phrases": [
+        "xuexi",
+        "kanshu"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "tingzhi",
+      "branch": 6,
+      "zh": "停止",
+      "pinyin": "tíngzhǐ",
+      "labelZh": "做到哪一步",
+      "labelEs": "parar",
+      "labelEn": "stop",
+      "level": "core",
+      "negative": "不停止",
+      "structure": "svo",
+      "es": "dejo de",
+      "en": "stop",
+      "phrases": [
+        "shuohua",
+        "xuexi",
+        "kanshu"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "fangqi",
+      "branch": 6,
+      "zh": "放弃",
+      "pinyin": "fàngqì",
+      "labelZh": "做到哪一步",
+      "labelEs": "dejar",
+      "labelEn": "give up",
+      "level": "advanced",
+      "negative": "不放弃",
+      "structure": "svo",
+      "es": "dejo",
+      "en": "give up",
+      "phrases": [
+        "xuexi",
+        "kanshu"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "qing",
+      "branch": 7,
+      "zh": "请",
+      "pinyin": "qǐng",
+      "labelZh": "请别人做",
+      "labelEs": "por favor",
+      "labelEn": "please",
+      "level": "core",
+      "negative": "请不要",
+      "structure": "imperative",
+      "es": "por favor",
+      "en": "please",
+      "phrases": [
+        "shuohua",
+        "xishou",
+        "kanshu"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "rang",
+      "branch": 7,
+      "zh": "让",
+      "pinyin": "ràng",
+      "labelZh": "请别人做",
+      "labelEs": "dejar",
+      "labelEn": "let",
+      "level": "advanced",
+      "negative": "不让",
+      "structure": "pivotal",
+      "es": "dejo que",
+      "en": "let",
+      "phrases": [
+        "huijia",
+        "shuohua",
+        "xuexi"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "jiao",
+      "branch": 7,
+      "zh": "叫",
+      "pinyin": "jiào",
+      "labelZh": "请别人做",
+      "labelEs": "pedir",
+      "labelEn": "ask",
+      "level": "advanced",
+      "negative": "不叫",
+      "structure": "pivotal",
+      "es": "le pido que",
+      "en": "ask",
+      "phrases": [
+        "huijia",
+        "shuohua"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "jianyi",
+      "branch": 7,
+      "zh": "建议",
+      "pinyin": "jiànyì",
+      "labelZh": "请别人做",
+      "labelEs": "sugerir",
+      "labelEn": "suggest",
+      "level": "advanced",
+      "negative": "不建议",
+      "structure": "pivotal",
+      "es": "te sugiero",
+      "en": "suggest",
+      "phrases": [
+        "xiuxi",
+        "heshui",
+        "xuexi"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "bie",
+      "branch": 7,
+      "zh": "别",
+      "pinyin": "bié",
+      "labelZh": "请别人做",
+      "labelEs": "no",
+      "labelEn": "don't",
+      "level": "core",
+      "negative": "别",
+      "structure": "imperative",
+      "es": "no",
+      "en": "don't",
+      "phrases": [
+        "shuohua",
+        "chifan"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "yingdang",
+      "branch": 8,
+      "zh": "应当",
+      "pinyin": "yīngdāng",
+      "labelZh": "高级",
+      "labelEs": "deber",
+      "labelEn": "ought to",
+      "level": "advanced",
+      "negative": "不应当",
+      "structure": "svo",
+      "es": "debo",
+      "en": "ought to",
+      "phrases": [
+        "heshui",
+        "chifan",
+        "kanshu",
+        "shuohua",
+        "huijia",
+        "xuexi",
+        "xiuxi",
+        "xishou"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "ying",
+      "branch": 8,
+      "zh": "应",
+      "pinyin": "yīng",
+      "labelZh": "高级",
+      "labelEs": "deber",
+      "labelEn": "should",
+      "level": "advanced",
+      "negative": "不应",
+      "structure": "svo",
+      "es": "debo",
+      "en": "should",
+      "phrases": [
+        "xuexi",
+        "huijia"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "xu",
+      "branch": 8,
+      "zh": "须",
+      "pinyin": "xū",
+      "labelZh": "高级",
+      "labelEs": "deber",
+      "labelEn": "must",
+      "level": "advanced",
+      "negative": "无须",
+      "structure": "svo",
+      "es": "debo",
+      "en": "must",
+      "phrases": [
+        "xuexi"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "wubi",
+      "branch": 8,
+      "zh": "务必",
+      "pinyin": "wùbì",
+      "labelZh": "高级",
+      "labelEs": "sin falta",
+      "labelEn": "be sure to",
+      "level": "advanced",
+      "negative": "不必",
+      "structure": "svo",
+      "es": "sin falta",
+      "en": "be sure to",
+      "phrases": [
+        "huijia",
+        "xuexi"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "qiewu",
+      "branch": 8,
+      "zh": "切勿",
+      "pinyin": "qièwù",
+      "labelZh": "高级",
+      "labelEs": "no",
+      "labelEn": "do not",
+      "level": "advanced",
+      "negative": "切勿",
+      "structure": "imperative",
+      "es": "no",
+      "en": "do not",
+      "phrases": [
+        "shuohua"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "wu",
+      "branch": 8,
+      "zh": "勿",
+      "pinyin": "wù",
+      "labelZh": "高级",
+      "labelEs": "no",
+      "labelEn": "do not",
+      "level": "advanced",
+      "negative": "勿",
+      "structure": "imperative",
+      "es": "no",
+      "en": "do not",
+      "phrases": [
+        "shuohua"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "bude",
+      "branch": 8,
+      "zh": "不得",
+      "pinyin": "bùdé",
+      "labelZh": "高级",
+      "labelEs": "no se permite",
+      "labelEn": "must not",
+      "level": "advanced",
+      "negative": "不得",
+      "structure": "imperative",
+      "es": "no se permite",
+      "en": "must not",
+      "phrases": [
+        "shuohua"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "wuxu",
+      "branch": 8,
+      "zh": "无须",
+      "pinyin": "wúxū",
+      "labelZh": "高级",
+      "labelEs": "no hace falta",
+      "labelEn": "need not",
+      "level": "advanced",
+      "negative": "无须",
+      "structure": "svo",
+      "es": "no hace falta",
+      "en": "need not",
+      "phrases": [
+        "xuexi",
+        "huijia"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "wuxu2",
+      "branch": 8,
+      "zh": "无需",
+      "pinyin": "wúxū",
+      "labelZh": "高级",
+      "labelEs": "no hace falta",
+      "labelEn": "need not",
+      "level": "advanced",
+      "negative": "无需",
+      "structure": "svo",
+      "es": "no hace falta",
+      "en": "need not",
+      "phrases": [
+        "xuexi"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "weibi",
+      "branch": 8,
+      "zh": "未必",
+      "pinyin": "wèibì",
+      "labelZh": "高级",
+      "labelEs": "no necesariamente",
+      "labelEn": "not necessarily",
+      "level": "advanced",
+      "negative": "未必",
+      "structure": "svo",
+      "es": "no necesariamente",
+      "en": "not necessarily",
+      "phrases": [
+        "huijia"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "biding",
+      "branch": 8,
+      "zh": "必定",
+      "pinyin": "bìdìng",
+      "labelZh": "高级",
+      "labelEs": "sin duda",
+      "labelEn": "certainly",
+      "level": "advanced",
+      "negative": "不一定",
+      "structure": "svo",
+      "es": "sin duda",
+      "en": "certainly",
+      "phrases": [
+        "huijia",
+        "xuexi"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "biran",
+      "branch": 8,
+      "zh": "必然",
+      "pinyin": "bìrán",
+      "labelZh": "高级",
+      "labelEs": "sin duda",
+      "labelEn": "inevitably",
+      "level": "advanced",
+      "negative": "不一定",
+      "structure": "svo",
+      "es": "sin duda",
+      "en": "inevitably",
+      "phrases": [
+        "huijia",
+        "xuexi"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "leyu",
+      "branch": 8,
+      "zh": "乐于",
+      "pinyin": "lèyú",
+      "labelZh": "高级",
+      "labelEs": "con gusto",
+      "labelEn": "glad to",
+      "level": "advanced",
+      "negative": "不乐于",
+      "structure": "svo",
+      "es": "con gusto",
+      "en": "glad to",
+      "phrases": [
+        "xuexi",
+        "shuohua"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "ganyuan",
+      "branch": 8,
+      "zh": "甘愿",
+      "pinyin": "gānyuàn",
+      "labelZh": "高级",
+      "labelEs": "de buen grado",
+      "labelEn": "willingly",
+      "level": "advanced",
+      "negative": "不甘愿",
+      "structure": "svo",
+      "es": "de buen grado",
+      "en": "willingly",
+      "phrases": [
+        "xuexi"
+      ],
+      "warning": ""
+    },
+    {
+      "id": "qingyuan",
+      "branch": 8,
+      "zh": "情愿",
+      "pinyin": "qíngyuàn",
+      "labelZh": "高级",
+      "labelEs": "preferir",
+      "labelEn": "would rather",
+      "level": "advanced",
+      "negative": "不情愿",
+      "structure": "svo",
+      "es": "prefiero",
+      "en": "would rather",
+      "phrases": [
+        "huijia",
+        "xiuxi"
+      ],
+      "warning": ""
+    }
+  ],
+  "phrases": [
+    {
+      "id": "heshui",
+      "zh": "喝水",
+      "verb": "喝",
+      "object": "水",
+      "es": "beber agua",
+      "en": "drink water",
+      "tags": [
+        "daily",
+        "drink"
+      ]
+    },
+    {
+      "id": "chifan",
+      "zh": "吃饭",
+      "verb": "吃",
+      "object": "饭",
+      "es": "comer",
+      "en": "eat",
+      "tags": [
+        "daily",
+        "eat"
+      ]
+    },
+    {
+      "id": "kanshu",
+      "zh": "看书",
+      "verb": "看",
+      "object": "书",
+      "es": "leer un libro",
+      "en": "read a book",
+      "tags": [
+        "daily",
+        "study"
+      ]
+    },
+    {
+      "id": "shuohua",
+      "zh": "说话",
+      "verb": "说",
+      "object": "话",
+      "es": "hablar",
+      "en": "speak",
+      "tags": [
+        "daily",
+        "speak"
+      ]
+    },
+    {
+      "id": "huijia",
+      "zh": "回家",
+      "verb": "回",
+      "object": "家",
+      "es": "volver a casa",
+      "en": "go home",
+      "tags": [
+        "daily",
+        "move"
+      ]
+    },
+    {
+      "id": "xuexi",
+      "zh": "学习",
+      "verb": "学",
+      "object": "习",
+      "es": "estudiar",
+      "en": "study",
+      "tags": [
+        "daily",
+        "study"
+      ]
+    },
+    {
+      "id": "xiuxi",
+      "zh": "休息",
+      "verb": "休",
+      "object": "息",
+      "es": "descansar",
+      "en": "rest",
+      "tags": [
+        "daily",
+        "rest"
+      ]
+    },
+    {
+      "id": "xishou",
+      "zh": "洗手",
+      "verb": "洗",
+      "object": "手",
+      "es": "lavarse las manos",
+      "en": "wash hands",
+      "tags": [
+        "daily",
+        "wash"
+      ]
+    },
+    {
+      "id": "xiayu",
+      "zh": "下雨",
+      "verb": "下",
+      "object": "雨",
+      "es": "llover",
+      "en": "rain",
+      "tags": [
+        "weather"
+      ]
+    }
+  ],
+  "subjects": [
+    {
+      "id": "wo",
+      "zh": "我",
+      "es": "yo",
+      "en": "I"
+    },
+    {
+      "id": "ni",
+      "zh": "你",
+      "es": "tú",
+      "en": "you"
+    }
+  ]
+}
