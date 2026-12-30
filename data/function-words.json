@@ -64,11 +64,30 @@
       "es": "sé",
       "en": "know how to",
       "phrases": [
-        "shuohua",
-        "xuexi",
+        "shuozhongwen",
         "kanshu"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}会{phrase}。",
+        "zh_neg": "{subject}不会{phrase}。",
+        "es_pos": [
+          "Yo sé {es}.",
+          "Tú sabes {es}."
+        ],
+        "es_neg": [
+          "Yo no sé {es}.",
+          "Tú no sabes {es}."
+        ],
+        "en_pos": [
+          "I can {en}.",
+          "You can {en}."
+        ],
+        "en_neg": [
+          "I can't {en}.",
+          "You can't {en}."
+        ]
+      }
     },
     {
       "id": "neng",
@@ -93,7 +112,27 @@
         "xiuxi",
         "xishou"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}能{phrase}。",
+        "zh_neg": "{subject}不能{phrase}。",
+        "es_pos": [
+          "Yo puedo {es}.",
+          "Tú puedes {es}."
+        ],
+        "es_neg": [
+          "Yo no puedo {es}.",
+          "Tú no puedes {es}."
+        ],
+        "en_pos": [
+          "I can {en}.",
+          "You can {en}."
+        ],
+        "en_neg": [
+          "I can't {en}.",
+          "You can't {en}."
+        ]
+      }
     },
     {
       "id": "nenggou",
@@ -118,7 +157,27 @@
         "xiuxi",
         "xishou"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}能够{phrase}。",
+        "zh_neg": "{subject}不能够{phrase}。",
+        "es_pos": [
+          "Yo puedo {es}.",
+          "Tú puedes {es}."
+        ],
+        "es_neg": [
+          "Yo no puedo {es}.",
+          "Tú no puedes {es}."
+        ],
+        "en_pos": [
+          "I am able to {en}.",
+          "You are able to {en}."
+        ],
+        "en_neg": [
+          "I am not able to {en}.",
+          "You are not able to {en}."
+        ]
+      }
     },
     {
       "id": "keyi",
@@ -143,7 +202,27 @@
         "xiuxi",
         "xishou"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}可以{phrase}。",
+        "zh_neg": "{subject}不可以{phrase}。",
+        "es_pos": [
+          "Yo puedo {es}.",
+          "Tú puedes {es}."
+        ],
+        "es_neg": [
+          "Yo no puedo {es}.",
+          "Tú no puedes {es}."
+        ],
+        "en_pos": [
+          "I may {en}.",
+          "You may {en}."
+        ],
+        "en_neg": [
+          "I may not {en}.",
+          "You may not {en}."
+        ]
+      }
     },
     {
       "id": "gan",
@@ -163,7 +242,27 @@
         "xuexi",
         "huijia"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}敢{phrase}。",
+        "zh_neg": "{subject}不敢{phrase}。",
+        "es_pos": [
+          "Yo me atrevo a {es}.",
+          "Tú te atreves a {es}."
+        ],
+        "es_neg": [
+          "Yo no me atrevo a {es}.",
+          "Tú no te atreves a {es}."
+        ],
+        "en_pos": [
+          "I dare to {en}.",
+          "You dare to {en}."
+        ],
+        "en_neg": [
+          "I don't dare to {en}.",
+          "You don't dare to {en}."
+        ]
+      }
     },
     {
       "id": "shanchang",
@@ -183,7 +282,27 @@
         "xuexi",
         "kanshu"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}擅长{phrase}。",
+        "zh_neg": "{subject}不擅长{phrase}。",
+        "es_pos": [
+          "Se me da bien {es}.",
+          "Se te da bien {es}."
+        ],
+        "es_neg": [
+          "No se me da bien {es}.",
+          "No se te da bien {es}."
+        ],
+        "en_pos": [
+          "I am good at {ing}.",
+          "You are good at {ing}."
+        ],
+        "en_neg": [
+          "I am not good at {ing}.",
+          "You are not good at {ing}."
+        ]
+      }
     },
     {
       "id": "xiguan",
@@ -208,7 +327,27 @@
         "xiuxi",
         "xishou"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}习惯{phrase}。",
+        "zh_neg": "{subject}不习惯{phrase}。",
+        "es_pos": [
+          "Yo estoy acostumbrado a {es}.",
+          "Tú estás acostumbrado a {es}."
+        ],
+        "es_neg": [
+          "Yo no estoy acostumbrado a {es}.",
+          "Tú no estás acostumbrado a {es}."
+        ],
+        "en_pos": [
+          "I am used to {ing}.",
+          "You are used to {ing}."
+        ],
+        "en_neg": [
+          "I am not used to {ing}.",
+          "You are not used to {ing}."
+        ]
+      }
     },
     {
       "id": "xiang",
@@ -233,7 +372,27 @@
         "xiuxi",
         "xishou"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}想{phrase}。",
+        "zh_neg": "{subject}不想{phrase}。",
+        "es_pos": [
+          "Yo quiero {es}.",
+          "Tú quieres {es}."
+        ],
+        "es_neg": [
+          "Yo no quiero {es}.",
+          "Tú no quieres {es}."
+        ],
+        "en_pos": [
+          "I want to {en}.",
+          "You want to {en}."
+        ],
+        "en_neg": [
+          "I don't want to {en}.",
+          "You don't want to {en}."
+        ]
+      }
     },
     {
       "id": "yao",
@@ -258,7 +417,27 @@
         "xiuxi",
         "xishou"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}要{phrase}。",
+        "zh_neg": "{subject}不要{phrase}。",
+        "es_pos": [
+          "Yo quiero {es}.",
+          "Tú quieres {es}."
+        ],
+        "es_neg": [
+          "Yo no quiero {es}.",
+          "Tú no quieres {es}."
+        ],
+        "en_pos": [
+          "I want to {en}.",
+          "You want to {en}."
+        ],
+        "en_neg": [
+          "I don't want to {en}.",
+          "You don't want to {en}."
+        ]
+      }
     },
     {
       "id": "xiangyao",
@@ -283,7 +462,27 @@
         "xiuxi",
         "xishou"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}想要{phrase}。",
+        "zh_neg": "{subject}不想要{phrase}。",
+        "es_pos": [
+          "Yo quiero {es}.",
+          "Tú quieres {es}."
+        ],
+        "es_neg": [
+          "Yo no quiero {es}.",
+          "Tú no quieres {es}."
+        ],
+        "en_pos": [
+          "I want to {en}.",
+          "You want to {en}."
+        ],
+        "en_neg": [
+          "I don't want to {en}.",
+          "You don't want to {en}."
+        ]
+      }
     },
     {
       "id": "yuanyi",
@@ -303,7 +502,27 @@
         "xuexi",
         "shuohua"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}愿意{phrase}。",
+        "zh_neg": "{subject}不愿意{phrase}。",
+        "es_pos": [
+          "Yo estoy dispuesto a {es}.",
+          "Tú estás dispuesto a {es}."
+        ],
+        "es_neg": [
+          "Yo no estoy dispuesto a {es}.",
+          "Tú no estás dispuesto a {es}."
+        ],
+        "en_pos": [
+          "I am willing to {en}.",
+          "You are willing to {en}."
+        ],
+        "en_neg": [
+          "I am not willing to {en}.",
+          "You are not willing to {en}."
+        ]
+      }
     },
     {
       "id": "dasuan",
@@ -328,7 +547,27 @@
         "xiuxi",
         "xishou"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}打算{phrase}。",
+        "zh_neg": "{subject}不打算{phrase}。",
+        "es_pos": [
+          "Yo pienso {es}.",
+          "Tú piensas {es}."
+        ],
+        "es_neg": [
+          "Yo no pienso {es}.",
+          "Tú no piensas {es}."
+        ],
+        "en_pos": [
+          "I plan to {en}.",
+          "You plan to {en}."
+        ],
+        "en_neg": [
+          "I don't plan to {en}.",
+          "You don't plan to {en}."
+        ]
+      }
     },
     {
       "id": "jihua",
@@ -339,7 +578,7 @@
       "labelEs": "planear",
       "labelEn": "plan to",
       "level": "advanced",
-      "negative": "不计划",
+      "negative": "还没计划",
       "structure": "svo",
       "es": "planeo",
       "en": "plan to",
@@ -348,7 +587,27 @@
         "xuexi",
         "shuohua"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}计划{phrase}。",
+        "zh_neg": "{subject}还没计划{phrase}。",
+        "es_pos": [
+          "Yo planeo {es}.",
+          "Tú planeas {es}."
+        ],
+        "es_neg": [
+          "Todavía no he planeado {es}.",
+          "Todavía no has planeado {es}."
+        ],
+        "en_pos": [
+          "I plan to {en}.",
+          "You plan to {en}."
+        ],
+        "en_neg": [
+          "I haven't planned to {en} yet.",
+          "You haven't planned to {en} yet."
+        ]
+      }
     },
     {
       "id": "zhunbei",
@@ -373,7 +632,27 @@
         "xiuxi",
         "xishou"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}准备{phrase}。",
+        "zh_neg": "{subject}不准备{phrase}。",
+        "es_pos": [
+          "Yo me preparo para {es}.",
+          "Tú te preparas para {es}."
+        ],
+        "es_neg": [
+          "Yo no me preparo para {es}.",
+          "Tú no te preparas para {es}."
+        ],
+        "en_pos": [
+          "I am getting ready to {en}.",
+          "You are getting ready to {en}."
+        ],
+        "en_neg": [
+          "I am not getting ready to {en}.",
+          "You are not getting ready to {en}."
+        ]
+      }
     },
     {
       "id": "jueding",
@@ -384,7 +663,7 @@
       "labelEs": "decidir",
       "labelEn": "decide to",
       "level": "advanced",
-      "negative": "不决定",
+      "negative": "还没决定",
       "structure": "svo",
       "es": "decido",
       "en": "decide to",
@@ -393,7 +672,27 @@
         "xuexi",
         "shuohua"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}决定{phrase}。",
+        "zh_neg": "{subject}还没决定{phrase}。",
+        "es_pos": [
+          "Yo decido {es}.",
+          "Tú decides {es}."
+        ],
+        "es_neg": [
+          "Todavía no he decidido {es}.",
+          "Todavía no has decidido {es}."
+        ],
+        "en_pos": [
+          "I decide to {en}.",
+          "You decide to {en}."
+        ],
+        "en_neg": [
+          "I haven't decided to {en} yet.",
+          "You haven't decided to {en} yet."
+        ]
+      }
     },
     {
       "id": "changshi",
@@ -413,7 +712,27 @@
         "xuexi",
         "kanshu"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}尝试{phrase}。",
+        "zh_neg": "{subject}不尝试{phrase}。",
+        "es_pos": [
+          "Yo intento {es}.",
+          "Tú intentas {es}."
+        ],
+        "es_neg": [
+          "Yo no intento {es}.",
+          "Tú no intentas {es}."
+        ],
+        "en_pos": [
+          "I try to {en}.",
+          "You try to {en}."
+        ],
+        "en_neg": [
+          "I don't try to {en}.",
+          "You don't try to {en}."
+        ]
+      }
     },
     {
       "id": "xihuan",
@@ -435,7 +754,27 @@
         "xuexi",
         "shuohua"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}喜欢{phrase}。",
+        "zh_neg": "{subject}不喜欢{phrase}。",
+        "es_pos": [
+          "A mí me gusta {es}.",
+          "A ti te gusta {es}."
+        ],
+        "es_neg": [
+          "A mí no me gusta {es}.",
+          "A ti no te gusta {es}."
+        ],
+        "en_pos": [
+          "I like {ing}.",
+          "You like {ing}."
+        ],
+        "en_neg": [
+          "I don't like {ing}.",
+          "You don't like {ing}."
+        ]
+      }
     },
     {
       "id": "ai",
@@ -457,7 +796,27 @@
         "xuexi",
         "shuohua"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}爱{phrase}。",
+        "zh_neg": "{subject}不爱{phrase}。",
+        "es_pos": [
+          "Me encanta {es}.",
+          "Te encanta {es}."
+        ],
+        "es_neg": [
+          "No me encanta {es}.",
+          "No te encanta {es}."
+        ],
+        "en_pos": [
+          "I love {ing}.",
+          "You love {ing}."
+        ],
+        "en_neg": [
+          "I don't love {ing}.",
+          "You don't love {ing}."
+        ]
+      }
     },
     {
       "id": "taoyan",
@@ -465,19 +824,38 @@
       "zh": "讨厌",
       "pinyin": "tǎoyàn",
       "labelZh": "喜不喜欢",
-      "labelEs": "no gustar",
-      "labelEn": "dislike",
+      "labelEs": "odiar",
+      "labelEn": "hate",
       "level": "advanced",
       "negative": "不讨厌",
       "structure": "svo",
-      "es": "no me gusta",
-      "en": "dislike",
+      "es": "odio",
+      "en": "hate",
       "phrases": [
-        "chifan",
         "xuexi",
-        "shuohua"
+        "kanshu"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}讨厌{phrase}。",
+        "zh_neg": "{subject}不讨厌{phrase}。",
+        "es_pos": [
+          "Odio {es}.",
+          "Odias {es}."
+        ],
+        "es_neg": [
+          "No odio {es}.",
+          "No odias {es}."
+        ],
+        "en_pos": [
+          "I hate {ing}.",
+          "You hate {ing}."
+        ],
+        "en_neg": [
+          "I don't hate {ing}.",
+          "You don't hate {ing}."
+        ]
+      }
     },
     {
       "id": "pa",
@@ -496,7 +874,27 @@
         "shuohua",
         "huijia"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}怕{phrase}。",
+        "zh_neg": "{subject}不怕{phrase}。",
+        "es_pos": [
+          "Me da miedo {es}.",
+          "Te da miedo {es}."
+        ],
+        "es_neg": [
+          "No me da miedo {es}.",
+          "No te da miedo {es}."
+        ],
+        "en_pos": [
+          "I am afraid to {en}.",
+          "You are afraid to {en}."
+        ],
+        "en_neg": [
+          "I am not afraid to {en}.",
+          "You are not afraid to {en}."
+        ]
+      }
     },
     {
       "id": "haipa",
@@ -515,7 +913,27 @@
         "shuohua",
         "huijia"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}害怕{phrase}。",
+        "zh_neg": "{subject}不害怕{phrase}。",
+        "es_pos": [
+          "Tengo miedo de {es}.",
+          "Tienes miedo de {es}."
+        ],
+        "es_neg": [
+          "No tengo miedo de {es}.",
+          "No tienes miedo de {es}."
+        ],
+        "en_pos": [
+          "I am afraid to {en}.",
+          "You are afraid to {en}."
+        ],
+        "en_neg": [
+          "I am not afraid to {en}.",
+          "You are not afraid to {en}."
+        ]
+      }
     },
     {
       "id": "xiwang",
@@ -535,7 +953,27 @@
         "xuexi",
         "shuohua"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}希望{phrase}。",
+        "zh_neg": "{subject}不希望{phrase}。",
+        "es_pos": [
+          "Espero {es}.",
+          "Esperas {es}."
+        ],
+        "es_neg": [
+          "No espero {es}.",
+          "No esperas {es}."
+        ],
+        "en_pos": [
+          "I hope to {en}.",
+          "You hope to {en}."
+        ],
+        "en_neg": [
+          "I don't hope to {en}.",
+          "You don't hope to {en}."
+        ]
+      }
     },
     {
       "id": "qidai",
@@ -554,7 +992,27 @@
         "huijia",
         "xuexi"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}期待{phrase}。",
+        "zh_neg": "{subject}不期待{phrase}。",
+        "es_pos": [
+          "Espero con ganas {es}.",
+          "Esperas con ganas {es}."
+        ],
+        "es_neg": [
+          "No espero con ganas {es}.",
+          "No esperas con ganas {es}."
+        ],
+        "en_pos": [
+          "I look forward to {ing}.",
+          "You look forward to {ing}."
+        ],
+        "en_neg": [
+          "I don't look forward to {ing}.",
+          "You don't look forward to {ing}."
+        ]
+      }
     },
     {
       "id": "yinggai",
@@ -579,7 +1037,27 @@
         "xiuxi",
         "xishou"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}应该{phrase}。",
+        "zh_neg": "{subject}不应该{phrase}。",
+        "es_pos": [
+          "Yo debería {es}.",
+          "Tú deberías {es}."
+        ],
+        "es_neg": [
+          "Yo no debería {es}.",
+          "Tú no deberías {es}."
+        ],
+        "en_pos": [
+          "I should {en}.",
+          "You should {en}."
+        ],
+        "en_neg": [
+          "I should not {en}.",
+          "You should not {en}."
+        ]
+      }
     },
     {
       "id": "bixu",
@@ -604,7 +1082,27 @@
         "xiuxi",
         "xishou"
       ],
-      "warning": "必须的否定是不必，不是不必须。"
+      "warning": "必须的否定是不必，不是不必须。",
+      "templates": {
+        "zh_pos": "{subject}必须{phrase}。",
+        "zh_neg": "{subject}不必{phrase}。",
+        "es_pos": [
+          "Yo tengo que {es}.",
+          "Tú tienes que {es}."
+        ],
+        "es_neg": [
+          "Yo no tengo que {es}.",
+          "Tú no tienes que {es}."
+        ],
+        "en_pos": [
+          "I must {en}.",
+          "You must {en}."
+        ],
+        "en_neg": [
+          "I don't have to {en}.",
+          "You don't have to {en}."
+        ]
+      }
     },
     {
       "id": "xuyao",
@@ -625,7 +1123,27 @@
         "xiuxi",
         "xuexi"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}需要{phrase}。",
+        "zh_neg": "{subject}不需要{phrase}。",
+        "es_pos": [
+          "Yo necesito {es}.",
+          "Tú necesitas {es}."
+        ],
+        "es_neg": [
+          "Yo no necesito {es}.",
+          "Tú no necesitas {es}."
+        ],
+        "en_pos": [
+          "I need to {en}.",
+          "You need to {en}."
+        ],
+        "en_neg": [
+          "I don't need to {en}.",
+          "You don't need to {en}."
+        ]
+      }
     },
     {
       "id": "dei",
@@ -650,7 +1168,27 @@
         "xiuxi",
         "xishou"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}得{phrase}。",
+        "zh_neg": "{subject}不用{phrase}。",
+        "es_pos": [
+          "Yo tengo que {es}.",
+          "Tú tienes que {es}."
+        ],
+        "es_neg": [
+          "Yo no tengo que {es}.",
+          "Tú no tienes que {es}."
+        ],
+        "en_pos": [
+          "I have to {en}.",
+          "You have to {en}."
+        ],
+        "en_neg": [
+          "I don't have to {en}.",
+          "You don't have to {en}."
+        ]
+      }
     },
     {
       "id": "keneng",
@@ -661,16 +1199,35 @@
       "labelEs": "tal vez",
       "labelEn": "might",
       "level": "core",
-      "negative": "不可能",
+      "negative": "可能不",
       "structure": "svo",
       "es": "tal vez",
       "en": "might",
       "phrases": [
         "huijia",
-        "xuexi",
-        "xiayu"
+        "xuexi"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}可能{phrase}。",
+        "zh_neg": "{subject}可能不{phrase}。",
+        "es_pos": [
+          "Tal vez {subj}.",
+          "Tal vez {subj}."
+        ],
+        "es_neg": [
+          "Tal vez no {subj}.",
+          "Tal vez no {subj}."
+        ],
+        "en_pos": [
+          "I might {en}.",
+          "You might {en}."
+        ],
+        "en_neg": [
+          "I might not {en}.",
+          "You might not {en}."
+        ]
+      }
     },
     {
       "id": "hui-predict",
@@ -707,7 +1264,27 @@
         "huijia",
         "xuexi"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}也许{phrase}。",
+        "zh_neg": "{subject}也许不{phrase}。",
+        "es_pos": [
+          "Quizá {subj}.",
+          "Quizá {subj}."
+        ],
+        "es_neg": [
+          "Quizá no {subj}.",
+          "Quizá no {subj}."
+        ],
+        "en_pos": [
+          "Maybe I will {en}.",
+          "Maybe you will {en}."
+        ],
+        "en_neg": [
+          "Maybe I won't {en}.",
+          "Maybe you won't {en}."
+        ]
+      }
     },
     {
       "id": "dagai",
@@ -726,7 +1303,27 @@
         "huijia",
         "xuexi"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}大概{phrase}。",
+        "zh_neg": "{subject}大概不{phrase}。",
+        "es_pos": [
+          "Probablemente voy a {es}.",
+          "Probablemente vas a {es}."
+        ],
+        "es_neg": [
+          "Probablemente no voy a {es}.",
+          "Probablemente no vas a {es}."
+        ],
+        "en_pos": [
+          "I will probably {en}.",
+          "You will probably {en}."
+        ],
+        "en_neg": [
+          "I probably won't {en}.",
+          "You probably won't {en}."
+        ]
+      }
     },
     {
       "id": "yiding",
@@ -745,7 +1342,27 @@
         "huijia",
         "xuexi"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}一定{phrase}。",
+        "zh_neg": "{subject}不一定{phrase}。",
+        "es_pos": [
+          "Seguro que voy a {es}.",
+          "Seguro que vas a {es}."
+        ],
+        "es_neg": [
+          "No necesariamente voy a {es}.",
+          "No necesariamente vas a {es}."
+        ],
+        "en_pos": [
+          "I will surely {en}.",
+          "You will surely {en}."
+        ],
+        "en_neg": [
+          "I won't necessarily {en}.",
+          "You won't necessarily {en}."
+        ]
+      }
     },
     {
       "id": "kaishi",
@@ -756,7 +1373,7 @@
       "labelEs": "empezar",
       "labelEn": "start",
       "level": "core",
-      "negative": "不开始",
+      "negative": "还没开始",
       "structure": "svo",
       "es": "empiezo a",
       "en": "start to",
@@ -766,7 +1383,27 @@
         "xiuxi",
         "kanshu"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}开始{phrase}。",
+        "zh_neg": "{subject}还没开始{phrase}。",
+        "es_pos": [
+          "Empiezo a {es}.",
+          "Empiezas a {es}."
+        ],
+        "es_neg": [
+          "Todavía no he empezado a {es}.",
+          "Todavía no has empezado a {es}."
+        ],
+        "en_pos": [
+          "I start {ing}.",
+          "You start {ing}."
+        ],
+        "en_neg": [
+          "I haven't started {ing} yet.",
+          "You haven't started {ing} yet."
+        ]
+      }
     },
     {
       "id": "jixu",
@@ -787,7 +1424,27 @@
         "xiuxi",
         "kanshu"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}继续{phrase}。",
+        "zh_neg": "{subject}不继续{phrase}。",
+        "es_pos": [
+          "Sigo {ger}.",
+          "Sigues {ger}."
+        ],
+        "es_neg": [
+          "No sigo {ger}.",
+          "No sigues {ger}."
+        ],
+        "en_pos": [
+          "I keep {ing}.",
+          "You keep {ing}."
+        ],
+        "en_neg": [
+          "I don't keep {ing}.",
+          "You don't keep {ing}."
+        ]
+      }
     },
     {
       "id": "jianchi",
@@ -806,7 +1463,27 @@
         "xuexi",
         "kanshu"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}坚持{phrase}。",
+        "zh_neg": "{subject}不坚持{phrase}。",
+        "es_pos": [
+          "Sigo {ger}.",
+          "Sigues {ger}."
+        ],
+        "es_neg": [
+          "No sigo {ger}.",
+          "No sigues {ger}."
+        ],
+        "en_pos": [
+          "I keep on {ing}.",
+          "You keep on {ing}."
+        ],
+        "en_neg": [
+          "I don't keep on {ing}.",
+          "You don't keep on {ing}."
+        ]
+      }
     },
     {
       "id": "tingzhi",
@@ -826,7 +1503,27 @@
         "xuexi",
         "kanshu"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}停止{phrase}。",
+        "zh_neg": "{subject}不停止{phrase}。",
+        "es_pos": [
+          "Dejo de {es}.",
+          "Dejas de {es}."
+        ],
+        "es_neg": [
+          "No dejo de {es}.",
+          "No dejas de {es}."
+        ],
+        "en_pos": [
+          "I stop {ing}.",
+          "You stop {ing}."
+        ],
+        "en_neg": [
+          "I don't stop {ing}.",
+          "You don't stop {ing}."
+        ]
+      }
     },
     {
       "id": "fangqi",
@@ -845,7 +1542,27 @@
         "xuexi",
         "kanshu"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}放弃{phrase}。",
+        "zh_neg": "{subject}不放弃{phrase}。",
+        "es_pos": [
+          "Dejo de {es}.",
+          "Dejas de {es}."
+        ],
+        "es_neg": [
+          "No dejo de {es}.",
+          "No dejas de {es}."
+        ],
+        "en_pos": [
+          "I give up {ing}.",
+          "You give up {ing}."
+        ],
+        "en_neg": [
+          "I don't give up {ing}.",
+          "You don't give up {ing}."
+        ]
+      }
     },
     {
       "id": "qing",
@@ -968,7 +1685,27 @@
         "xiuxi",
         "xishou"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}应当{phrase}。",
+        "zh_neg": "{subject}不应当{phrase}。",
+        "es_pos": [
+          "Yo debería {es}.",
+          "Tú deberías {es}."
+        ],
+        "es_neg": [
+          "Yo no debería {es}.",
+          "Tú no deberías {es}."
+        ],
+        "en_pos": [
+          "I ought to {en}.",
+          "You ought to {en}."
+        ],
+        "en_neg": [
+          "I ought not to {en}.",
+          "You ought not to {en}."
+        ]
+      }
     },
     {
       "id": "ying",
@@ -987,7 +1724,27 @@
         "xuexi",
         "huijia"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}应{phrase}。",
+        "zh_neg": "{subject}不应{phrase}。",
+        "es_pos": [
+          "Yo debo {es}.",
+          "Tú debes {es}."
+        ],
+        "es_neg": [
+          "Yo no debo {es}.",
+          "Tú no debes {es}."
+        ],
+        "en_pos": [
+          "I should {en}.",
+          "You should {en}."
+        ],
+        "en_neg": [
+          "I should not {en}.",
+          "You should not {en}."
+        ]
+      }
     },
     {
       "id": "xu",
@@ -1005,7 +1762,27 @@
       "phrases": [
         "xuexi"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}须{phrase}。",
+        "zh_neg": "{subject}无须{phrase}。",
+        "es_pos": [
+          "Yo debo {es}.",
+          "Tú debes {es}."
+        ],
+        "es_neg": [
+          "Yo no necesito {es}.",
+          "Tú no necesitas {es}."
+        ],
+        "en_pos": [
+          "I must {en}.",
+          "You must {en}."
+        ],
+        "en_neg": [
+          "I don't need to {en}.",
+          "You don't need to {en}."
+        ]
+      }
     },
     {
       "id": "wubi",
@@ -1024,7 +1801,27 @@
         "huijia",
         "xuexi"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}务必{phrase}。",
+        "zh_neg": "{subject}不必{phrase}。",
+        "es_pos": [
+          "Debo {es} sin falta.",
+          "Debes {es} sin falta."
+        ],
+        "es_neg": [
+          "No tengo que {es}.",
+          "No tienes que {es}."
+        ],
+        "en_pos": [
+          "I must {en}.",
+          "You must {en}."
+        ],
+        "en_neg": [
+          "I don't have to {en}.",
+          "You don't have to {en}."
+        ]
+      }
     },
     {
       "id": "qiewu",
@@ -1097,7 +1894,27 @@
         "xuexi",
         "huijia"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}无须{phrase}。",
+        "zh_neg": "{subject}无须{phrase}。",
+        "es_pos": [
+          "No necesito {es}.",
+          "No necesitas {es}."
+        ],
+        "es_neg": [
+          "No necesito {es}.",
+          "No necesitas {es}."
+        ],
+        "en_pos": [
+          "I don't need to {en}.",
+          "You don't need to {en}."
+        ],
+        "en_neg": [
+          "I don't need to {en}.",
+          "You don't need to {en}."
+        ]
+      }
     },
     {
       "id": "wuxu2",
@@ -1115,7 +1932,27 @@
       "phrases": [
         "xuexi"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}无需{phrase}。",
+        "zh_neg": "{subject}无需{phrase}。",
+        "es_pos": [
+          "No necesito {es}.",
+          "No necesitas {es}."
+        ],
+        "es_neg": [
+          "No necesito {es}.",
+          "No necesitas {es}."
+        ],
+        "en_pos": [
+          "I don't need to {en}.",
+          "You don't need to {en}."
+        ],
+        "en_neg": [
+          "I don't need to {en}.",
+          "You don't need to {en}."
+        ]
+      }
     },
     {
       "id": "weibi",
@@ -1133,7 +1970,27 @@
       "phrases": [
         "huijia"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}未必{phrase}。",
+        "zh_neg": "{subject}未必{phrase}。",
+        "es_pos": [
+          "No necesariamente voy a {es}.",
+          "No necesariamente vas a {es}."
+        ],
+        "es_neg": [
+          "No necesariamente voy a {es}.",
+          "No necesariamente vas a {es}."
+        ],
+        "en_pos": [
+          "I won't necessarily {en}.",
+          "You won't necessarily {en}."
+        ],
+        "en_neg": [
+          "I won't necessarily {en}.",
+          "You won't necessarily {en}."
+        ]
+      }
     },
     {
       "id": "biding",
@@ -1152,7 +2009,27 @@
         "huijia",
         "xuexi"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}必定{phrase}。",
+        "zh_neg": "{subject}不一定{phrase}。",
+        "es_pos": [
+          "Sin duda voy a {es}.",
+          "Sin duda vas a {es}."
+        ],
+        "es_neg": [
+          "No necesariamente voy a {es}.",
+          "No necesariamente vas a {es}."
+        ],
+        "en_pos": [
+          "I will certainly {en}.",
+          "You will certainly {en}."
+        ],
+        "en_neg": [
+          "I won't necessarily {en}.",
+          "You won't necessarily {en}."
+        ]
+      }
     },
     {
       "id": "biran",
@@ -1171,7 +2048,27 @@
         "huijia",
         "xuexi"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}必然{phrase}。",
+        "zh_neg": "{subject}不一定{phrase}。",
+        "es_pos": [
+          "Sin duda voy a {es}.",
+          "Sin duda vas a {es}."
+        ],
+        "es_neg": [
+          "No necesariamente voy a {es}.",
+          "No necesariamente vas a {es}."
+        ],
+        "en_pos": [
+          "I will inevitably {en}.",
+          "You will inevitably {en}."
+        ],
+        "en_neg": [
+          "I won't necessarily {en}.",
+          "You won't necessarily {en}."
+        ]
+      }
     },
     {
       "id": "leyu",
@@ -1190,7 +2087,27 @@
         "xuexi",
         "shuohua"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}乐于{phrase}。",
+        "zh_neg": "{subject}不乐于{phrase}。",
+        "es_pos": [
+          "Estudio con gusto.",
+          "Estudias con gusto."
+        ],
+        "es_neg": [
+          "No estudio con gusto.",
+          "No estudias con gusto."
+        ],
+        "en_pos": [
+          "I am glad to {en}.",
+          "You are glad to {en}."
+        ],
+        "en_neg": [
+          "I am not glad to {en}.",
+          "You are not glad to {en}."
+        ]
+      }
     },
     {
       "id": "ganyuan",
@@ -1208,7 +2125,27 @@
       "phrases": [
         "xuexi"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}甘愿{phrase}。",
+        "zh_neg": "{subject}不甘愿{phrase}。",
+        "es_pos": [
+          "Estudio de buena gana.",
+          "Estudias de buena gana."
+        ],
+        "es_neg": [
+          "No estudio de buena gana.",
+          "No estudias de buena gana."
+        ],
+        "en_pos": [
+          "I am willing to {en}.",
+          "You are willing to {en}."
+        ],
+        "en_neg": [
+          "I am not willing to {en}.",
+          "You are not willing to {en}."
+        ]
+      }
     },
     {
       "id": "qingyuan",
@@ -1227,7 +2164,27 @@
         "huijia",
         "xiuxi"
       ],
-      "warning": ""
+      "warning": "",
+      "templates": {
+        "zh_pos": "{subject}情愿{phrase}。",
+        "zh_neg": "{subject}不情愿{phrase}。",
+        "es_pos": [
+          "Prefiero {es}.",
+          "Prefieres {es}."
+        ],
+        "es_neg": [
+          "No quiero {es}.",
+          "No quieres {es}."
+        ],
+        "en_pos": [
+          "I would rather {en}.",
+          "You would rather {en}."
+        ],
+        "en_neg": [
+          "I am unwilling to {en}.",
+          "You are unwilling to {en}."
+        ]
+      }
     }
   ],
   "phrases": [
@@ -1337,6 +2294,18 @@
       "tags": [
         "weather"
       ]
+    },
+    {
+      "id": "shuozhongwen",
+      "zh": "说中文",
+      "verb": "说",
+      "object": "中文",
+      "es": "hablar chino",
+      "en": "speak Chinese",
+      "tags": [
+        "daily",
+        "speak"
+      ]
     }
   ],
   "subjects": [
@@ -1352,5 +2321,127 @@
       "es": "tú",
       "en": "you"
     }
-  ]
+  ],
+  "forms": {
+    "heshui": {
+      "es": [
+        "beber agua",
+        "beber agua"
+      ],
+      "subj": [
+        "beba agua",
+        "bebas agua"
+      ],
+      "en": "drink water",
+      "ing": "drinking water"
+    },
+    "chifan": {
+      "es": [
+        "comer",
+        "comer"
+      ],
+      "subj": [
+        "coma",
+        "comas"
+      ],
+      "en": "eat",
+      "ing": "eating"
+    },
+    "kanshu": {
+      "es": [
+        "leer un libro",
+        "leer un libro"
+      ],
+      "subj": [
+        "lea un libro",
+        "leas un libro"
+      ],
+      "en": "read a book",
+      "ing": "reading a book"
+    },
+    "shuohua": {
+      "es": [
+        "hablar",
+        "hablar"
+      ],
+      "subj": [
+        "hable",
+        "hables"
+      ],
+      "en": "speak",
+      "ing": "speaking"
+    },
+    "huijia": {
+      "es": [
+        "volver a casa",
+        "volver a casa"
+      ],
+      "subj": [
+        "vuelva a casa",
+        "vuelvas a casa"
+      ],
+      "en": "go home",
+      "ing": "going home"
+    },
+    "xuexi": {
+      "es": [
+        "estudiar",
+        "estudiar"
+      ],
+      "subj": [
+        "estudie",
+        "estudies"
+      ],
+      "en": "study",
+      "ing": "studying"
+    },
+    "xiuxi": {
+      "es": [
+        "descansar",
+        "descansar"
+      ],
+      "subj": [
+        "descanse",
+        "descanses"
+      ],
+      "en": "rest",
+      "ing": "resting"
+    },
+    "xishou": {
+      "es": [
+        "lavarme las manos",
+        "lavarte las manos"
+      ],
+      "subj": [
+        "me lave las manos",
+        "te laves las manos"
+      ],
+      "en": "wash hands",
+      "ing": "washing hands"
+    },
+    "xiayu": {
+      "es": [
+        "llover",
+        "llover"
+      ],
+      "subj": [
+        "llueva",
+        "llueva"
+      ],
+      "en": "rain",
+      "ing": "raining"
+    },
+    "shuozhongwen": {
+      "es": [
+        "hablar chino",
+        "hablar chino"
+      ],
+      "subj": [
+        "hable chino",
+        "hables chino"
+      ],
+      "en": "speak Chinese",
+      "ing": "speaking Chinese"
+    }
+  }
 }
