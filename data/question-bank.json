@@ -1,0 +1,2298 @@
+{
+  "tiers": [
+    {
+      "id": 1,
+      "zh": "先开口",
+      "es": "Para empezar",
+      "en": "Start here"
+    },
+    {
+      "id": 2,
+      "zh": "每天问",
+      "es": "Todos los días",
+      "en": "Every day"
+    },
+    {
+      "id": 3,
+      "zh": "问清楚",
+      "es": "Pregunta mejor",
+      "en": "Ask more clearly"
+    },
+    {
+      "id": 4,
+      "zh": "以后再问",
+      "es": "Más adelante",
+      "en": "Later"
+    }
+  ],
+  "items": [
+    {
+      "id": "r-01",
+      "zh": "这是什么？",
+      "pinyin": "zhè shì shén me ？",
+      "es": "¿Qué es esto?",
+      "en": "What is this?",
+      "audio": {
+        "zh": "guiding/zh/r-01.mp3",
+        "es": "guiding/es/r-01.mp3",
+        "en": "guiding/en/r-01.mp3"
+      },
+      "source": "rescue",
+      "usefulness": 5,
+      "difficulty": 1,
+      "nearDuplicate": false,
+      "tier": 1,
+      "rank": 1
+    },
+    {
+      "id": "r-03",
+      "zh": "怎么读？",
+      "pinyin": "zěn me dú ？",
+      "es": "¿Cómo se pronuncia?",
+      "en": "How do you pronounce this?",
+      "audio": {
+        "zh": "guiding/zh/r-03.mp3",
+        "es": "guiding/es/r-03.mp3",
+        "en": "guiding/en/r-03.mp3"
+      },
+      "source": "rescue",
+      "usefulness": 5,
+      "difficulty": 1,
+      "nearDuplicate": false,
+      "tier": 1,
+      "rank": 2
+    },
+    {
+      "id": "r-04",
+      "zh": "什么意思？",
+      "pinyin": "shén me yì si ？",
+      "es": "¿Qué significa?",
+      "en": "What does this mean?",
+      "audio": {
+        "zh": "guiding/zh/r-04.mp3",
+        "es": "guiding/es/r-04.mp3",
+        "en": "guiding/en/r-04.mp3"
+      },
+      "source": "rescue",
+      "usefulness": 5,
+      "difficulty": 1,
+      "nearDuplicate": false,
+      "tier": 1,
+      "rank": 3
+    },
+    {
+      "id": "r-05",
+      "zh": "请再说一遍。",
+      "pinyin": "qǐng zài shuō yī biàn 。",
+      "es": "Por favor, dilo otra vez.",
+      "en": "Please say it again.",
+      "audio": {
+        "zh": "guiding/zh/r-05.mp3",
+        "es": "guiding/es/r-05.mp3",
+        "en": "guiding/en/r-05.mp3"
+      },
+      "source": "rescue",
+      "usefulness": 5,
+      "difficulty": 1,
+      "nearDuplicate": false,
+      "tier": 1,
+      "rank": 4
+    },
+    {
+      "id": "r-06",
+      "zh": "请说慢一点。",
+      "pinyin": "qǐng shuō màn yì diǎn 。",
+      "es": "Por favor, habla más despacio.",
+      "en": "Please speak more slowly.",
+      "audio": {
+        "zh": "guiding/zh/r-06.mp3",
+        "es": "guiding/es/r-06.mp3",
+        "en": "guiding/en/r-06.mp3"
+      },
+      "source": "rescue",
+      "usefulness": 5,
+      "difficulty": 1,
+      "nearDuplicate": false,
+      "tier": 1,
+      "rank": 5
+    },
+    {
+      "id": "r-07",
+      "zh": "对吗？",
+      "pinyin": "duì ma ？",
+      "es": "¿Es correcto?",
+      "en": "Is this right?",
+      "audio": {
+        "zh": "guiding/zh/r-07.mp3",
+        "es": "guiding/es/r-07.mp3",
+        "en": "guiding/en/r-07.mp3"
+      },
+      "source": "rescue",
+      "usefulness": 5,
+      "difficulty": 1,
+      "nearDuplicate": false,
+      "tier": 1,
+      "rank": 6
+    },
+    {
+      "id": "beginner-how",
+      "zh": "怎么用？",
+      "pinyin": "zěn me yòng ？",
+      "es": "¿Cómo se usa?",
+      "en": "How do you use this?",
+      "audio": {
+        "zh": "guiding/zh/beginner-how.mp3",
+        "es": "guiding/es/beginner-how.mp3",
+        "en": "guiding/en/beginner-how.mp3"
+      },
+      "source": "beginner",
+      "usefulness": 5,
+      "difficulty": 1,
+      "nearDuplicate": false,
+      "tier": 1,
+      "rank": 7
+    },
+    {
+      "id": "q-002",
+      "zh": "那个是什么？",
+      "pinyin": "nà ge shì shén me ？",
+      "es": "¿Qué es eso?",
+      "en": "What is that?",
+      "audio": {
+        "zh": "guiding/zh/q-002.mp3",
+        "es": "guiding/es/q-002.mp3",
+        "en": "guiding/en/q-002.mp3"
+      },
+      "source": "core",
+      "usefulness": 5,
+      "difficulty": 1,
+      "nearDuplicate": false,
+      "tier": 1,
+      "rank": 8
+    },
+    {
+      "id": "q-003",
+      "zh": "这个叫什么？",
+      "pinyin": "zhè ge jiào shén me ？",
+      "es": "¿Cómo se llama esto?",
+      "en": "What is this called?",
+      "audio": {
+        "zh": "guiding/zh/q-003.mp3",
+        "es": "guiding/es/q-003.mp3",
+        "en": "guiding/en/q-003.mp3"
+      },
+      "source": "core",
+      "usefulness": 5,
+      "difficulty": 1,
+      "nearDuplicate": false,
+      "tier": 1,
+      "rank": 9
+    },
+    {
+      "id": "q-011",
+      "zh": "这个词怎么读？",
+      "pinyin": "zhè ge cí zěn me dú ？",
+      "es": "¿Cómo se pronuncia esta palabra?",
+      "en": "How do you pronounce this word?",
+      "audio": {
+        "zh": "guiding/zh/q-011.mp3",
+        "es": "guiding/es/q-011.mp3",
+        "en": "guiding/en/q-011.mp3"
+      },
+      "source": "core",
+      "usefulness": 5,
+      "difficulty": 1,
+      "nearDuplicate": false,
+      "tier": 1,
+      "rank": 10
+    },
+    {
+      "id": "q-021",
+      "zh": "这个词是什么意思？",
+      "pinyin": "zhè ge cí shì shén me yì si ？",
+      "es": "¿Qué significa esta palabra?",
+      "en": "What does this word mean?",
+      "audio": {
+        "zh": "guiding/zh/q-021.mp3",
+        "es": "guiding/es/q-021.mp3",
+        "en": "guiding/en/q-021.mp3"
+      },
+      "source": "core",
+      "usefulness": 5,
+      "difficulty": 1,
+      "nearDuplicate": false,
+      "tier": 1,
+      "rank": 11
+    },
+    {
+      "id": "r-02",
+      "zh": "这个中文怎么说？",
+      "pinyin": "zhè ge zhōng wén zěn me shuō ？",
+      "es": "¿Cómo se dice esto en chino?",
+      "en": "How do you say this in Chinese?",
+      "audio": {
+        "zh": "guiding/zh/r-02.mp3",
+        "es": "guiding/es/r-02.mp3",
+        "en": "guiding/en/r-02.mp3"
+      },
+      "source": "rescue",
+      "usefulness": 5,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 1,
+      "rank": 12
+    },
+    {
+      "id": "q-022",
+      "zh": "这句话是什么意思？",
+      "pinyin": "zhè jù huà shì shén me yì si ？",
+      "es": "¿Qué significa esta frase?",
+      "en": "What does this sentence mean?",
+      "audio": {
+        "zh": "guiding/zh/q-022.mp3",
+        "es": "guiding/es/q-022.mp3",
+        "en": "guiding/en/q-022.mp3"
+      },
+      "source": "core",
+      "usefulness": 5,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 1,
+      "rank": 13
+    },
+    {
+      "id": "q-024",
+      "zh": "你刚才说的是什么意思？",
+      "pinyin": "nǐ gāng cái shuō de shì shén me yì si ？",
+      "es": "¿Qué significa lo que acabas de decir?",
+      "en": "What did you mean by what you just said?",
+      "audio": {
+        "zh": "guiding/zh/q-024.mp3",
+        "es": "guiding/es/q-024.mp3",
+        "en": "guiding/en/q-024.mp3"
+      },
+      "source": "core",
+      "usefulness": 5,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 1,
+      "rank": 14
+    },
+    {
+      "id": "q-041",
+      "zh": "你能说慢一点吗？",
+      "pinyin": "nǐ néng shuō màn yì diǎn ma ？",
+      "es": "¿Puedes hablar un poco más despacio?",
+      "en": "Can you speak a little more slowly?",
+      "audio": {
+        "zh": "guiding/zh/q-041.mp3",
+        "es": "guiding/es/q-041.mp3",
+        "en": "guiding/en/q-041.mp3"
+      },
+      "source": "core",
+      "usefulness": 5,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 1,
+      "rank": 15
+    },
+    {
+      "id": "q-001",
+      "zh": "这个是什么？",
+      "pinyin": "zhè ge shì shén me ？",
+      "es": "¿Qué es esto?",
+      "en": "What is this?",
+      "audio": {
+        "zh": "guiding/zh/q-001.mp3",
+        "es": "guiding/es/q-001.mp3",
+        "en": "guiding/en/q-001.mp3"
+      },
+      "source": "core",
+      "usefulness": 5,
+      "difficulty": 1,
+      "nearDuplicate": true,
+      "tier": 1,
+      "rank": 16
+    },
+    {
+      "id": "q-042",
+      "zh": "你能再说一遍吗？",
+      "pinyin": "nǐ néng zài shuō yī biàn ma ？",
+      "es": "¿Puedes repetirlo?",
+      "en": "Can you say that again?",
+      "audio": {
+        "zh": "guiding/zh/q-042.mp3",
+        "es": "guiding/es/q-042.mp3",
+        "en": "guiding/en/q-042.mp3"
+      },
+      "source": "core",
+      "usefulness": 5,
+      "difficulty": 1,
+      "nearDuplicate": true,
+      "tier": 1,
+      "rank": 17
+    },
+    {
+      "id": "r-08",
+      "zh": "能写下来吗？",
+      "pinyin": "néng xiě xià lái ma ？",
+      "es": "¿Puedes escribirlo?",
+      "en": "Can you write it down?",
+      "audio": {
+        "zh": "guiding/zh/r-08.mp3",
+        "es": "guiding/es/r-08.mp3",
+        "en": "guiding/en/r-08.mp3"
+      },
+      "source": "rescue",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 18
+    },
+    {
+      "id": "r-09",
+      "zh": "还有别的说法吗？",
+      "pinyin": "hái yǒu bié de shuō fǎ ma ？",
+      "es": "¿Hay otra forma de decirlo?",
+      "en": "Is there another way to say it?",
+      "audio": {
+        "zh": "guiding/zh/r-09.mp3",
+        "es": "guiding/es/r-09.mp3",
+        "en": "guiding/en/r-09.mp3"
+      },
+      "source": "rescue",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 19
+    },
+    {
+      "id": "r-10",
+      "zh": "能举个例子吗？",
+      "pinyin": "néng jǔ gè lì zi ma ？",
+      "es": "¿Puedes dar un ejemplo?",
+      "en": "Can you give an example?",
+      "audio": {
+        "zh": "guiding/zh/r-10.mp3",
+        "es": "guiding/es/r-10.mp3",
+        "en": "guiding/en/r-10.mp3"
+      },
+      "source": "rescue",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 20
+    },
+    {
+      "id": "beginner-difference",
+      "zh": "有什么区别？",
+      "pinyin": "yǒu shén me qū bié ？",
+      "es": "¿Cuál es la diferencia?",
+      "en": "What is the difference?",
+      "audio": {
+        "zh": "guiding/zh/beginner-difference.mp3",
+        "es": "guiding/es/beginner-difference.mp3",
+        "en": "guiding/en/beginner-difference.mp3"
+      },
+      "source": "beginner",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 21
+    },
+    {
+      "id": "beginner-wait",
+      "zh": "请等一下，我想想。",
+      "pinyin": "qǐng děng yī xià ， wǒ xiǎng xiǎng 。",
+      "es": "Espera un momento, déjame pensar.",
+      "en": "Please wait, let me think.",
+      "audio": {
+        "zh": "guiding/zh/beginner-wait.mp3",
+        "es": "guiding/es/beginner-wait.mp3",
+        "en": "guiding/en/beginner-wait.mp3"
+      },
+      "source": "beginner",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 22
+    },
+    {
+      "id": "p-02-1",
+      "zh": "书中文怎么说？",
+      "pinyin": "shū zhōng wén zěn me shuō ？",
+      "es": "¿Cómo se dice libro en chino?",
+      "en": "How do you say book in Chinese?",
+      "audio": {
+        "zh": "guiding/zh/p-02-1.mp3",
+        "es": "guiding/es/p-02-1.mp3",
+        "en": "guiding/en/p-02-1.mp3"
+      },
+      "source": "pattern",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 23
+    },
+    {
+      "id": "p-02-2",
+      "zh": "老师中文怎么说？",
+      "pinyin": "lǎo shī zhōng wén zěn me shuō ？",
+      "es": "¿Cómo se dice profesor en chino?",
+      "en": "How do you say teacher in Chinese?",
+      "audio": {
+        "zh": "guiding/zh/p-02-2.mp3",
+        "es": "guiding/es/p-02-2.mp3",
+        "en": "guiding/en/p-02-2.mp3"
+      },
+      "source": "pattern",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 24
+    },
+    {
+      "id": "p-11-0",
+      "zh": "有没有更简单的说法？",
+      "pinyin": "yǒu méi yǒu gèng jiǎn dān de shuō fǎ ？",
+      "es": "¿Hay una forma más simple de decirlo?",
+      "en": "Is there a simpler way to say it?",
+      "audio": {
+        "zh": "guiding/zh/p-11-0.mp3",
+        "es": "guiding/es/p-11-0.mp3",
+        "en": "guiding/en/p-11-0.mp3"
+      },
+      "source": "pattern",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 25
+    },
+    {
+      "id": "q-007",
+      "zh": "这个颜色怎么说？",
+      "pinyin": "zhè ge yán sè zěn me shuō ？",
+      "es": "¿Cómo se llama este color?",
+      "en": "What is this color called?",
+      "audio": {
+        "zh": "guiding/zh/q-007.mp3",
+        "es": "guiding/es/q-007.mp3",
+        "en": "guiding/en/q-007.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 26
+    },
+    {
+      "id": "q-012",
+      "zh": "这个词怎么拼写？",
+      "pinyin": "zhè ge cí zěn me pīn xiě ？",
+      "es": "¿Cómo se deletrea esta palabra?",
+      "en": "How do you spell this word?",
+      "audio": {
+        "zh": "guiding/zh/q-012.mp3",
+        "es": "guiding/es/q-012.mp3",
+        "en": "guiding/en/q-012.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 27
+    },
+    {
+      "id": "q-015",
+      "zh": "你能慢慢地读一遍吗？",
+      "pinyin": "nǐ néng màn màn dì dú yī biàn ma ？",
+      "es": "¿Puedes pronunciarla lentamente?",
+      "en": "Can you pronounce it slowly?",
+      "audio": {
+        "zh": "guiding/zh/q-015.mp3",
+        "es": "guiding/es/q-015.mp3",
+        "en": "guiding/en/q-015.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 28
+    },
+    {
+      "id": "q-023",
+      "zh": "这个表达是什么意思？",
+      "pinyin": "zhè ge biǎo dá shì shén me yì si ？",
+      "es": "¿Qué significa esta expresión?",
+      "en": "What does this expression mean?",
+      "audio": {
+        "zh": "guiding/zh/q-023.mp3",
+        "es": "guiding/es/q-023.mp3",
+        "en": "guiding/en/q-023.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 29
+    },
+    {
+      "id": "q-025",
+      "zh": "你想表达什么意思？",
+      "pinyin": "nǐ xiǎng biǎo dá shén me yì si ？",
+      "es": "¿Qué quieres decir?",
+      "en": "What do you mean?",
+      "audio": {
+        "zh": "guiding/zh/q-025.mp3",
+        "es": "guiding/es/q-025.mp3",
+        "en": "guiding/en/q-025.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 30
+    },
+    {
+      "id": "q-027",
+      "zh": "这个词在这里是什么意思？",
+      "pinyin": "zhè ge cí zài zhè lǐ shì shén me yì si ？",
+      "es": "¿Qué significa esta palabra en este contexto?",
+      "en": "What does this word mean in this context?",
+      "audio": {
+        "zh": "guiding/zh/q-027.mp3",
+        "es": "guiding/es/q-027.mp3",
+        "en": "guiding/en/q-027.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 31
+    },
+    {
+      "id": "q-031",
+      "zh": "你能给我解释一下吗？",
+      "pinyin": "nǐ néng gěi wǒ jiě shì yī xià ma ？",
+      "es": "¿Puedes explicármelo?",
+      "en": "Can you explain it to me?",
+      "audio": {
+        "zh": "guiding/zh/q-031.mp3",
+        "es": "guiding/es/q-031.mp3",
+        "en": "guiding/en/q-031.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 32
+    },
+    {
+      "id": "q-033",
+      "zh": "你能解释得更清楚一点吗？",
+      "pinyin": "nǐ néng jiě shì dé gèng qīng chǔ yì diǎn ma ？",
+      "es": "¿Puedes explicármelo un poco más claramente?",
+      "en": "Can you explain it a little more clearly?",
+      "audio": {
+        "zh": "guiding/zh/q-033.mp3",
+        "es": "guiding/es/q-033.mp3",
+        "en": "guiding/en/q-033.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 33
+    },
+    {
+      "id": "q-034",
+      "zh": "你能用简单的语言解释吗？",
+      "pinyin": "nǐ néng yòng jiǎn dān de yǔ yán jiě shì ma ？",
+      "es": "¿Puedes explicármelo con palabras sencillas?",
+      "en": "Can you explain it in simple language?",
+      "audio": {
+        "zh": "guiding/zh/q-034.mp3",
+        "es": "guiding/es/q-034.mp3",
+        "en": "guiding/en/q-034.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 34
+    },
+    {
+      "id": "q-044",
+      "zh": "你能说得清楚一点吗？",
+      "pinyin": "nǐ néng shuō dé qīng chǔ yì diǎn ma ？",
+      "es": "¿Puedes hablar un poco más claramente?",
+      "en": "Can you speak a little more clearly?",
+      "audio": {
+        "zh": "guiding/zh/q-044.mp3",
+        "es": "guiding/es/q-044.mp3",
+        "en": "guiding/en/q-044.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 35
+    },
+    {
+      "id": "q-045",
+      "zh": "你能说得大声一点吗？",
+      "pinyin": "nǐ néng shuō dé dà shēng yì diǎn ma ？",
+      "es": "¿Puedes hablar un poco más alto?",
+      "en": "Can you speak a little louder?",
+      "audio": {
+        "zh": "guiding/zh/q-045.mp3",
+        "es": "guiding/es/q-045.mp3",
+        "en": "guiding/en/q-045.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 36
+    },
+    {
+      "id": "q-061",
+      "zh": "这个词应该怎么使用？",
+      "pinyin": "zhè ge cí yīng gāi zěn me shǐ yòng ？",
+      "es": "¿Cómo se utiliza esta palabra?",
+      "en": "How should I use this word?",
+      "audio": {
+        "zh": "guiding/zh/q-061.mp3",
+        "es": "guiding/es/q-061.mp3",
+        "en": "guiding/en/q-061.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 37
+    },
+    {
+      "id": "q-078",
+      "zh": "当地人通常怎么说？",
+      "pinyin": "dāng dì rén tōng cháng zěn me shuō ？",
+      "es": "¿Cómo suele decirlo la gente de aquí?",
+      "en": "How do local people usually say it?",
+      "audio": {
+        "zh": "guiding/zh/q-078.mp3",
+        "es": "guiding/es/q-078.mp3",
+        "en": "guiding/en/q-078.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 38
+    },
+    {
+      "id": "q-082",
+      "zh": "我的发音正确吗？",
+      "pinyin": "wǒ de fā yīn zhèng què ma ？",
+      "es": "¿Es correcta mi pronunciación?",
+      "en": "Is my pronunciation correct?",
+      "audio": {
+        "zh": "guiding/zh/q-082.mp3",
+        "es": "guiding/es/q-082.mp3",
+        "en": "guiding/en/q-082.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 39
+    },
+    {
+      "id": "q-084",
+      "zh": "我这样表达自然吗？",
+      "pinyin": "wǒ zhè yàng biǎo dá zì rán ma ？",
+      "es": "¿Suena natural lo que digo?",
+      "en": "Does what I say sound natural?",
+      "audio": {
+        "zh": "guiding/zh/q-084.mp3",
+        "es": "guiding/es/q-084.mp3",
+        "en": "guiding/en/q-084.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 40
+    },
+    {
+      "id": "q-085",
+      "zh": "你能听懂我的意思吗？",
+      "pinyin": "nǐ néng tīng dǒng wǒ de yì si ma ？",
+      "es": "¿Entiendes lo que quiero decir?",
+      "en": "Can you understand what I mean?",
+      "audio": {
+        "zh": "guiding/zh/q-085.mp3",
+        "es": "guiding/es/q-085.mp3",
+        "en": "guiding/en/q-085.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 41
+    },
+    {
+      "id": "q-086",
+      "zh": "你能指出我的错误吗？",
+      "pinyin": "nǐ néng zhǐ chū wǒ de cuò wù ma ？",
+      "es": "¿Puedes señalar mis errores?",
+      "en": "Can you point out my mistakes?",
+      "audio": {
+        "zh": "guiding/zh/q-086.mp3",
+        "es": "guiding/es/q-086.mp3",
+        "en": "guiding/en/q-086.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 42
+    },
+    {
+      "id": "q-006",
+      "zh": "这种情况应该怎么说？",
+      "pinyin": "zhè zhǒng qíng kuàng yīng gāi zěn me shuō ？",
+      "es": "¿Qué se dice en esta situación?",
+      "en": "What should I say in this situation?",
+      "audio": {
+        "zh": "guiding/zh/q-006.mp3",
+        "es": "guiding/es/q-006.mp3",
+        "en": "guiding/en/q-006.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 43
+    },
+    {
+      "id": "p-13-0",
+      "zh": "我这样说对吗？",
+      "pinyin": "wǒ zhè yàng shuō duì ma ？",
+      "es": "¿Es correcto si lo digo así?",
+      "en": "Is it correct if I say it this way?",
+      "audio": {
+        "zh": "guiding/zh/p-13-0.mp3",
+        "es": "guiding/es/p-13-0.mp3",
+        "en": "guiding/en/p-13-0.mp3"
+      },
+      "source": "pattern",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": true,
+      "tier": 2,
+      "rank": 44
+    },
+    {
+      "id": "q-013",
+      "zh": "你能把这个词写下来吗？",
+      "pinyin": "nǐ néng bǎ zhè ge cí xiě xià lái ma ？",
+      "es": "¿Puedes escribir esta palabra?",
+      "en": "Can you write this word down?",
+      "audio": {
+        "zh": "guiding/zh/q-013.mp3",
+        "es": "guiding/es/q-013.mp3",
+        "en": "guiding/en/q-013.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": true,
+      "tier": 2,
+      "rank": 45
+    },
+    {
+      "id": "q-051",
+      "zh": "你能给我举一个例子吗？",
+      "pinyin": "nǐ néng gěi wǒ jǔ yí gè lì zi ma ？",
+      "es": "¿Puedes darme un ejemplo?",
+      "en": "Can you give me an example?",
+      "audio": {
+        "zh": "guiding/zh/q-051.mp3",
+        "es": "guiding/es/q-051.mp3",
+        "en": "guiding/en/q-051.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": true,
+      "tier": 2,
+      "rank": 46
+    },
+    {
+      "id": "p-03-1",
+      "zh": "书怎么读？",
+      "pinyin": "shū zěn me dú ？",
+      "es": "¿Cómo se pronuncia libro?",
+      "en": "How do you pronounce book?",
+      "audio": {
+        "zh": "guiding/zh/p-03-1.mp3",
+        "es": "guiding/es/p-03-1.mp3",
+        "en": "guiding/en/p-03-1.mp3"
+      },
+      "source": "pattern",
+      "usefulness": 3,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 47
+    },
+    {
+      "id": "p-05-0",
+      "zh": "水是什么意思？",
+      "pinyin": "shuǐ shì shén me yì si ？",
+      "es": "¿Qué significa agua?",
+      "en": "What does water mean?",
+      "audio": {
+        "zh": "guiding/zh/p-05-0.mp3",
+        "es": "guiding/es/p-05-0.mp3",
+        "en": "guiding/en/p-05-0.mp3"
+      },
+      "source": "pattern",
+      "usefulness": 3,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 48
+    },
+    {
+      "id": "p-05-1",
+      "zh": "书是什么意思？",
+      "pinyin": "shū shì shén me yì si ？",
+      "es": "¿Qué significa libro?",
+      "en": "What does book mean?",
+      "audio": {
+        "zh": "guiding/zh/p-05-1.mp3",
+        "es": "guiding/es/p-05-1.mp3",
+        "en": "guiding/en/p-05-1.mp3"
+      },
+      "source": "pattern",
+      "usefulness": 3,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 49
+    },
+    {
+      "id": "p-05-2",
+      "zh": "学生是什么意思？",
+      "pinyin": "xué shēng shì shén me yì si ？",
+      "es": "¿Qué significa estudiante?",
+      "en": "What does student mean?",
+      "audio": {
+        "zh": "guiding/zh/p-05-2.mp3",
+        "es": "guiding/es/p-05-2.mp3",
+        "en": "guiding/en/p-05-2.mp3"
+      },
+      "source": "pattern",
+      "usefulness": 3,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 50
+    },
+    {
+      "id": "p-07-0",
+      "zh": "你能说吗？",
+      "pinyin": "nǐ néng shuō ma ？",
+      "es": "¿Puedes hablar?",
+      "en": "Can you speak?",
+      "audio": {
+        "zh": "guiding/zh/p-07-0.mp3",
+        "es": "guiding/es/p-07-0.mp3",
+        "en": "guiding/en/p-07-0.mp3"
+      },
+      "source": "pattern",
+      "usefulness": 3,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 51
+    },
+    {
+      "id": "p-07-1",
+      "zh": "你能写吗？",
+      "pinyin": "nǐ néng xiě ma ？",
+      "es": "¿Puedes escribir?",
+      "en": "Can you write?",
+      "audio": {
+        "zh": "guiding/zh/p-07-1.mp3",
+        "es": "guiding/es/p-07-1.mp3",
+        "en": "guiding/en/p-07-1.mp3"
+      },
+      "source": "pattern",
+      "usefulness": 3,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 52
+    },
+    {
+      "id": "p-10-0",
+      "zh": "你能多说一些吗？",
+      "pinyin": "nǐ néng duō shuō yī xiē ma ？",
+      "es": "¿Puedes decir un poco más?",
+      "en": "Can you say a little more?",
+      "audio": {
+        "zh": "guiding/zh/p-10-0.mp3",
+        "es": "guiding/es/p-10-0.mp3",
+        "en": "guiding/en/p-10-0.mp3"
+      },
+      "source": "pattern",
+      "usefulness": 3,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 53
+    },
+    {
+      "id": "p-14-0",
+      "zh": "我应该怎样说？",
+      "pinyin": "wǒ yīng gāi zěn yàng shuō ？",
+      "es": "¿Cómo debo hablar?",
+      "en": "How should I speak?",
+      "audio": {
+        "zh": "guiding/zh/p-14-0.mp3",
+        "es": "guiding/es/p-14-0.mp3",
+        "en": "guiding/en/p-14-0.mp3"
+      },
+      "source": "pattern",
+      "usefulness": 3,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 54
+    },
+    {
+      "id": "p-14-1",
+      "zh": "我应该怎样写？",
+      "pinyin": "wǒ yīng gāi zěn yàng xiě ？",
+      "es": "¿Cómo debo escribir?",
+      "en": "How should I write?",
+      "audio": {
+        "zh": "guiding/zh/p-14-1.mp3",
+        "es": "guiding/es/p-14-1.mp3",
+        "en": "guiding/en/p-14-1.mp3"
+      },
+      "source": "pattern",
+      "usefulness": 3,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 55
+    },
+    {
+      "id": "q-005",
+      "zh": "这个动作怎么说？",
+      "pinyin": "zhè ge dòng zuò zěn me shuō ？",
+      "es": "¿Cómo se llama esta acción?",
+      "en": "What do you call this action?",
+      "audio": {
+        "zh": "guiding/zh/q-005.mp3",
+        "es": "guiding/es/q-005.mp3",
+        "en": "guiding/en/q-005.mp3"
+      },
+      "source": "core",
+      "usefulness": 3,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 56
+    },
+    {
+      "id": "q-026",
+      "zh": "这个词还有其他意思吗？",
+      "pinyin": "zhè ge cí hái yǒu qí tā yì si ma ？",
+      "es": "¿Esta palabra tiene otros significados?",
+      "en": "Does this word have any other meanings?",
+      "audio": {
+        "zh": "guiding/zh/q-026.mp3",
+        "es": "guiding/es/q-026.mp3",
+        "en": "guiding/en/q-026.mp3"
+      },
+      "source": "core",
+      "usefulness": 3,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 57
+    },
+    {
+      "id": "q-035",
+      "zh": "你能换一种方式解释吗？",
+      "pinyin": "nǐ néng huàn yī zhǒng fāng shì jiě shì ma ？",
+      "es": "¿Puedes explicármelo de otra manera?",
+      "en": "Can you explain it in another way?",
+      "audio": {
+        "zh": "guiding/zh/q-035.mp3",
+        "es": "guiding/es/q-035.mp3",
+        "en": "guiding/en/q-035.mp3"
+      },
+      "source": "core",
+      "usefulness": 3,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 58
+    },
+    {
+      "id": "q-043",
+      "zh": "你能再说几遍吗？",
+      "pinyin": "nǐ néng zài shuō jǐ biàn ma ？",
+      "es": "¿Puedes repetirlo varias veces?",
+      "en": "Can you repeat it several times?",
+      "audio": {
+        "zh": "guiding/zh/q-043.mp3",
+        "es": "guiding/es/q-043.mp3",
+        "en": "guiding/en/q-043.mp3"
+      },
+      "source": "core",
+      "usefulness": 3,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 59
+    },
+    {
+      "id": "q-048",
+      "zh": "你能一句一句地说吗？",
+      "pinyin": "nǐ néng yī jù yī jù dì shuō ma ？",
+      "es": "¿Puedes hablar frase por frase?",
+      "en": "Can you speak one sentence at a time?",
+      "audio": {
+        "zh": "guiding/zh/q-048.mp3",
+        "es": "guiding/es/q-048.mp3",
+        "en": "guiding/en/q-048.mp3"
+      },
+      "source": "core",
+      "usefulness": 3,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 60
+    },
+    {
+      "id": "q-052",
+      "zh": "你能再给我举几个例子吗？",
+      "pinyin": "nǐ néng zài gěi wǒ jǔ jǐ gè lì zi ma ？",
+      "es": "¿Puedes darme algunos ejemplos más?",
+      "en": "Can you give me a few more examples?",
+      "audio": {
+        "zh": "guiding/zh/q-052.mp3",
+        "es": "guiding/es/q-052.mp3",
+        "en": "guiding/en/q-052.mp3"
+      },
+      "source": "core",
+      "usefulness": 3,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 61
+    },
+    {
+      "id": "q-056",
+      "zh": "你能给我演示一下吗？",
+      "pinyin": "nǐ néng gěi wǒ yǎn shì yī xià ma ？",
+      "es": "¿Puedes mostrarme cómo se hace?",
+      "en": "Can you show me how to do it?",
+      "audio": {
+        "zh": "guiding/zh/q-056.mp3",
+        "es": "guiding/es/q-056.mp3",
+        "en": "guiding/en/q-056.mp3"
+      },
+      "source": "core",
+      "usefulness": 3,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 62
+    },
+    {
+      "id": "q-058",
+      "zh": "你能用图片帮助我理解吗？",
+      "pinyin": "nǐ néng yòng tú piàn bāng zhù wǒ lǐ jiě ma ？",
+      "es": "¿Puedes ayudarme a entenderlo utilizando imágenes?",
+      "en": "Can you use pictures to help me understand?",
+      "audio": {
+        "zh": "guiding/zh/q-058.mp3",
+        "es": "guiding/es/q-058.mp3",
+        "en": "guiding/en/q-058.mp3"
+      },
+      "source": "core",
+      "usefulness": 3,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 63
+    },
+    {
+      "id": "q-073",
+      "zh": "有没有更自然的说法？",
+      "pinyin": "yǒu méi yǒu gèng zì rán de shuō fǎ ？",
+      "es": "¿Hay una manera más natural de decirlo?",
+      "en": "Is there a more natural way to say it?",
+      "audio": {
+        "zh": "guiding/zh/q-073.mp3",
+        "es": "guiding/es/q-073.mp3",
+        "en": "guiding/en/q-073.mp3"
+      },
+      "source": "core",
+      "usefulness": 3,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 64
+    },
+    {
+      "id": "q-075",
+      "zh": "有没有更礼貌的说法？",
+      "pinyin": "yǒu méi yǒu gèng lǐ mào de shuō fǎ ？",
+      "es": "¿Hay una manera más cortés de decirlo?",
+      "en": "Is there a more polite way to say it?",
+      "audio": {
+        "zh": "guiding/zh/q-075.mp3",
+        "es": "guiding/es/q-075.mp3",
+        "en": "guiding/en/q-075.mp3"
+      },
+      "source": "core",
+      "usefulness": 3,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 65
+    },
+    {
+      "id": "q-083",
+      "zh": "我的语法正确吗？",
+      "pinyin": "wǒ de yǔ fǎ zhèng què ma ？",
+      "es": "¿Es correcta mi gramática?",
+      "en": "Is my grammar correct?",
+      "audio": {
+        "zh": "guiding/zh/q-083.mp3",
+        "es": "guiding/es/q-083.mp3",
+        "en": "guiding/en/q-083.mp3"
+      },
+      "source": "core",
+      "usefulness": 3,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 66
+    },
+    {
+      "id": "q-091",
+      "zh": "你能告诉我更多信息吗？",
+      "pinyin": "nǐ néng gào sù wǒ gèng duō xìn xī ma ？",
+      "es": "¿Puedes darme más información?",
+      "en": "Can you give me more information?",
+      "audio": {
+        "zh": "guiding/zh/q-091.mp3",
+        "es": "guiding/es/q-091.mp3",
+        "en": "guiding/en/q-091.mp3"
+      },
+      "source": "core",
+      "usefulness": 3,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 67
+    },
+    {
+      "id": "q-004",
+      "zh": "这个东西用你的语言怎么说？",
+      "pinyin": "zhè ge dōng xī yòng nǐ de yǔ yán zěn me shuō ？",
+      "es": "¿Cómo se dice esto en tu idioma?",
+      "en": "How do you say this in your language?",
+      "audio": {
+        "zh": "guiding/zh/q-004.mp3",
+        "es": "guiding/es/q-004.mp3",
+        "en": "guiding/en/q-004.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 68
+    },
+    {
+      "id": "q-008",
+      "zh": "这种感觉怎么表达？",
+      "pinyin": "zhè zhǒng gǎn jué zěn me biǎo dá ？",
+      "es": "¿Cómo se expresa este sentimiento?",
+      "en": "How do you express this feeling?",
+      "audio": {
+        "zh": "guiding/zh/q-008.mp3",
+        "es": "guiding/es/q-008.mp3",
+        "en": "guiding/en/q-008.mp3"
+      },
+      "source": "core",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 69
+    },
+    {
+      "id": "q-010",
+      "zh": "你能告诉我更多相关的词汇吗？",
+      "pinyin": "nǐ néng gào sù wǒ gèng duō xiāng guān de cí huì ma ？",
+      "es": "¿Puedes enseñarme más palabras relacionadas con esto?",
+      "en": "Can you teach me more related vocabulary?",
+      "audio": {
+        "zh": "guiding/zh/q-010.mp3",
+        "es": "guiding/es/q-010.mp3",
+        "en": "guiding/en/q-010.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 70
+    },
+    {
+      "id": "q-014",
+      "zh": "你能一个音节一个音节地读吗？",
+      "pinyin": "nǐ néng yí gè yīn jié yí gè yīn jié dì dú ma ？",
+      "es": "¿Puedes pronunciarla sílaba por sílaba?",
+      "en": "Can you pronounce it syllable by syllable?",
+      "audio": {
+        "zh": "guiding/zh/q-014.mp3",
+        "es": "guiding/es/q-014.mp3",
+        "en": "guiding/en/q-014.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 71
+    },
+    {
+      "id": "q-019",
+      "zh": "这两个词的发音有什么区别？",
+      "pinyin": "zhè liǎng gè cí de fā yīn yǒu shén me qū bié ？",
+      "es": "¿Cuál es la diferencia entre la pronunciación de estas dos palabras?",
+      "en": "What is the difference in pronunciation between these two words?",
+      "audio": {
+        "zh": "guiding/zh/q-019.mp3",
+        "es": "guiding/es/q-019.mp3",
+        "en": "guiding/en/q-019.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 72
+    },
+    {
+      "id": "q-020",
+      "zh": "你能教我如何正确地发这个音吗？",
+      "pinyin": "nǐ néng jiào wǒ rú hé zhèng què dì fā zhè ge yīn ma ？",
+      "es": "¿Puedes enseñarme a pronunciar correctamente este sonido?",
+      "en": "Can you teach me how to pronounce this sound correctly?",
+      "audio": {
+        "zh": "guiding/zh/q-020.mp3",
+        "es": "guiding/es/q-020.mp3",
+        "en": "guiding/en/q-020.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 73
+    },
+    {
+      "id": "q-029",
+      "zh": "这两个词的意思有什么区别？",
+      "pinyin": "zhè liǎng gè cí de yì si yǒu shén me qū bié ？",
+      "es": "¿Cuál es la diferencia entre el significado de estas dos palabras?",
+      "en": "What is the difference in meaning between these two words?",
+      "audio": {
+        "zh": "guiding/zh/q-029.mp3",
+        "es": "guiding/es/q-029.mp3",
+        "en": "guiding/en/q-029.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 74
+    },
+    {
+      "id": "q-030",
+      "zh": "我可以这样理解你的意思吗？",
+      "pinyin": "wǒ kě yǐ zhè yàng lǐ jiě nǐ de yì si ma ？",
+      "es": "¿Puedo interpretar lo que dices de esta manera?",
+      "en": "Can I understand what you mean in this way?",
+      "audio": {
+        "zh": "guiding/zh/q-030.mp3",
+        "es": "guiding/es/q-030.mp3",
+        "en": "guiding/en/q-030.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 75
+    },
+    {
+      "id": "q-032",
+      "zh": "你能给我详细讲解一下吗？",
+      "pinyin": "nǐ néng gěi wǒ xiáng xì jiǎng jiě yī xià ma ？",
+      "es": "¿Puedes explicármelo con más detalle?",
+      "en": "Can you explain it to me in more detail?",
+      "audio": {
+        "zh": "guiding/zh/q-032.mp3",
+        "es": "guiding/es/q-032.mp3",
+        "en": "guiding/en/q-032.mp3"
+      },
+      "source": "core",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 76
+    },
+    {
+      "id": "q-036",
+      "zh": "你能一步一步地给我解释吗？",
+      "pinyin": "nǐ néng yí bù yí bù dì gěi wǒ jiě shì ma ？",
+      "es": "¿Puedes explicármelo paso a paso?",
+      "en": "Can you explain it to me step by step?",
+      "audio": {
+        "zh": "guiding/zh/q-036.mp3",
+        "es": "guiding/es/q-036.mp3",
+        "en": "guiding/en/q-036.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 77
+    },
+    {
+      "id": "q-038",
+      "zh": "你能逐个解释这些词的意思吗？",
+      "pinyin": "nǐ néng zhú gè jiě shì zhè xiē cí de yì si ma ？",
+      "es": "¿Puedes explicarme el significado de estas palabras una por una?",
+      "en": "Can you explain the meanings of these words one by one?",
+      "audio": {
+        "zh": "guiding/zh/q-038.mp3",
+        "es": "guiding/es/q-038.mp3",
+        "en": "guiding/en/q-038.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 78
+    },
+    {
+      "id": "q-039",
+      "zh": "你能告诉我为什么要这样表达吗？",
+      "pinyin": "nǐ néng gào sù wǒ wèi shén me yào zhè yàng biǎo dá ma ？",
+      "es": "¿Puedes decirme por qué se expresa de esta manera?",
+      "en": "Can you tell me why it is expressed in this way?",
+      "audio": {
+        "zh": "guiding/zh/q-039.mp3",
+        "es": "guiding/es/q-039.mp3",
+        "en": "guiding/en/q-039.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 79
+    },
+    {
+      "id": "q-040",
+      "zh": "你能用我已经学过的词汇来解释吗？",
+      "pinyin": "nǐ néng yòng wǒ yǐ jīng xué guò de cí huì lái jiě shì ma ？",
+      "es": "¿Puedes explicármelo utilizando palabras que ya he aprendido?",
+      "en": "Can you explain it using words I have already learned?",
+      "audio": {
+        "zh": "guiding/zh/q-040.mp3",
+        "es": "guiding/es/q-040.mp3",
+        "en": "guiding/en/q-040.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 80
+    },
+    {
+      "id": "q-046",
+      "zh": "你能使用一些简单的词汇吗？",
+      "pinyin": "nǐ néng shǐ yòng yī xiē jiǎn dān de cí huì ma ？",
+      "es": "¿Puedes utilizar palabras más sencillas?",
+      "en": "Can you use simpler words?",
+      "audio": {
+        "zh": "guiding/zh/q-046.mp3",
+        "es": "guiding/es/q-046.mp3",
+        "en": "guiding/en/q-046.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 81
+    },
+    {
+      "id": "q-047",
+      "zh": "你能使用一些简短的句子吗？",
+      "pinyin": "nǐ néng shǐ yòng yī xiē jiǎn duǎn de jù zi ma ？",
+      "es": "¿Puedes utilizar frases más cortas?",
+      "en": "Can you use shorter sentences?",
+      "audio": {
+        "zh": "guiding/zh/q-047.mp3",
+        "es": "guiding/es/q-047.mp3",
+        "en": "guiding/en/q-047.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 82
+    },
+    {
+      "id": "q-049",
+      "zh": "你能一边说一边做动作吗？",
+      "pinyin": "nǐ néng yī biān shuō yī biān zuò dòng zuò ma ？",
+      "es": "¿Puedes hacer gestos mientras hablas?",
+      "en": "Can you use gestures while speaking?",
+      "audio": {
+        "zh": "guiding/zh/q-049.mp3",
+        "es": "guiding/es/q-049.mp3",
+        "en": "guiding/en/q-049.mp3"
+      },
+      "source": "core",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 83
+    },
+    {
+      "id": "q-050",
+      "zh": "你能耐心一点，给我多一点时间理解吗？",
+      "pinyin": "nǐ néng nài xīn yì diǎn ， gěi wǒ duō yì diǎn shí jiān lǐ jiě ma ？",
+      "es": "¿Puedes tener un poco más de paciencia y darme más tiempo para entender?",
+      "en": "Can you be a little more patient and give me more time to understand?",
+      "audio": {
+        "zh": "guiding/zh/q-050.mp3",
+        "es": "guiding/es/q-050.mp3",
+        "en": "guiding/en/q-050.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 84
+    },
+    {
+      "id": "q-053",
+      "zh": "你能用这个词造一个句子吗？",
+      "pinyin": "nǐ néng yòng zhè ge cí zào yí gè jù zi ma ？",
+      "es": "¿Puedes formar una frase con esta palabra?",
+      "en": "Can you make a sentence using this word?",
+      "audio": {
+        "zh": "guiding/zh/q-053.mp3",
+        "es": "guiding/es/q-053.mp3",
+        "en": "guiding/en/q-053.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 85
+    },
+    {
+      "id": "q-055",
+      "zh": "你能给我举一个日常生活中的例子吗？",
+      "pinyin": "nǐ néng gěi wǒ jǔ yí gè rì cháng shēng huó zhōng de lì zi ma ？",
+      "es": "¿Puedes darme un ejemplo de la vida cotidiana?",
+      "en": "Can you give me an example from everyday life?",
+      "audio": {
+        "zh": "guiding/zh/q-055.mp3",
+        "es": "guiding/es/q-055.mp3",
+        "en": "guiding/en/q-055.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 86
+    },
+    {
+      "id": "q-062",
+      "zh": "这句话应该怎么组织？",
+      "pinyin": "zhè jù huà yīng gāi zěn me zǔ zhī ？",
+      "es": "¿Cómo debo construir esta frase?",
+      "en": "How should I construct this sentence?",
+      "audio": {
+        "zh": "guiding/zh/q-062.mp3",
+        "es": "guiding/es/q-062.mp3",
+        "en": "guiding/en/q-062.mp3"
+      },
+      "source": "core",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 87
+    },
+    {
+      "id": "q-063",
+      "zh": "为什么这里要使用这个词？",
+      "pinyin": "wèi shén me zhè lǐ yào shǐ yòng zhè ge cí ？",
+      "es": "¿Por qué se utiliza esta palabra aquí?",
+      "en": "Why is this word used here?",
+      "audio": {
+        "zh": "guiding/zh/q-063.mp3",
+        "es": "guiding/es/q-063.mp3",
+        "en": "guiding/en/q-063.mp3"
+      },
+      "source": "core",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 88
+    },
+    {
+      "id": "q-066",
+      "zh": "这个词可以和哪些词一起使用？",
+      "pinyin": "zhè ge cí kě yǐ hé nǎ xiē cí yì qǐ shǐ yòng ？",
+      "es": "¿Con qué otras palabras se puede utilizar esta palabra?",
+      "en": "What other words can I use with this word?",
+      "audio": {
+        "zh": "guiding/zh/q-066.mp3",
+        "es": "guiding/es/q-066.mp3",
+        "en": "guiding/en/q-066.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 89
+    },
+    {
+      "id": "q-074",
+      "zh": "有没有更准确的说法？",
+      "pinyin": "yǒu méi yǒu gèng zhǔn què de shuō fǎ ？",
+      "es": "¿Hay una manera más precisa de decirlo?",
+      "en": "Is there a more precise way to say it?",
+      "audio": {
+        "zh": "guiding/zh/q-074.mp3",
+        "es": "guiding/es/q-074.mp3",
+        "en": "guiding/en/q-074.mp3"
+      },
+      "source": "core",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 90
+    },
+    {
+      "id": "q-077",
+      "zh": "有没有更口语化的说法？",
+      "pinyin": "yǒu méi yǒu gèng kǒu yǔ huà de shuō fǎ ？",
+      "es": "¿Hay una manera más coloquial de decirlo?",
+      "en": "Is there a more conversational way to say it?",
+      "audio": {
+        "zh": "guiding/zh/q-077.mp3",
+        "es": "guiding/es/q-077.mp3",
+        "en": "guiding/en/q-077.mp3"
+      },
+      "source": "core",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 91
+    },
+    {
+      "id": "q-079",
+      "zh": "在不同的场合应该怎么说？",
+      "pinyin": "zài bù tóng de chǎng hé yīng gāi zěn me shuō ？",
+      "es": "¿Cómo se debe decir en diferentes situaciones?",
+      "en": "How should I say it in different situations?",
+      "audio": {
+        "zh": "guiding/zh/q-079.mp3",
+        "es": "guiding/es/q-079.mp3",
+        "en": "guiding/en/q-079.mp3"
+      },
+      "source": "core",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 92
+    },
+    {
+      "id": "q-087",
+      "zh": "你能告诉我应该怎样改正吗？",
+      "pinyin": "nǐ néng gào sù wǒ yīng gāi zěn yàng gǎi zhèng ma ？",
+      "es": "¿Puedes decirme cómo corregirlos?",
+      "en": "Can you tell me how to correct them?",
+      "audio": {
+        "zh": "guiding/zh/q-087.mp3",
+        "es": "guiding/es/q-087.mp3",
+        "en": "guiding/en/q-087.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 93
+    },
+    {
+      "id": "q-088",
+      "zh": "如果我说错了，你能及时纠正我吗？",
+      "pinyin": "rú guǒ wǒ shuō cuò le ， nǐ néng jí shí jiū zhèng wǒ ma ？",
+      "es": "Si cometo algún error al hablar, ¿puedes corregirme en el momento?",
+      "en": "If I make a mistake while speaking, can you correct me right away?",
+      "audio": {
+        "zh": "guiding/zh/q-088.mp3",
+        "es": "guiding/es/q-088.mp3",
+        "en": "guiding/en/q-088.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 94
+    },
+    {
+      "id": "q-099",
+      "zh": "你能帮我复习一下刚才学过的内容吗？",
+      "pinyin": "nǐ néng bāng wǒ fù xí yī xià gāng cái xué guò de nèi róng ma ？",
+      "es": "¿Puedes ayudarme a repasar lo que acabamos de aprender?",
+      "en": "Can you help me review what we have just learned?",
+      "audio": {
+        "zh": "guiding/zh/q-099.mp3",
+        "es": "guiding/es/q-099.mp3",
+        "en": "guiding/en/q-099.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 3,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 95
+    },
+    {
+      "id": "q-064",
+      "zh": "为什么这里不能使用另外一个词？",
+      "pinyin": "wèi shén me zhè lǐ bù néng shǐ yòng lìng wài yí gè cí ？",
+      "es": "¿Por qué no se puede utilizar la otra palabra aquí?",
+      "en": "Why can't I use the other word here?",
+      "audio": {
+        "zh": "guiding/zh/q-064.mp3",
+        "es": "guiding/es/q-064.mp3",
+        "en": "guiding/en/q-064.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 3,
+      "difficulty": 4,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 96
+    },
+    {
+      "id": "q-090",
+      "zh": "你能和我进行一段实际对话吗？",
+      "pinyin": "nǐ néng hé wǒ jìn xíng yī duàn shí jì duì huà ma ？",
+      "es": "¿Puedes practicar conmigo una conversación real?",
+      "en": "Can you practice a real-life conversation with me?",
+      "audio": {
+        "zh": "guiding/zh/q-090.mp3",
+        "es": "guiding/es/q-090.mp3",
+        "en": "guiding/en/q-090.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 3,
+      "difficulty": 4,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 97
+    },
+    {
+      "id": "q-096",
+      "zh": "在这种情况下，人们通常还会说些什么？",
+      "pinyin": "zài zhè zhǒng qíng kuàng xià ， rén men tōng cháng hái huì shuō xiē shén me ？",
+      "es": "¿Qué más suele decir la gente en esta situación?",
+      "en": "What else do people usually say in this situation?",
+      "audio": {
+        "zh": "guiding/zh/q-096.mp3",
+        "es": "guiding/es/q-096.mp3",
+        "en": "guiding/en/q-096.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 3,
+      "difficulty": 4,
+      "nearDuplicate": false,
+      "tier": 3,
+      "rank": 98
+    },
+    {
+      "id": "p-08-0",
+      "zh": "你能再说吗？",
+      "pinyin": "nǐ néng zài shuō ma ？",
+      "es": "¿Puedes hablar otra vez?",
+      "en": "Can you speak again?",
+      "audio": {
+        "zh": "guiding/zh/p-08-0.mp3",
+        "es": "guiding/es/p-08-0.mp3",
+        "en": "guiding/en/p-08-0.mp3"
+      },
+      "source": "pattern",
+      "usefulness": 3,
+      "difficulty": 2,
+      "nearDuplicate": true,
+      "tier": 3,
+      "rank": 99
+    },
+    {
+      "id": "q-071",
+      "zh": "还有其他的说法吗？",
+      "pinyin": "hái yǒu qí tā de shuō fǎ ma ？",
+      "es": "¿Hay otras maneras de decirlo?",
+      "en": "Are there any other ways to say it?",
+      "audio": {
+        "zh": "guiding/zh/q-071.mp3",
+        "es": "guiding/es/q-071.mp3",
+        "en": "guiding/en/q-071.mp3"
+      },
+      "source": "core",
+      "usefulness": 3,
+      "difficulty": 2,
+      "nearDuplicate": true,
+      "tier": 3,
+      "rank": 100
+    },
+    {
+      "id": "p-09-0",
+      "zh": "你能说一点吗？",
+      "pinyin": "nǐ néng shuō yì diǎn ma ？",
+      "es": "¿Puedes hablar un poco más?",
+      "en": "Can you speak a little more?",
+      "audio": {
+        "zh": "guiding/zh/p-09-0.mp3",
+        "es": "guiding/es/p-09-0.mp3",
+        "en": "guiding/en/p-09-0.mp3"
+      },
+      "source": "pattern",
+      "usefulness": 2,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 101
+    },
+    {
+      "id": "q-016",
+      "zh": "你能按照正常的语速读一遍吗？",
+      "pinyin": "nǐ néng àn zhào zhèng cháng de yǔ sù dú yī biàn ma ？",
+      "es": "¿Puedes pronunciarla a velocidad normal?",
+      "en": "Can you pronounce it at normal speed?",
+      "audio": {
+        "zh": "guiding/zh/q-016.mp3",
+        "es": "guiding/es/q-016.mp3",
+        "en": "guiding/en/q-016.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 2,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 102
+    },
+    {
+      "id": "q-017",
+      "zh": "这个词的重音在哪里？",
+      "pinyin": "zhè ge cí de zhòng yīn zài nǎ lǐ ？",
+      "es": "¿En qué sílaba lleva el acento esta palabra?",
+      "en": "Which syllable is stressed in this word?",
+      "audio": {
+        "zh": "guiding/zh/q-017.mp3",
+        "es": "guiding/es/q-017.mp3",
+        "en": "guiding/en/q-017.mp3"
+      },
+      "source": "core",
+      "usefulness": 2,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 103
+    },
+    {
+      "id": "q-057",
+      "zh": "你能用动作表达这个词的意思吗？",
+      "pinyin": "nǐ néng yòng dòng zuò biǎo dá zhè ge cí de yì si ma ？",
+      "es": "¿Puedes expresar el significado de esta palabra mediante gestos?",
+      "en": "Can you demonstrate the meaning of this word using gestures?",
+      "audio": {
+        "zh": "guiding/zh/q-057.mp3",
+        "es": "guiding/es/q-057.mp3",
+        "en": "guiding/en/q-057.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 2,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 104
+    },
+    {
+      "id": "q-076",
+      "zh": "有没有更正式的说法？",
+      "pinyin": "yǒu méi yǒu gēng zhèng shì de shuō fǎ ？",
+      "es": "¿Hay una manera más formal de decirlo?",
+      "en": "Is there a more formal way to say it?",
+      "audio": {
+        "zh": "guiding/zh/q-076.mp3",
+        "es": "guiding/es/q-076.mp3",
+        "en": "guiding/en/q-076.mp3"
+      },
+      "source": "core",
+      "usefulness": 2,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 105
+    },
+    {
+      "id": "q-097",
+      "zh": "我应该怎样继续这个话题？",
+      "pinyin": "wǒ yīng gāi zěn yàng jì xù zhè ge huà tí ？",
+      "es": "¿Cómo puedo continuar hablando sobre este tema?",
+      "en": "How can I continue talking about this topic?",
+      "audio": {
+        "zh": "guiding/zh/q-097.mp3",
+        "es": "guiding/es/q-097.mp3",
+        "en": "guiding/en/q-097.mp3"
+      },
+      "source": "core",
+      "usefulness": 2,
+      "difficulty": 3,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 106
+    },
+    {
+      "id": "q-009",
+      "zh": "这个东西的不同部分分别叫什么？",
+      "pinyin": "zhè ge dōng xī de bù tóng bù fèn fēn bié jiào shén me ？",
+      "es": "¿Cómo se llama cada parte de este objeto?",
+      "en": "What are the different parts of this object called?",
+      "audio": {
+        "zh": "guiding/zh/q-009.mp3",
+        "es": "guiding/es/q-009.mp3",
+        "en": "guiding/en/q-009.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 2,
+      "difficulty": 4,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 107
+    },
+    {
+      "id": "q-018",
+      "zh": "我应该用什么样的语调来读？",
+      "pinyin": "wǒ yīng gāi yòng shén me yàng de yǔ diào lái dú ？",
+      "es": "¿Con qué entonación debo pronunciarla?",
+      "en": "What intonation should I use when saying it?",
+      "audio": {
+        "zh": "guiding/zh/q-018.mp3",
+        "es": "guiding/es/q-018.mp3",
+        "en": "guiding/en/q-018.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 2,
+      "difficulty": 4,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 108
+    },
+    {
+      "id": "q-028",
+      "zh": "这个表达有没有特殊的含义？",
+      "pinyin": "zhè ge biǎo dá yǒu méi yǒu tè shū de hán yì ？",
+      "es": "¿Esta expresión tiene algún significado especial?",
+      "en": "Does this expression have any special meaning?",
+      "audio": {
+        "zh": "guiding/zh/q-028.mp3",
+        "es": "guiding/es/q-028.mp3",
+        "en": "guiding/en/q-028.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 2,
+      "difficulty": 4,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 109
+    },
+    {
+      "id": "q-037",
+      "zh": "你能把这句话分成几个部分解释吗？",
+      "pinyin": "nǐ néng bǎ zhè jù huà fēn chéng jǐ gè bù fèn jiě shì ma ？",
+      "es": "¿Puedes dividir esta frase en varias partes y explicármelas?",
+      "en": "Can you break this sentence into several parts and explain them?",
+      "audio": {
+        "zh": "guiding/zh/q-037.mp3",
+        "es": "guiding/es/q-037.mp3",
+        "en": "guiding/en/q-037.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 2,
+      "difficulty": 4,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 110
+    },
+    {
+      "id": "q-054",
+      "zh": "你能用这个词造几个不同的句子吗？",
+      "pinyin": "nǐ néng yòng zhè ge cí zào jǐ gè bù tóng de jù zi ma ？",
+      "es": "¿Puedes formar varias frases diferentes con esta palabra?",
+      "en": "Can you make several different sentences using this word?",
+      "audio": {
+        "zh": "guiding/zh/q-054.mp3",
+        "es": "guiding/es/q-054.mp3",
+        "en": "guiding/en/q-054.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 2,
+      "difficulty": 4,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 111
+    },
+    {
+      "id": "q-059",
+      "zh": "你能在不同的情况下使用这个词吗？",
+      "pinyin": "nǐ néng zài bù tóng de qíng kuàng xià shǐ yòng zhè ge cí ma ？",
+      "es": "¿Puedes utilizar esta palabra en diferentes situaciones?",
+      "en": "Can you use this word in different situations?",
+      "audio": {
+        "zh": "guiding/zh/q-059.mp3",
+        "es": "guiding/es/q-059.mp3",
+        "en": "guiding/en/q-059.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 2,
+      "difficulty": 4,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 112
+    },
+    {
+      "id": "q-060",
+      "zh": "你能给我示范一下完整的对话吗？",
+      "pinyin": "nǐ néng gěi wǒ shì fàn yī xià wán zhěng de duì huà ma ？",
+      "es": "¿Puedes mostrarme un ejemplo de una conversación completa?",
+      "en": "Can you demonstrate a complete conversation?",
+      "audio": {
+        "zh": "guiding/zh/q-060.mp3",
+        "es": "guiding/es/q-060.mp3",
+        "en": "guiding/en/q-060.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 2,
+      "difficulty": 4,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 113
+    },
+    {
+      "id": "q-065",
+      "zh": "这个词可以放在句子的什么位置？",
+      "pinyin": "zhè ge cí kě yǐ fàng zài jù zi de shén me wèi zhì ？",
+      "es": "¿En qué posición de la frase se puede colocar esta palabra?",
+      "en": "Where can I place this word in a sentence?",
+      "audio": {
+        "zh": "guiding/zh/q-065.mp3",
+        "es": "guiding/es/q-065.mp3",
+        "en": "guiding/en/q-065.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 2,
+      "difficulty": 4,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 114
+    },
+    {
+      "id": "q-067",
+      "zh": "这个词在不同情况下会发生什么变化？",
+      "pinyin": "zhè ge cí zài bù tóng qíng kuàng xià huì fā shēng shén me biàn huà ？",
+      "es": "¿Cómo cambia esta palabra en diferentes situaciones?",
+      "en": "How does this word change in different situations?",
+      "audio": {
+        "zh": "guiding/zh/q-067.mp3",
+        "es": "guiding/es/q-067.mp3",
+        "en": "guiding/en/q-067.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 2,
+      "difficulty": 4,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 115
+    },
+    {
+      "id": "q-068",
+      "zh": "这句话的否定形式怎么表达？",
+      "pinyin": "zhè jù huà de fǒu dìng xíng shì zěn me biǎo dá ？",
+      "es": "¿Cómo se expresa esta frase en forma negativa?",
+      "en": "How do I express this sentence in the negative form?",
+      "audio": {
+        "zh": "guiding/zh/q-068.mp3",
+        "es": "guiding/es/q-068.mp3",
+        "en": "guiding/en/q-068.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 2,
+      "difficulty": 4,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 116
+    },
+    {
+      "id": "q-069",
+      "zh": "这句话的疑问形式怎么表达？",
+      "pinyin": "zhè jù huà de yí wèn xíng shì zěn me biǎo dá ？",
+      "es": "¿Cómo se expresa esta frase en forma interrogativa?",
+      "en": "How do I turn this sentence into a question?",
+      "audio": {
+        "zh": "guiding/zh/q-069.mp3",
+        "es": "guiding/es/q-069.mp3",
+        "en": "guiding/en/q-069.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 2,
+      "difficulty": 4,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 117
+    },
+    {
+      "id": "q-070",
+      "zh": "你能告诉我这个表达的基本语法规则吗？",
+      "pinyin": "nǐ néng gào sù wǒ zhè ge biǎo dá de jī běn yǔ fǎ guī zé ma ？",
+      "es": "¿Puedes explicarme las reglas gramaticales básicas de esta expresión?",
+      "en": "Can you explain the basic grammar rules of this expression?",
+      "audio": {
+        "zh": "guiding/zh/q-070.mp3",
+        "es": "guiding/es/q-070.mp3",
+        "en": "guiding/en/q-070.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 2,
+      "difficulty": 4,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 118
+    },
+    {
+      "id": "q-080",
+      "zh": "如果是你，你会怎样表达这个意思？",
+      "pinyin": "rú guǒ shì nǐ ， nǐ huì zěn yàng biǎo dá zhè ge yì si ？",
+      "es": "Si fueras tú, ¿cómo expresarías esta idea?",
+      "en": "If you were me, how would you express this idea?",
+      "audio": {
+        "zh": "guiding/zh/q-080.mp3",
+        "es": "guiding/es/q-080.mp3",
+        "en": "guiding/en/q-080.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 2,
+      "difficulty": 4,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 119
+    },
+    {
+      "id": "q-089",
+      "zh": "你能问我几个问题，让我练习回答吗？",
+      "pinyin": "nǐ néng wèn wǒ jǐ gè wèn tí ， ràng wǒ liàn xí huí dá ma ？",
+      "es": "¿Puedes hacerme algunas preguntas para que practique cómo responder?",
+      "en": "Can you ask me some questions so I can practice answering them?",
+      "audio": {
+        "zh": "guiding/zh/q-089.mp3",
+        "es": "guiding/es/q-089.mp3",
+        "en": "guiding/en/q-089.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 2,
+      "difficulty": 4,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 120
+    },
+    {
+      "id": "q-092",
+      "zh": "你能给我介绍一下相关的知识吗？",
+      "pinyin": "nǐ néng gěi wǒ jiè shào yī xià xiāng guān de zhī shí ma ？",
+      "es": "¿Puedes enseñarme más sobre este tema?",
+      "en": "Can you teach me more about this topic?",
+      "audio": {
+        "zh": "guiding/zh/q-092.mp3",
+        "es": "guiding/es/q-092.mp3",
+        "en": "guiding/en/q-092.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 2,
+      "difficulty": 4,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 121
+    },
+    {
+      "id": "q-093",
+      "zh": "关于这个话题，我还应该了解什么？",
+      "pinyin": "guān yú zhè ge huà tí ， wǒ hái yīng gāi liǎo jiě shén me ？",
+      "es": "¿Qué más debería saber sobre este tema?",
+      "en": "What else should I know about this topic?",
+      "audio": {
+        "zh": "guiding/zh/q-093.mp3",
+        "es": "guiding/es/q-093.mp3",
+        "en": "guiding/en/q-093.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 2,
+      "difficulty": 4,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 122
+    },
+    {
+      "id": "q-094",
+      "zh": "还有哪些相关的词汇值得学习？",
+      "pinyin": "hái yǒu nǎ xiē xiāng guān de cí huì zhí de xué xí ？",
+      "es": "¿Qué otras palabras relacionadas con este tema debería aprender?",
+      "en": "What other related words should I learn?",
+      "audio": {
+        "zh": "guiding/zh/q-094.mp3",
+        "es": "guiding/es/q-094.mp3",
+        "en": "guiding/en/q-094.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 2,
+      "difficulty": 4,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 123
+    },
+    {
+      "id": "q-095",
+      "zh": "还有哪些相关的句型值得学习？",
+      "pinyin": "hái yǒu nǎ xiē xiāng guān de jù xíng zhí de xué xí ？",
+      "es": "¿Qué otras estructuras de frases relacionadas debería aprender?",
+      "en": "What other related sentence structures should I learn?",
+      "audio": {
+        "zh": "guiding/zh/q-095.mp3",
+        "es": "guiding/es/q-095.mp3",
+        "en": "guiding/en/q-095.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 2,
+      "difficulty": 4,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 124
+    },
+    {
+      "id": "q-098",
+      "zh": "你能给我推荐一些相关的学习材料吗？",
+      "pinyin": "nǐ néng gěi wǒ tuī jiàn yī xiē xiāng guān de xué xí cái liào ma ？",
+      "es": "¿Puedes recomendarme algunos materiales de aprendizaje relacionados?",
+      "en": "Can you recommend some related learning materials?",
+      "audio": {
+        "zh": "guiding/zh/q-098.mp3",
+        "es": "guiding/es/q-098.mp3",
+        "en": "guiding/en/q-098.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 2,
+      "difficulty": 4,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 125
+    },
+    {
+      "id": "q-100",
+      "zh": "你认为我接下来应该学习什么？",
+      "pinyin": "nǐ rèn wéi wǒ jiē xià lái yīng gāi xué xí shén me ？",
+      "es": "¿Qué crees que debería aprender a continuación?",
+      "en": "What do you think I should learn next?",
+      "audio": {
+        "zh": "guiding/zh/q-100.mp3",
+        "es": "guiding/es/q-100.mp3",
+        "en": "guiding/en/q-100.mp3"
+      },
+      "source": "advanced",
+      "usefulness": 2,
+      "difficulty": 4,
+      "nearDuplicate": false,
+      "tier": 4,
+      "rank": 126
+    }
+  ]
+}
