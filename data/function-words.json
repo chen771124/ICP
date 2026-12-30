@@ -65,7 +65,9 @@
       "en": "know how to",
       "phrases": [
         "shuozhongwen",
-        "kanshu"
+        "kanshu",
+        "zuofan",
+        "xiehanzi"
       ],
       "warning": "",
       "templates": {
@@ -215,12 +217,12 @@
           "Tú no puedes {es}."
         ],
         "en_pos": [
-          "I may {en}.",
-          "You may {en}."
+          "I can {en}.",
+          "You can {en}."
         ],
         "en_neg": [
-          "I may not {en}.",
-          "You may not {en}."
+          "I can't {en}.",
+          "You can't {en}."
         ]
       }
     },
@@ -239,7 +241,6 @@
       "en": "dare to",
       "phrases": [
         "shuohua",
-        "xuexi",
         "huijia"
       ],
       "warning": "",
@@ -319,10 +320,7 @@
       "en": "am used to",
       "phrases": [
         "heshui",
-        "chifan",
         "kanshu",
-        "shuohua",
-        "huijia",
         "xuexi",
         "xiuxi",
         "xishou"
@@ -541,11 +539,9 @@
         "heshui",
         "chifan",
         "kanshu",
-        "shuohua",
         "huijia",
         "xuexi",
-        "xiuxi",
-        "xishou"
+        "xiuxi"
       ],
       "warning": "",
       "templates": {
@@ -578,34 +574,33 @@
       "labelEs": "planear",
       "labelEn": "plan to",
       "level": "advanced",
-      "negative": "还没计划",
+      "negative": "不计划",
       "structure": "svo",
       "es": "planeo",
       "en": "plan to",
       "phrases": [
         "huijia",
-        "xuexi",
-        "shuohua"
+        "xuexi"
       ],
       "warning": "",
       "templates": {
         "zh_pos": "{subject}计划{phrase}。",
-        "zh_neg": "{subject}还没计划{phrase}。",
+        "zh_neg": "{subject}不计划{phrase}。",
         "es_pos": [
-          "Yo planeo {es}.",
-          "Tú planeas {es}."
+          "Planeo {es}.",
+          "Planeas {es}."
         ],
         "es_neg": [
-          "Todavía no he planeado {es}.",
-          "Todavía no has planeado {es}."
+          "No planeo {es}.",
+          "No planeas {es}."
         ],
         "en_pos": [
-          "I plan to {en}.",
-          "You plan to {en}."
+          "I'm planning to {en}.",
+          "You're planning to {en}."
         ],
         "en_neg": [
-          "I haven't planned to {en} yet.",
-          "You haven't planned to {en} yet."
+          "I'm not planning to {en}.",
+          "You're not planning to {en}."
         ]
       }
     },
@@ -637,20 +632,20 @@
         "zh_pos": "{subject}准备{phrase}。",
         "zh_neg": "{subject}不准备{phrase}。",
         "es_pos": [
-          "Yo me preparo para {es}.",
-          "Tú te preparas para {es}."
+          "Voy a {es}.",
+          "Vas a {es}."
         ],
         "es_neg": [
-          "Yo no me preparo para {es}.",
-          "Tú no te preparas para {es}."
+          "No voy a {es}.",
+          "No vas a {es}."
         ],
         "en_pos": [
-          "I am getting ready to {en}.",
-          "You are getting ready to {en}."
+          "I'm going to {en}.",
+          "You're going to {en}."
         ],
         "en_neg": [
-          "I am not getting ready to {en}.",
-          "You are not getting ready to {en}."
+          "I'm not going to {en}.",
+          "You're not going to {en}."
         ]
       }
     },
@@ -663,34 +658,33 @@
       "labelEs": "decidir",
       "labelEn": "decide to",
       "level": "advanced",
-      "negative": "还没决定",
+      "negative": "决定不",
       "structure": "svo",
       "es": "decido",
       "en": "decide to",
       "phrases": [
         "huijia",
-        "xuexi",
-        "shuohua"
+        "xuexi"
       ],
       "warning": "",
       "templates": {
         "zh_pos": "{subject}决定{phrase}。",
-        "zh_neg": "{subject}还没决定{phrase}。",
+        "zh_neg": "{subject}决定不{phrase}。",
         "es_pos": [
-          "Yo decido {es}.",
-          "Tú decides {es}."
+          "Decidí {es}.",
+          "Decidiste {es}."
         ],
         "es_neg": [
-          "Todavía no he decidido {es}.",
-          "Todavía no has decidido {es}."
+          "Decidí no {es}.",
+          "Decidiste no {es}."
         ],
         "en_pos": [
-          "I decide to {en}.",
-          "You decide to {en}."
+          "I decided to {en}.",
+          "You decided to {en}."
         ],
         "en_neg": [
-          "I haven't decided to {en} yet.",
-          "You haven't decided to {en} yet."
+          "I decided not to {en}.",
+          "You decided not to {en}."
         ]
       }
     },
@@ -703,7 +697,7 @@
       "labelEs": "intentar",
       "labelEn": "try to",
       "level": "advanced",
-      "negative": "不尝试",
+      "negative": "没尝试",
       "structure": "svo",
       "es": "intento",
       "en": "try to",
@@ -715,22 +709,22 @@
       "warning": "",
       "templates": {
         "zh_pos": "{subject}尝试{phrase}。",
-        "zh_neg": "{subject}不尝试{phrase}。",
+        "zh_neg": "{subject}没尝试{phrase}。",
         "es_pos": [
-          "Yo intento {es}.",
-          "Tú intentas {es}."
+          "Intento {es}.",
+          "Intentas {es}."
         ],
         "es_neg": [
-          "Yo no intento {es}.",
-          "Tú no intentas {es}."
+          "No intenté {es}.",
+          "No intentaste {es}."
         ],
         "en_pos": [
-          "I try to {en}.",
-          "You try to {en}."
+          "I'm trying to {en}.",
+          "You're trying to {en}."
         ],
         "en_neg": [
-          "I don't try to {en}.",
-          "You don't try to {en}."
+          "I didn't try to {en}.",
+          "You didn't try to {en}."
         ]
       }
     },
@@ -805,16 +799,16 @@
           "Te encanta {es}."
         ],
         "es_neg": [
-          "No me encanta {es}.",
-          "No te encanta {es}."
+          "No me gusta {es}.",
+          "No te gusta {es}."
         ],
         "en_pos": [
           "I love {ing}.",
           "You love {ing}."
         ],
         "en_neg": [
-          "I don't love {ing}.",
-          "You don't love {ing}."
+          "I don't like {ing}.",
+          "You don't like {ing}."
         ]
       }
     },
@@ -832,7 +826,7 @@
       "es": "odio",
       "en": "hate",
       "phrases": [
-        "xuexi",
+        "paobu",
         "kanshu"
       ],
       "warning": "",
@@ -945,13 +939,12 @@
       "labelEn": "hope to",
       "level": "advanced",
       "negative": "不希望",
-      "structure": "svo",
+      "structure": "pivotal",
       "es": "espero",
       "en": "hope to",
       "phrases": [
         "huijia",
-        "xuexi",
-        "shuohua"
+        "xuexi"
       ],
       "warning": "",
       "templates": {
@@ -997,20 +990,20 @@
         "zh_pos": "{subject}期待{phrase}。",
         "zh_neg": "{subject}不期待{phrase}。",
         "es_pos": [
-          "Espero con ganas {es}.",
-          "Esperas con ganas {es}."
+          "Tengo muchas ganas de {es}.",
+          "Tienes muchas ganas de {es}."
         ],
         "es_neg": [
-          "No espero con ganas {es}.",
-          "No esperas con ganas {es}."
+          "No tengo ganas de {es}.",
+          "No tienes ganas de {es}."
         ],
         "en_pos": [
-          "I look forward to {ing}.",
-          "You look forward to {ing}."
+          "I'm looking forward to {ing}.",
+          "You're looking forward to {ing}."
         ],
         "en_neg": [
-          "I don't look forward to {ing}.",
-          "You don't look forward to {ing}."
+          "I'm not looking forward to {ing}.",
+          "You're not looking forward to {ing}."
         ]
       }
     },
@@ -1351,16 +1344,16 @@
           "Seguro que vas a {es}."
         ],
         "es_neg": [
-          "No necesariamente voy a {es}.",
-          "No necesariamente vas a {es}."
+          "Puede que no {subj}.",
+          "Puede que no {subj}."
         ],
         "en_pos": [
-          "I will surely {en}.",
-          "You will surely {en}."
+          "I'll definitely {en}.",
+          "You'll definitely {en}."
         ],
         "en_neg": [
-          "I won't necessarily {en}.",
-          "You won't necessarily {en}."
+          "I might not {en}.",
+          "You might not {en}."
         ]
       }
     },
@@ -1396,8 +1389,8 @@
           "Todavía no has empezado a {es}."
         ],
         "en_pos": [
-          "I start {ing}.",
-          "You start {ing}."
+          "I'm starting to {en}.",
+          "You're starting to {en}."
         ],
         "en_neg": [
           "I haven't started {ing} yet.",
@@ -1433,16 +1426,16 @@
           "Sigues {ger}."
         ],
         "es_neg": [
-          "No sigo {ger}.",
-          "No sigues {ger}."
+          "No voy a seguir {ger}.",
+          "No vas a seguir {ger}."
         ],
         "en_pos": [
           "I keep {ing}.",
           "You keep {ing}."
         ],
         "en_neg": [
-          "I don't keep {ing}.",
-          "You don't keep {ing}."
+          "I won't keep {ing}.",
+          "You won't keep {ing}."
         ]
       }
     },
@@ -1455,7 +1448,7 @@
       "labelEs": "seguir con",
       "labelEn": "keep on",
       "level": "advanced",
-      "negative": "不坚持",
+      "negative": "坚持",
       "structure": "svo",
       "es": "sigo con",
       "en": "keep on",
@@ -1466,22 +1459,22 @@
       "warning": "",
       "templates": {
         "zh_pos": "{subject}坚持{phrase}。",
-        "zh_neg": "{subject}不坚持{phrase}。",
+        "zh_neg": "{subject}坚持{phrase}。",
         "es_pos": [
-          "Sigo {ger}.",
-          "Sigues {ger}."
+          "Me esfuerzo por seguir {ger}.",
+          "Te esfuerzas por seguir {ger}."
         ],
         "es_neg": [
-          "No sigo {ger}.",
-          "No sigues {ger}."
+          "Me esfuerzo por seguir {ger}.",
+          "Te esfuerzas por seguir {ger}."
         ],
         "en_pos": [
-          "I keep on {ing}.",
-          "You keep on {ing}."
+          "I stick with {ing}.",
+          "You stick with {ing}."
         ],
         "en_neg": [
-          "I don't keep on {ing}.",
-          "You don't keep on {ing}."
+          "I stick with {ing}.",
+          "You stick with {ing}."
         ]
       }
     },
@@ -1494,7 +1487,7 @@
       "labelEs": "parar",
       "labelEn": "stop",
       "level": "core",
-      "negative": "不停止",
+      "negative": "停止",
       "structure": "svo",
       "es": "dejo de",
       "en": "stop",
@@ -1506,22 +1499,22 @@
       "warning": "",
       "templates": {
         "zh_pos": "{subject}停止{phrase}。",
-        "zh_neg": "{subject}不停止{phrase}。",
+        "zh_neg": "{subject}停止{phrase}。",
         "es_pos": [
           "Dejo de {es}.",
           "Dejas de {es}."
         ],
         "es_neg": [
-          "No dejo de {es}.",
-          "No dejas de {es}."
+          "Dejo de {es}.",
+          "Dejas de {es}."
         ],
         "en_pos": [
-          "I stop {ing}.",
-          "You stop {ing}."
+          "I'll stop {ing}.",
+          "You'll stop {ing}."
         ],
         "en_neg": [
-          "I don't stop {ing}.",
-          "You don't stop {ing}."
+          "I'll stop {ing}.",
+          "You'll stop {ing}."
         ]
       }
     },
@@ -1547,20 +1540,20 @@
         "zh_pos": "{subject}放弃{phrase}。",
         "zh_neg": "{subject}不放弃{phrase}。",
         "es_pos": [
-          "Dejo de {es}.",
-          "Dejas de {es}."
+          "Renuncio a {es}.",
+          "Renuncias a {es}."
         ],
         "es_neg": [
-          "No dejo de {es}.",
-          "No dejas de {es}."
+          "No renuncio a {es}.",
+          "No renuncias a {es}."
         ],
         "en_pos": [
-          "I give up {ing}.",
-          "You give up {ing}."
+          "I'm giving up {ing}.",
+          "You're giving up {ing}."
         ],
         "en_neg": [
-          "I don't give up {ing}.",
-          "You don't give up {ing}."
+          "I won't give up {ing}.",
+          "You won't give up {ing}."
         ]
       }
     },
@@ -1613,10 +1606,10 @@
       "labelEs": "pedir",
       "labelEn": "ask",
       "level": "advanced",
-      "negative": "不叫",
+      "negative": "叫",
       "structure": "pivotal",
-      "es": "le pido que",
-      "en": "ask",
+      "es": "le digo que",
+      "en": "tell",
       "phrases": [
         "huijia",
         "shuohua"
@@ -1658,7 +1651,7 @@
       "en": "don't",
       "phrases": [
         "shuohua",
-        "chifan"
+        "heshui"
       ],
       "warning": ""
     },
@@ -1975,20 +1968,20 @@
         "zh_pos": "{subject}未必{phrase}。",
         "zh_neg": "{subject}未必{phrase}。",
         "es_pos": [
-          "No necesariamente voy a {es}.",
-          "No necesariamente vas a {es}."
+          "Puede que no {subj}.",
+          "Puede que no {subj}."
         ],
         "es_neg": [
-          "No necesariamente voy a {es}.",
-          "No necesariamente vas a {es}."
+          "Puede que no {subj}.",
+          "Puede que no {subj}."
         ],
         "en_pos": [
-          "I won't necessarily {en}.",
-          "You won't necessarily {en}."
+          "I might not {en}.",
+          "You might not {en}."
         ],
         "en_neg": [
-          "I won't necessarily {en}.",
-          "You won't necessarily {en}."
+          "I might not {en}.",
+          "You might not {en}."
         ]
       }
     },
@@ -2018,16 +2011,16 @@
           "Sin duda vas a {es}."
         ],
         "es_neg": [
-          "No necesariamente voy a {es}.",
-          "No necesariamente vas a {es}."
+          "Puede que no {subj}.",
+          "Puede que no {subj}."
         ],
         "en_pos": [
           "I will certainly {en}.",
           "You will certainly {en}."
         ],
         "en_neg": [
-          "I won't necessarily {en}.",
-          "You won't necessarily {en}."
+          "I might not {en}.",
+          "You might not {en}."
         ]
       }
     },
@@ -2057,16 +2050,16 @@
           "Sin duda vas a {es}."
         ],
         "es_neg": [
-          "No necesariamente voy a {es}.",
-          "No necesariamente vas a {es}."
+          "Puede que no {subj}.",
+          "Puede que no {subj}."
         ],
         "en_pos": [
           "I will inevitably {en}.",
           "You will inevitably {en}."
         ],
         "en_neg": [
-          "I won't necessarily {en}.",
-          "You won't necessarily {en}."
+          "I might not {en}.",
+          "You might not {en}."
         ]
       }
     },
@@ -2079,7 +2072,7 @@
       "labelEs": "con gusto",
       "labelEn": "glad to",
       "level": "advanced",
-      "negative": "不乐于",
+      "negative": "乐于",
       "structure": "svo",
       "es": "con gusto",
       "en": "glad to",
@@ -2092,20 +2085,20 @@
         "zh_pos": "{subject}乐于{phrase}。",
         "zh_neg": "{subject}不乐于{phrase}。",
         "es_pos": [
-          "Estudio con gusto.",
-          "Estudias con gusto."
+          "Me complace {es}.",
+          "Te complace {es}."
         ],
         "es_neg": [
-          "No estudio con gusto.",
-          "No estudias con gusto."
+          "Me complace {es}.",
+          "Te complace {es}."
         ],
         "en_pos": [
-          "I am glad to {en}.",
-          "You are glad to {en}."
+          "I'm happy to {en}.",
+          "You're happy to {en}."
         ],
         "en_neg": [
-          "I am not glad to {en}.",
-          "You are not glad to {en}."
+          "I'm happy to {en}.",
+          "You're happy to {en}."
         ]
       }
     },
@@ -2118,7 +2111,7 @@
       "labelEs": "de buen grado",
       "labelEn": "willingly",
       "level": "advanced",
-      "negative": "不甘愿",
+      "negative": "甘愿",
       "structure": "svo",
       "es": "de buen grado",
       "en": "willingly",
@@ -2130,20 +2123,20 @@
         "zh_pos": "{subject}甘愿{phrase}。",
         "zh_neg": "{subject}不甘愿{phrase}。",
         "es_pos": [
-          "Estudio de buena gana.",
-          "Estudias de buena gana."
+          "Estoy dispuesto a {es}.",
+          "Estás dispuesto a {es}."
         ],
         "es_neg": [
-          "No estudio de buena gana.",
-          "No estudias de buena gana."
+          "Estoy dispuesto a {es}.",
+          "Estás dispuesto a {es}."
         ],
         "en_pos": [
-          "I am willing to {en}.",
-          "You are willing to {en}."
+          "I'm willing to {en}.",
+          "You're willing to {en}."
         ],
         "en_neg": [
-          "I am not willing to {en}.",
-          "You are not willing to {en}."
+          "I'm willing to {en}.",
+          "You're willing to {en}."
         ]
       }
     },
@@ -2173,16 +2166,16 @@
           "Prefieres {es}."
         ],
         "es_neg": [
-          "No quiero {es}.",
-          "No quieres {es}."
+          "No estoy dispuesto a {es}.",
+          "No estás dispuesto a {es}."
         ],
         "en_pos": [
           "I would rather {en}.",
           "You would rather {en}."
         ],
         "en_neg": [
-          "I am unwilling to {en}.",
-          "You are unwilling to {en}."
+          "I'm unwilling to {en}.",
+          "You're unwilling to {en}."
         ]
       }
     }
@@ -2217,8 +2210,8 @@
       "zh": "看书",
       "verb": "看",
       "object": "书",
-      "es": "leer un libro",
-      "en": "read a book",
+      "es": "leer",
+      "en": "read",
       "tags": [
         "daily",
         "study"
@@ -2278,7 +2271,7 @@
       "verb": "洗",
       "object": "手",
       "es": "lavarse las manos",
-      "en": "wash hands",
+      "en": "wash my hands",
       "tags": [
         "daily",
         "wash"
@@ -2305,6 +2298,42 @@
       "tags": [
         "daily",
         "speak"
+      ]
+    },
+    {
+      "id": "paobu",
+      "zh": "跑步",
+      "verb": "跑",
+      "object": "步",
+      "es": "correr",
+      "en": "run",
+      "tags": [
+        "daily",
+        "move"
+      ]
+    },
+    {
+      "id": "zuofan",
+      "zh": "做饭",
+      "verb": "做",
+      "object": "饭",
+      "es": "cocinar",
+      "en": "cook",
+      "tags": [
+        "daily",
+        "eat"
+      ]
+    },
+    {
+      "id": "xiehanzi",
+      "zh": "写汉字",
+      "verb": "写",
+      "object": "汉字",
+      "es": "escribir caracteres",
+      "en": "write characters",
+      "tags": [
+        "daily",
+        "study"
       ]
     }
   ],
@@ -2349,15 +2378,15 @@
     },
     "kanshu": {
       "es": [
-        "leer un libro",
-        "leer un libro"
+        "leer",
+        "leer"
       ],
       "subj": [
-        "lea un libro",
-        "leas un libro"
+        "lea",
+        "leas"
       ],
-      "en": "read a book",
-      "ing": "reading a book"
+      "en": "read",
+      "ing": "reading"
     },
     "shuohua": {
       "es": [
@@ -2442,6 +2471,42 @@
       ],
       "en": "speak Chinese",
       "ing": "speaking Chinese"
+    },
+    "paobu": {
+      "es": [
+        "correr",
+        "correr"
+      ],
+      "subj": [
+        "corra",
+        "corras"
+      ],
+      "en": "run",
+      "ing": "running"
+    },
+    "zuofan": {
+      "es": [
+        "cocinar",
+        "cocinar"
+      ],
+      "subj": [
+        "cocine",
+        "cocines"
+      ],
+      "en": "cook",
+      "ing": "cooking"
+    },
+    "xiehanzi": {
+      "es": [
+        "escribir caracteres",
+        "escribir caracteres"
+      ],
+      "subj": [
+        "escriba caracteres",
+        "escribas caracteres"
+      ],
+      "en": "write characters",
+      "ing": "writing characters"
     }
   }
 }
