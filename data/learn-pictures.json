@@ -1,0 +1,56 @@
+{
+  "pictures": [
+    {
+      "file": "apple.webp",
+      "zh": "苹果"
+    },
+    {
+      "file": "banana.webp",
+      "zh": "香蕉"
+    },
+    {
+      "file": "watermelon.webp",
+      "zh": "西瓜"
+    },
+    {
+      "file": "grapes.webp",
+      "zh": "葡萄"
+    },
+    {
+      "file": "strawberry.webp",
+      "zh": "草莓"
+    },
+    {
+      "file": "orange.webp",
+      "zh": "橙子"
+    },
+    {
+      "file": "peach.webp",
+      "zh": "桃子"
+    },
+    {
+      "file": "pear.webp",
+      "zh": "梨"
+    },
+    {
+      "file": "mango.webp",
+      "zh": "芒果"
+    },
+    {
+      "file": "pineapple.webp",
+      "zh": "菠萝"
+    },
+    {
+      "file": "lemon.webp",
+      "zh": "柠檬"
+    },
+    {
+      "file": "water.webp",
+      "zh": "水"
+    },
+    {
+      "file": "asking.webp",
+      "zh": "这是什么？"
+    }
+  ]
+}
