@@ -19,7 +19,8 @@
       "chapter_first": "",
       "spanish": "manzana",
       "english": "apple",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w002",
@@ -39,7 +40,8 @@
       "chapter_first": "",
       "spanish": "plátano",
       "english": "banana",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w003",
@@ -59,7 +61,8 @@
       "chapter_first": "",
       "spanish": "sandía",
       "english": "watermelon",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w004",
@@ -79,7 +82,8 @@
       "chapter_first": "",
       "spanish": "uva",
       "english": "grape",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w005",
@@ -99,7 +103,8 @@
       "chapter_first": "",
       "spanish": "fresa",
       "english": "strawberry",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w006",
@@ -108,7 +113,7 @@
         "c043",
         "c044"
       ],
-      "pinyin_tone": "chéng zǐ",
+      "pinyin_tone": "chéng zi",
       "pinyin_plain": "chengzi",
       "pos": "名词",
       "categories": [
@@ -119,7 +124,8 @@
       "chapter_first": "",
       "spanish": "naranja",
       "english": "orange",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w007",
@@ -128,7 +134,7 @@
         "c045",
         "c044"
       ],
-      "pinyin_tone": "táo zǐ",
+      "pinyin_tone": "táo zi",
       "pinyin_plain": "taozi",
       "pos": "名词",
       "categories": [
@@ -139,7 +145,8 @@
       "chapter_first": "",
       "spanish": "melocotón",
       "english": "peach",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w008",
@@ -158,7 +165,8 @@
       "chapter_first": "",
       "spanish": "pera",
       "english": "pear",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w009",
@@ -178,7 +186,8 @@
       "chapter_first": "",
       "spanish": "fruta",
       "english": "fruit",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w010",
@@ -197,7 +206,8 @@
       "chapter_first": "",
       "spanish": "gato",
       "english": "cat",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w011",
@@ -216,7 +226,8 @@
       "chapter_first": "",
       "spanish": "perro",
       "english": "dog",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w012",
@@ -235,7 +246,8 @@
       "chapter_first": "",
       "spanish": "pájaro",
       "english": "bird",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w013",
@@ -254,7 +266,8 @@
       "chapter_first": "",
       "spanish": "pez",
       "english": "fish",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w014",
@@ -273,7 +286,8 @@
       "chapter_first": "",
       "spanish": "caballo",
       "english": "horse",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w015",
@@ -292,7 +306,8 @@
       "chapter_first": "",
       "spanish": "vaca",
       "english": "cow",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w016",
@@ -311,7 +326,8 @@
       "chapter_first": "",
       "spanish": "oveja",
       "english": "sheep",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w017",
@@ -330,7 +346,8 @@
       "chapter_first": "",
       "spanish": "cerdo",
       "english": "pig",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w018",
@@ -349,7 +366,8 @@
       "chapter_first": "",
       "spanish": "gallina",
       "english": "chicken",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w019",
@@ -368,7 +386,8 @@
       "chapter_first": "",
       "spanish": "pato",
       "english": "duck",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w020",
@@ -388,7 +407,8 @@
       "chapter_first": "",
       "spanish": "conejo",
       "english": "rabbit",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w021",
@@ -408,7 +428,8 @@
       "chapter_first": "",
       "spanish": "panda",
       "english": "panda",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w022",
@@ -428,7 +449,8 @@
       "chapter_first": "",
       "spanish": "animal",
       "english": "animal",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w023",
@@ -437,7 +459,7 @@
         "c062",
         "c044"
       ],
-      "pinyin_tone": "chóng zǐ",
+      "pinyin_tone": "chóng zi",
       "pinyin_plain": "chongzi",
       "pos": "名词",
       "categories": [
@@ -448,7 +470,8 @@
       "chapter_first": "",
       "spanish": "insecto",
       "english": "insect",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w024",
@@ -468,7 +491,8 @@
       "chapter_first": "",
       "spanish": "tigre",
       "english": "tiger",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w025",
@@ -488,7 +512,8 @@
       "chapter_first": "",
       "spanish": "elefante",
       "english": "elephant",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w026",
@@ -508,7 +533,8 @@
       "chapter_first": "",
       "spanish": "mono",
       "english": "monkey",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w027",
@@ -527,7 +553,8 @@
       "chapter_first": "",
       "spanish": "comer",
       "english": "to eat",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w028",
@@ -546,7 +573,8 @@
       "chapter_first": "",
       "spanish": "beber",
       "english": "to drink",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w029",
@@ -565,7 +593,8 @@
       "chapter_first": "",
       "spanish": "mirar",
       "english": "to look",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w030",
@@ -584,7 +613,8 @@
       "chapter_first": "",
       "spanish": "escuchar",
       "english": "to listen",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w031",
@@ -603,7 +633,8 @@
       "chapter_first": "",
       "spanish": "hablar",
       "english": "to speak",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w032",
@@ -622,7 +653,8 @@
       "chapter_first": "",
       "spanish": "leer",
       "english": "to read",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w033",
@@ -641,7 +673,8 @@
       "chapter_first": "",
       "spanish": "escribir",
       "english": "to write",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w034",
@@ -660,7 +693,8 @@
       "chapter_first": "",
       "spanish": "caminar",
       "english": "to walk",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w035",
@@ -679,7 +713,8 @@
       "chapter_first": "",
       "spanish": "correr",
       "english": "to run",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w036",
@@ -698,7 +733,8 @@
       "chapter_first": "",
       "spanish": "saltar",
       "english": "to jump",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w037",
@@ -717,7 +753,8 @@
       "chapter_first": "",
       "spanish": "sentarse",
       "english": "to sit",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w038",
@@ -736,7 +773,8 @@
       "chapter_first": "",
       "spanish": "estar de pie",
       "english": "to stand",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w039",
@@ -755,7 +793,8 @@
       "chapter_first": "",
       "spanish": "dormir",
       "english": "to sleep",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w040",
@@ -774,7 +813,8 @@
       "chapter_first": "",
       "spanish": "comprar",
       "english": "to buy",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w041",
@@ -793,7 +833,8 @@
       "chapter_first": "",
       "spanish": "vender",
       "english": "to sell",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w042",
@@ -812,7 +853,8 @@
       "chapter_first": "",
       "spanish": "abrir",
       "english": "to open",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w043",
@@ -831,7 +873,8 @@
       "chapter_first": "",
       "spanish": "cerrar",
       "english": "to close",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w044",
@@ -850,7 +893,8 @@
       "chapter_first": "",
       "spanish": "venir",
       "english": "to come",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w045",
@@ -869,7 +913,8 @@
       "chapter_first": "",
       "spanish": "ir",
       "english": "to go",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w046",
@@ -888,7 +933,8 @@
       "chapter_first": "",
       "spanish": "volver",
       "english": "to return",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w047",
@@ -907,7 +953,8 @@
       "chapter_first": "",
       "spanish": "hacer",
       "english": "to do",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w048",
@@ -926,7 +973,8 @@
       "chapter_first": "",
       "spanish": "jugar",
       "english": "to play",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w049",
@@ -945,7 +993,8 @@
       "chapter_first": "",
       "spanish": "estudiar",
       "english": "to study",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w050",
@@ -964,7 +1013,8 @@
       "chapter_first": "",
       "spanish": "lavar",
       "english": "to wash",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w051",
@@ -983,7 +1033,8 @@
       "chapter_first": "",
       "spanish": "ponerse",
       "english": "to wear",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w052",
@@ -1002,7 +1053,8 @@
       "chapter_first": "",
       "spanish": "tomar",
       "english": "to take",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w053",
@@ -1021,7 +1073,8 @@
       "chapter_first": "",
       "spanish": "dar",
       "english": "to give",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w054",
@@ -1040,7 +1093,8 @@
       "chapter_first": "",
       "spanish": "buscar",
       "english": "to look for",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w055",
@@ -1059,7 +1113,8 @@
       "chapter_first": "",
       "spanish": "esperar",
       "english": "to wait",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w056",
@@ -1078,7 +1133,8 @@
       "chapter_first": "",
       "spanish": "llamar",
       "english": "to call",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w057",
@@ -1098,7 +1154,8 @@
       "chapter_first": "",
       "spanish": "levantarse",
       "english": "to get up",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w058",
@@ -1118,7 +1175,8 @@
       "chapter_first": "",
       "spanish": "dormir",
       "english": "to sleep",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w059",
@@ -1138,7 +1196,8 @@
       "chapter_first": "",
       "spanish": "comer",
       "english": "to eat a meal",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w060",
@@ -1158,7 +1217,8 @@
       "chapter_first": "",
       "spanish": "beber agua",
       "english": "to drink water",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w061",
@@ -1178,7 +1238,8 @@
       "chapter_first": "",
       "spanish": "lavarse las manos",
       "english": "to wash hands",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w062",
@@ -1198,7 +1259,8 @@
       "chapter_first": "",
       "spanish": "volver a casa",
       "english": "to go home",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w063",
@@ -1218,7 +1280,8 @@
       "chapter_first": "",
       "spanish": "ir a la escuela",
       "english": "to go to school",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w064",
@@ -1238,7 +1301,8 @@
       "chapter_first": "",
       "spanish": "salir de clase",
       "english": "to finish school",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w065",
@@ -1258,7 +1322,8 @@
       "chapter_first": "",
       "spanish": "abrir la puerta",
       "english": "to open the door",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w066",
@@ -1278,7 +1343,8 @@
       "chapter_first": "",
       "spanish": "cerrar la puerta",
       "english": "to close the door",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w067",
@@ -1298,7 +1364,8 @@
       "chapter_first": "",
       "spanish": "leer un libro",
       "english": "to read a book",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w068",
@@ -1318,7 +1385,8 @@
       "chapter_first": "",
       "spanish": "hablar",
       "english": "to talk",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w069",
@@ -1338,7 +1406,8 @@
       "chapter_first": "",
       "spanish": "caminar",
       "english": "to walk",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w070",
@@ -1358,7 +1427,8 @@
       "chapter_first": "",
       "spanish": "correr",
       "english": "to run",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w071",
@@ -1378,7 +1448,8 @@
       "chapter_first": "",
       "spanish": "estudiar",
       "english": "to study",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w072",
@@ -1398,7 +1469,8 @@
       "chapter_first": "",
       "spanish": "trabajar",
       "english": "to work",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w073",
@@ -1418,7 +1490,8 @@
       "chapter_first": "",
       "spanish": "descansar",
       "english": "to rest",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w074",
@@ -1438,7 +1511,8 @@
       "chapter_first": "",
       "spanish": "papá",
       "english": "dad",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w075",
@@ -1458,7 +1532,8 @@
       "chapter_first": "",
       "spanish": "mamá",
       "english": "mom",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w076",
@@ -1478,7 +1553,8 @@
       "chapter_first": "",
       "spanish": "hermano mayor",
       "english": "older brother",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w077",
@@ -1498,7 +1574,8 @@
       "chapter_first": "",
       "spanish": "hermana mayor",
       "english": "older sister",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w078",
@@ -1518,7 +1595,8 @@
       "chapter_first": "",
       "spanish": "hermano menor",
       "english": "younger brother",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w079",
@@ -1538,7 +1616,8 @@
       "chapter_first": "",
       "spanish": "hermana menor",
       "english": "younger sister",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w080",
@@ -1558,7 +1637,8 @@
       "chapter_first": "",
       "spanish": "abuelo paterno",
       "english": "paternal grandpa",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w081",
@@ -1578,7 +1658,8 @@
       "chapter_first": "",
       "spanish": "abuela paterna",
       "english": "paternal grandma",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w082",
@@ -1598,7 +1679,8 @@
       "chapter_first": "",
       "spanish": "hijo",
       "english": "son",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w083",
@@ -1618,7 +1700,8 @@
       "chapter_first": "",
       "spanish": "hija",
       "english": "daughter",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w084",
@@ -1638,7 +1721,8 @@
       "chapter_first": "",
       "spanish": "familia",
       "english": "family",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w085",
@@ -1658,7 +1742,8 @@
       "chapter_first": "",
       "spanish": "niño",
       "english": "child",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w086",
@@ -1678,7 +1763,8 @@
       "chapter_first": "",
       "spanish": "tío",
       "english": "uncle",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w087",
@@ -1698,7 +1784,8 @@
       "chapter_first": "",
       "spanish": "tía",
       "english": "aunt",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w088",
@@ -1718,7 +1805,8 @@
       "chapter_first": "",
       "spanish": "padres",
       "english": "parents",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w089",
@@ -1738,7 +1826,8 @@
       "chapter_first": "",
       "spanish": "bebé",
       "english": "baby",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w090",
@@ -1747,7 +1836,7 @@
         "c132",
         "c133"
       ],
-      "pinyin_tone": "xiān shēng",
+      "pinyin_tone": "xiān sheng",
       "pinyin_plain": "xiansheng",
       "pos": "名词",
       "categories": [
@@ -1758,7 +1847,8 @@
       "chapter_first": "",
       "spanish": "señor",
       "english": "Mr. / husband",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w091",
@@ -1767,7 +1857,7 @@
         "c134",
         "c135"
       ],
-      "pinyin_tone": "péng yǒu",
+      "pinyin_tone": "péng you",
       "pinyin_plain": "pengyou",
       "pos": "名词",
       "categories": [
@@ -1778,7 +1868,8 @@
       "chapter_first": "",
       "spanish": "amigo",
       "english": "friend",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w092",
@@ -1797,7 +1888,8 @@
       "chapter_first": "",
       "spanish": "libro",
       "english": "book",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w093",
@@ -1816,7 +1908,8 @@
       "chapter_first": "",
       "spanish": "bolígrafo",
       "english": "pen",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w094",
@@ -1836,7 +1929,8 @@
       "chapter_first": "",
       "spanish": "cuaderno",
       "english": "notebook",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w095",
@@ -1856,7 +1950,8 @@
       "chapter_first": "",
       "spanish": "lápiz",
       "english": "pencil",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w096",
@@ -1876,7 +1971,8 @@
       "chapter_first": "",
       "spanish": "goma de borrar",
       "english": "eraser",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w097",
@@ -1896,7 +1992,8 @@
       "chapter_first": "",
       "spanish": "regla",
       "english": "ruler",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w098",
@@ -1916,7 +2013,8 @@
       "chapter_first": "",
       "spanish": "mochila",
       "english": "schoolbag",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w099",
@@ -1936,7 +2034,8 @@
       "chapter_first": "",
       "spanish": "mesa",
       "english": "table",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w100",
@@ -1956,7 +2055,8 @@
       "chapter_first": "",
       "spanish": "silla",
       "english": "chair",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w101",
@@ -1975,7 +2075,8 @@
       "chapter_first": "",
       "spanish": "papel",
       "english": "paper",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w102",
@@ -1995,7 +2096,8 @@
       "chapter_first": "",
       "spanish": "escuela",
       "english": "school",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w103",
@@ -2015,7 +2117,8 @@
       "chapter_first": "",
       "spanish": "profesor",
       "english": "teacher",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w104",
@@ -2024,7 +2127,7 @@
         "c090",
         "c133"
       ],
-      "pinyin_tone": "xué shēng",
+      "pinyin_tone": "xué sheng",
       "pinyin_plain": "xuesheng",
       "pos": "名词",
       "categories": [
@@ -2035,7 +2138,8 @@
       "chapter_first": "",
       "spanish": "estudiante",
       "english": "student",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w105",
@@ -2054,7 +2158,8 @@
       "chapter_first": "",
       "spanish": "clase",
       "english": "class",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w106",
@@ -2074,7 +2179,8 @@
       "chapter_first": "",
       "spanish": "deberes",
       "english": "homework",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w107",
@@ -2094,7 +2200,8 @@
       "chapter_first": "",
       "spanish": "carácter chino",
       "english": "Chinese character",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w108",
@@ -2114,7 +2221,8 @@
       "chapter_first": "",
       "spanish": "ordenador",
       "english": "computer",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w109",
@@ -2133,7 +2241,8 @@
       "chapter_first": "",
       "spanish": "uno",
       "english": "one",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w110",
@@ -2152,7 +2261,8 @@
       "chapter_first": "",
       "spanish": "dos",
       "english": "two",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w111",
@@ -2171,7 +2281,8 @@
       "chapter_first": "",
       "spanish": "tres",
       "english": "three",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w112",
@@ -2190,7 +2301,8 @@
       "chapter_first": "",
       "spanish": "cuatro",
       "english": "four",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w113",
@@ -2209,7 +2321,8 @@
       "chapter_first": "",
       "spanish": "cinco",
       "english": "five",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w114",
@@ -2228,7 +2341,8 @@
       "chapter_first": "",
       "spanish": "seis",
       "english": "six",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w115",
@@ -2247,7 +2361,8 @@
       "chapter_first": "",
       "spanish": "siete",
       "english": "seven",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w116",
@@ -2266,7 +2381,8 @@
       "chapter_first": "",
       "spanish": "ocho",
       "english": "eight",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w117",
@@ -2285,7 +2401,8 @@
       "chapter_first": "",
       "spanish": "nueve",
       "english": "nine",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w118",
@@ -2304,7 +2421,8 @@
       "chapter_first": "",
       "spanish": "diez",
       "english": "ten",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w119",
@@ -2323,7 +2441,8 @@
       "chapter_first": "",
       "spanish": "cien",
       "english": "hundred",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w120",
@@ -2342,7 +2461,8 @@
       "chapter_first": "",
       "spanish": "mil",
       "english": "thousand",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w121",
@@ -2361,7 +2481,8 @@
       "chapter_first": "",
       "spanish": "diez mil",
       "english": "ten thousand",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w122",
@@ -2380,7 +2501,8 @@
       "chapter_first": "",
       "spanish": "cero",
       "english": "zero",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w123",
@@ -2399,7 +2521,8 @@
       "chapter_first": "",
       "spanish": "dos",
       "english": "two",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w124",
@@ -2419,7 +2542,8 @@
       "chapter_first": "",
       "spanish": "hoy",
       "english": "today",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w125",
@@ -2439,7 +2563,8 @@
       "chapter_first": "",
       "spanish": "mañana",
       "english": "tomorrow",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w126",
@@ -2459,7 +2584,8 @@
       "chapter_first": "",
       "spanish": "ayer",
       "english": "yesterday",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w127",
@@ -2468,7 +2594,7 @@
         "c173",
         "c030"
       ],
-      "pinyin_tone": "zǎo shàng",
+      "pinyin_tone": "zǎo shang",
       "pinyin_plain": "zaoshang",
       "pos": "名词",
       "categories": [
@@ -2479,7 +2605,8 @@
       "chapter_first": "",
       "spanish": "por la mañana",
       "english": "morning",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w128",
@@ -2488,7 +2615,7 @@
         "c174",
         "c030"
       ],
-      "pinyin_tone": "wǎn shàng",
+      "pinyin_tone": "wǎn shang",
       "pinyin_plain": "wanshang",
       "pos": "名词",
       "categories": [
@@ -2499,7 +2626,8 @@
       "chapter_first": "",
       "spanish": "por la noche",
       "english": "evening",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w129",
@@ -2519,7 +2647,8 @@
       "chapter_first": "",
       "spanish": "mediodía",
       "english": "noon",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w130",
@@ -2539,7 +2668,8 @@
       "chapter_first": "",
       "spanish": "ahora",
       "english": "now",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w131",
@@ -2548,7 +2678,7 @@
         "c177",
         "c178"
       ],
-      "pinyin_tone": "shí hòu",
+      "pinyin_tone": "shí hou",
       "pinyin_plain": "shihou",
       "pos": "名词",
       "categories": [
@@ -2559,7 +2689,8 @@
       "chapter_first": "",
       "spanish": "momento",
       "english": "time / moment",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w132",
@@ -2578,7 +2709,8 @@
       "chapter_first": "",
       "spanish": "año",
       "english": "year",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w133",
@@ -2597,7 +2729,8 @@
       "chapter_first": "",
       "spanish": "mes",
       "english": "month",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w134",
@@ -2616,7 +2749,8 @@
       "chapter_first": "",
       "spanish": "día",
       "english": "day",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w135",
@@ -2636,7 +2770,8 @@
       "chapter_first": "",
       "spanish": "semana",
       "english": "week",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w136",
@@ -2656,7 +2791,8 @@
       "chapter_first": "",
       "spanish": "hora",
       "english": "hour",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w137",
@@ -2676,7 +2812,8 @@
       "chapter_first": "",
       "spanish": "minuto",
       "english": "minute",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w138",
@@ -2695,7 +2832,8 @@
       "chapter_first": "",
       "spanish": "en punto",
       "english": "o'clock",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w139",
@@ -2714,7 +2852,8 @@
       "chapter_first": "",
       "spanish": "mitad",
       "english": "half",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w140",
@@ -2734,7 +2873,8 @@
       "chapter_first": "",
       "spanish": "mañana",
       "english": "morning",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w141",
@@ -2754,7 +2894,8 @@
       "chapter_first": "",
       "spanish": "tarde",
       "english": "afternoon",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w142",
@@ -2774,7 +2915,8 @@
       "chapter_first": "",
       "spanish": "cumpleaños",
       "english": "birthday",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w143",
@@ -2794,7 +2936,8 @@
       "chapter_first": "",
       "spanish": "fin de semana",
       "english": "weekend",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w144",
@@ -2813,7 +2956,8 @@
       "chapter_first": "",
       "spanish": "rojo",
       "english": "red",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w145",
@@ -2832,7 +2976,8 @@
       "chapter_first": "",
       "spanish": "amarillo",
       "english": "yellow",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w146",
@@ -2851,7 +2996,8 @@
       "chapter_first": "",
       "spanish": "azul",
       "english": "blue",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w147",
@@ -2870,7 +3016,8 @@
       "chapter_first": "",
       "spanish": "verde",
       "english": "green",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w148",
@@ -2889,7 +3036,8 @@
       "chapter_first": "",
       "spanish": "blanco",
       "english": "white",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w149",
@@ -2908,7 +3056,8 @@
       "chapter_first": "",
       "spanish": "negro",
       "english": "black",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w150",
@@ -2928,7 +3077,8 @@
       "chapter_first": "",
       "spanish": "color",
       "english": "color",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w151",
@@ -2947,7 +3097,8 @@
       "chapter_first": "",
       "spanish": "redondo",
       "english": "round",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w152",
@@ -2966,7 +3117,8 @@
       "chapter_first": "",
       "spanish": "cuadrado",
       "english": "square",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w153",
@@ -2985,7 +3137,8 @@
       "chapter_first": "",
       "spanish": "largo",
       "english": "long",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w154",
@@ -3004,7 +3157,8 @@
       "chapter_first": "",
       "spanish": "corto",
       "english": "short",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w155",
@@ -3023,7 +3177,8 @@
       "chapter_first": "",
       "spanish": "grande",
       "english": "big",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w156",
@@ -3042,7 +3197,8 @@
       "chapter_first": "",
       "spanish": "pequeño",
       "english": "small",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w157",
@@ -3061,7 +3217,8 @@
       "chapter_first": "",
       "spanish": "alto",
       "english": "tall",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w158",
@@ -3080,7 +3237,8 @@
       "chapter_first": "",
       "spanish": "bajo",
       "english": "short",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w159",
@@ -3100,7 +3258,8 @@
       "chapter_first": "",
       "spanish": "rojo",
       "english": "red",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w160",
@@ -3120,7 +3279,8 @@
       "chapter_first": "",
       "spanish": "amarillo",
       "english": "yellow",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w161",
@@ -3140,7 +3300,8 @@
       "chapter_first": "",
       "spanish": "azul",
       "english": "blue",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w162",
@@ -3160,7 +3321,8 @@
       "chapter_first": "",
       "spanish": "verde",
       "english": "green",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w163",
@@ -3180,7 +3342,8 @@
       "chapter_first": "",
       "spanish": "blanco",
       "english": "white",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w164",
@@ -3200,7 +3363,8 @@
       "chapter_first": "",
       "spanish": "negro",
       "english": "black",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w165",
@@ -3219,7 +3383,8 @@
       "chapter_first": "",
       "spanish": "cabeza",
       "english": "head",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w166",
@@ -3228,7 +3393,7 @@
         "c206",
         "c207"
       ],
-      "pinyin_tone": "yǎn jīng",
+      "pinyin_tone": "yǎn jing",
       "pinyin_plain": "yanjing",
       "pos": "名词",
       "categories": [
@@ -3239,7 +3404,8 @@
       "chapter_first": "",
       "spanish": "ojo",
       "english": "eye",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w167",
@@ -3259,7 +3425,8 @@
       "chapter_first": "",
       "spanish": "oreja",
       "english": "ear",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w168",
@@ -3279,7 +3446,8 @@
       "chapter_first": "",
       "spanish": "nariz",
       "english": "nose",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w169",
@@ -3298,7 +3466,8 @@
       "chapter_first": "",
       "spanish": "boca",
       "english": "mouth",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w170",
@@ -3317,7 +3486,8 @@
       "chapter_first": "",
       "spanish": "boca",
       "english": "mouth",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w171",
@@ -3336,7 +3506,8 @@
       "chapter_first": "",
       "spanish": "mano",
       "english": "hand",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w172",
@@ -3355,7 +3526,8 @@
       "chapter_first": "",
       "spanish": "pie",
       "english": "foot",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w173",
@@ -3374,7 +3546,8 @@
       "chapter_first": "",
       "spanish": "cara",
       "english": "face",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w174",
@@ -3394,7 +3567,8 @@
       "chapter_first": "",
       "spanish": "pelo",
       "english": "hair",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w175",
@@ -3414,7 +3588,8 @@
       "chapter_first": "",
       "spanish": "diente",
       "english": "tooth",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w176",
@@ -3434,7 +3609,8 @@
       "chapter_first": "",
       "spanish": "cuerpo",
       "english": "body",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w177",
@@ -3453,7 +3629,8 @@
       "chapter_first": "",
       "spanish": "corazón",
       "english": "heart",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w178",
@@ -3472,7 +3649,8 @@
       "chapter_first": "",
       "spanish": "pierna",
       "english": "leg",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w179",
@@ -3481,7 +3659,7 @@
         "c222",
         "c044"
       ],
-      "pinyin_tone": "dù zǐ",
+      "pinyin_tone": "dù zi",
       "pinyin_plain": "duzi",
       "pos": "名词",
       "categories": [
@@ -3492,7 +3670,8 @@
       "chapter_first": "",
       "spanish": "barriga",
       "english": "belly",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w180",
@@ -3512,7 +3691,8 @@
       "chapter_first": "",
       "spanish": "dedo",
       "english": "finger",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w181",
@@ -3531,7 +3711,8 @@
       "chapter_first": "",
       "spanish": "espalda",
       "english": "back",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w182",
@@ -3551,7 +3732,8 @@
       "chapter_first": "",
       "spanish": "arroz",
       "english": "rice",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w183",
@@ -3571,7 +3753,8 @@
       "chapter_first": "",
       "spanish": "fideos",
       "english": "noodles",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w184",
@@ -3591,7 +3774,8 @@
       "chapter_first": "",
       "spanish": "pan",
       "english": "bread",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w185",
@@ -3600,7 +3784,7 @@
         "c228",
         "c044"
       ],
-      "pinyin_tone": "jiǎo zǐ",
+      "pinyin_tone": "jiǎo zi",
       "pinyin_plain": "jiaozi",
       "pos": "名词",
       "categories": [
@@ -3611,7 +3795,8 @@
       "chapter_first": "",
       "spanish": "empanadilla china",
       "english": "dumpling",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w186",
@@ -3631,7 +3816,8 @@
       "chapter_first": "",
       "spanish": "huevo",
       "english": "egg",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w187",
@@ -3651,7 +3837,8 @@
       "chapter_first": "",
       "spanish": "leche",
       "english": "milk",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w188",
@@ -3670,7 +3857,8 @@
       "chapter_first": "",
       "spanish": "agua",
       "english": "water",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w189",
@@ -3689,7 +3877,8 @@
       "chapter_first": "",
       "spanish": "té",
       "english": "tea",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w190",
@@ -3708,7 +3897,8 @@
       "chapter_first": "",
       "spanish": "verdura",
       "english": "vegetable",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w191",
@@ -3727,7 +3917,8 @@
       "chapter_first": "",
       "spanish": "carne",
       "english": "meat",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w192",
@@ -3746,7 +3937,8 @@
       "chapter_first": "",
       "spanish": "sopa",
       "english": "soup",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w193",
@@ -3765,7 +3957,8 @@
       "chapter_first": "",
       "spanish": "azúcar",
       "english": "sugar",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w194",
@@ -3784,7 +3977,8 @@
       "chapter_first": "",
       "spanish": "sal",
       "english": "salt",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w195",
@@ -3803,7 +3997,8 @@
       "chapter_first": "",
       "spanish": "aceite",
       "english": "oil",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w196",
@@ -3823,7 +4018,8 @@
       "chapter_first": "",
       "spanish": "desayuno",
       "english": "breakfast",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w197",
@@ -3843,7 +4039,8 @@
       "chapter_first": "",
       "spanish": "almuerzo",
       "english": "lunch",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w198",
@@ -3863,7 +4060,8 @@
       "chapter_first": "",
       "spanish": "cena",
       "english": "dinner",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w199",
@@ -3883,7 +4081,8 @@
       "chapter_first": "",
       "spanish": "rico",
       "english": "delicious",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w200",
@@ -3902,7 +4101,8 @@
       "chapter_first": "",
       "spanish": "hambriento",
       "english": "hungry",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w201",
@@ -3921,7 +4121,8 @@
       "chapter_first": "",
       "spanish": "sediento",
       "english": "thirsty",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w202",
@@ -3941,7 +4142,8 @@
       "chapter_first": "",
       "spanish": "vaso",
       "english": "cup",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w203",
@@ -3960,7 +4162,8 @@
       "chapter_first": "",
       "spanish": "cuenco",
       "english": "bowl",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w204",
@@ -3969,7 +4172,7 @@
         "c142",
         "c044"
       ],
-      "pinyin_tone": "bāo zǐ",
+      "pinyin_tone": "bāo zi",
       "pinyin_plain": "baozi",
       "pos": "名词",
       "categories": [
@@ -3980,7 +4183,8 @@
       "chapter_first": "",
       "spanish": "bollo relleno",
       "english": "steamed bun",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w205",
@@ -3999,7 +4203,8 @@
       "chapter_first": "",
       "spanish": "cielo",
       "english": "sky",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w206",
@@ -4019,7 +4224,8 @@
       "chapter_first": "",
       "spanish": "sol",
       "english": "sun",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w207",
@@ -4028,7 +4234,7 @@
         "c180",
         "c243"
       ],
-      "pinyin_tone": "yuè liàng",
+      "pinyin_tone": "yuè liang",
       "pinyin_plain": "yueliang",
       "pos": "名词",
       "categories": [
@@ -4039,7 +4245,8 @@
       "chapter_first": "",
       "spanish": "luna",
       "english": "moon",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w208",
@@ -4048,7 +4255,7 @@
         "c182",
         "c182"
       ],
-      "pinyin_tone": "xīng xīng",
+      "pinyin_tone": "xīng xing",
       "pinyin_plain": "xingxing",
       "pos": "名词",
       "categories": [
@@ -4059,7 +4266,8 @@
       "chapter_first": "",
       "spanish": "estrella",
       "english": "star",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w209",
@@ -4078,7 +4286,8 @@
       "chapter_first": "",
       "spanish": "nube",
       "english": "cloud",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w210",
@@ -4097,7 +4306,8 @@
       "chapter_first": "",
       "spanish": "lluvia",
       "english": "rain",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w211",
@@ -4116,7 +4326,8 @@
       "chapter_first": "",
       "spanish": "nieve",
       "english": "snow",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w212",
@@ -4135,7 +4346,8 @@
       "chapter_first": "",
       "spanish": "viento",
       "english": "wind",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w213",
@@ -4154,7 +4366,8 @@
       "chapter_first": "",
       "spanish": "montaña",
       "english": "mountain",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w214",
@@ -4173,7 +4386,8 @@
       "chapter_first": "",
       "spanish": "río",
       "english": "river",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w215",
@@ -4192,7 +4406,8 @@
       "chapter_first": "",
       "spanish": "flor",
       "english": "flower",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w216",
@@ -4211,7 +4426,8 @@
       "chapter_first": "",
       "spanish": "árbol",
       "english": "tree",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w217",
@@ -4230,7 +4446,8 @@
       "chapter_first": "",
       "spanish": "hierba",
       "english": "grass",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w218",
@@ -4250,7 +4467,8 @@
       "chapter_first": "",
       "spanish": "tiempo",
       "english": "weather",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w219",
@@ -4269,7 +4487,8 @@
       "chapter_first": "",
       "spanish": "caluroso",
       "english": "hot",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w220",
@@ -4288,7 +4507,8 @@
       "chapter_first": "",
       "spanish": "frío",
       "english": "cold",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w221",
@@ -4308,7 +4528,8 @@
       "chapter_first": "",
       "spanish": "primavera",
       "english": "spring",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w222",
@@ -4328,7 +4549,8 @@
       "chapter_first": "",
       "spanish": "verano",
       "english": "summer",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w223",
@@ -4348,7 +4570,8 @@
       "chapter_first": "",
       "spanish": "otoño",
       "english": "autumn",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w224",
@@ -4368,7 +4591,8 @@
       "chapter_first": "",
       "spanish": "invierno",
       "english": "winter",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w225",
@@ -4388,7 +4612,8 @@
       "chapter_first": "",
       "spanish": "llover",
       "english": "to rain",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w226",
@@ -4408,7 +4633,8 @@
       "chapter_first": "",
       "spanish": "nevar",
       "english": "to snow",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w227",
@@ -4427,7 +4653,8 @@
       "chapter_first": "",
       "spanish": "mar",
       "english": "sea",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w228",
@@ -4446,7 +4673,8 @@
       "chapter_first": "",
       "spanish": "fuego",
       "english": "fire",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w229",
@@ -4465,7 +4693,8 @@
       "chapter_first": "",
       "spanish": "tierra",
       "english": "earth",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w230",
@@ -4485,7 +4714,8 @@
       "chapter_first": "",
       "spanish": "día soleado",
       "english": "sunny day",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w231",
@@ -4505,7 +4735,8 @@
       "chapter_first": "",
       "spanish": "mango",
       "english": "mango",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w232",
@@ -4525,7 +4756,8 @@
       "chapter_first": "",
       "spanish": "piña",
       "english": "pineapple",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w233",
@@ -4545,7 +4777,8 @@
       "chapter_first": "",
       "spanish": "limón",
       "english": "lemon",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w234",
@@ -4565,7 +4798,8 @@
       "chapter_first": "",
       "spanish": "cereza",
       "english": "cherry",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w235",
@@ -4574,7 +4808,7 @@
         "c269",
         "c044"
       ],
-      "pinyin_tone": "jú zǐ",
+      "pinyin_tone": "jú zi",
       "pinyin_plain": "juzi",
       "pos": "名词",
       "categories": [
@@ -4585,7 +4819,8 @@
       "chapter_first": "",
       "spanish": "mandarina",
       "english": "tangerine",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w236",
@@ -4594,7 +4829,7 @@
         "c270",
         "c044"
       ],
-      "pinyin_tone": "yòu zǐ",
+      "pinyin_tone": "yòu zi",
       "pinyin_plain": "youzi",
       "pos": "名词",
       "categories": [
@@ -4605,7 +4840,8 @@
       "chapter_first": "",
       "spanish": "pomelo",
       "english": "pomelo",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w237",
@@ -4626,7 +4862,8 @@
       "chapter_first": "",
       "spanish": "melón",
       "english": "cantaloupe",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w238",
@@ -4647,7 +4884,8 @@
       "chapter_first": "",
       "spanish": "kiwi",
       "english": "kiwi",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w239",
@@ -4656,7 +4894,7 @@
         "c274",
         "c044"
       ],
-      "pinyin_tone": "yē zǐ",
+      "pinyin_tone": "yē zi",
       "pinyin_plain": "yezi",
       "pos": "名词",
       "categories": [
@@ -4667,7 +4905,8 @@
       "chapter_first": "",
       "spanish": "coco",
       "english": "coconut",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w240",
@@ -4676,7 +4915,7 @@
         "c275",
         "c044"
       ],
-      "pinyin_tone": "zǎo zǐ",
+      "pinyin_tone": "zǎo zi",
       "pinyin_plain": "zaozi",
       "pos": "名词",
       "categories": [
@@ -4687,7 +4926,8 @@
       "chapter_first": "",
       "spanish": "azufaifa",
       "english": "jujube",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w241",
@@ -4696,7 +4936,7 @@
         "c276",
         "c277"
       ],
-      "pinyin_tone": "shí liú",
+      "pinyin_tone": "shí liu",
       "pinyin_plain": "shiliu",
       "pos": "名词",
       "categories": [
@@ -4707,7 +4947,8 @@
       "chapter_first": "",
       "spanish": "granada",
       "english": "pomegranate",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w242",
@@ -4727,7 +4968,8 @@
       "chapter_first": "",
       "spanish": "papaya",
       "english": "papaya",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w243",
@@ -4736,7 +4978,7 @@
         "c279",
         "c044"
       ],
-      "pinyin_tone": "lǐ zǐ",
+      "pinyin_tone": "lǐ zi",
       "pinyin_plain": "lizi",
       "pos": "名词",
       "categories": [
@@ -4747,7 +4989,8 @@
       "chapter_first": "",
       "spanish": "ciruela",
       "english": "plum",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w244",
@@ -4756,7 +4999,7 @@
         "c280",
         "c044"
       ],
-      "pinyin_tone": "xìng zǐ",
+      "pinyin_tone": "xìng zi",
       "pinyin_plain": "xingzi",
       "pos": "名词",
       "categories": [
@@ -4767,7 +5010,8 @@
       "chapter_first": "",
       "spanish": "albaricoque",
       "english": "apricot",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w245",
@@ -4787,7 +5031,8 @@
       "chapter_first": "",
       "spanish": "arándano",
       "english": "blueberry",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w246",
@@ -4807,7 +5052,8 @@
       "chapter_first": "",
       "spanish": "durián",
       "english": "durian",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w247",
@@ -4828,7 +5074,8 @@
       "chapter_first": "",
       "spanish": "pitahaya",
       "english": "dragon fruit",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w248",
@@ -4848,7 +5095,8 @@
       "chapter_first": "",
       "spanish": "lichi",
       "english": "lychee",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w249",
@@ -4868,7 +5116,8 @@
       "chapter_first": "",
       "spanish": "longan",
       "english": "longan",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w250",
@@ -4888,7 +5137,8 @@
       "chapter_first": "",
       "spanish": "caqui",
       "english": "persimmon",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w251",
@@ -4897,7 +5147,7 @@
         "c286",
         "c287"
       ],
-      "pinyin_tone": "gān zhè",
+      "pinyin_tone": "gān zhe",
       "pinyin_plain": "ganzhe",
       "pos": "名词",
       "categories": [
@@ -4908,7 +5158,8 @@
       "chapter_first": "",
       "spanish": "caña de azúcar",
       "english": "sugarcane",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w252",
@@ -4928,7 +5179,8 @@
       "chapter_first": "",
       "spanish": "león",
       "english": "lion",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w253",
@@ -4948,7 +5200,8 @@
       "chapter_first": "",
       "spanish": "ratón",
       "english": "mouse",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w254",
@@ -4968,7 +5221,8 @@
       "chapter_first": "",
       "spanish": "rana",
       "english": "frog",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w255",
@@ -4987,7 +5241,8 @@
       "chapter_first": "",
       "spanish": "serpiente",
       "english": "snake",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w256",
@@ -5007,7 +5262,8 @@
       "chapter_first": "",
       "spanish": "tortuga",
       "english": "turtle",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w257",
@@ -5027,7 +5283,8 @@
       "chapter_first": "",
       "spanish": "abeja",
       "english": "bee",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w258",
@@ -5047,7 +5304,8 @@
       "chapter_first": "",
       "spanish": "mariposa",
       "english": "butterfly",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w259",
@@ -5066,7 +5324,8 @@
       "chapter_first": "",
       "spanish": "ganso",
       "english": "goose",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w260",
@@ -5085,7 +5344,8 @@
       "chapter_first": "",
       "spanish": "oso",
       "english": "bear",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w261",
@@ -5105,7 +5365,8 @@
       "chapter_first": "",
       "spanish": "huevo de ave",
       "english": "bird egg",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w262",
@@ -5125,7 +5386,8 @@
       "chapter_first": "",
       "spanish": "gatito",
       "english": "kitten",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w263",
@@ -5145,7 +5407,8 @@
       "chapter_first": "",
       "spanish": "perrito",
       "english": "puppy",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w264",
@@ -5165,7 +5428,8 @@
       "chapter_first": "",
       "spanish": "cocinar",
       "english": "to cook",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w265",
@@ -5174,7 +5438,7 @@
         "c241",
         "c241"
       ],
-      "pinyin_tone": "tài tài",
+      "pinyin_tone": "tài tai",
       "pinyin_plain": "taitai",
       "pos": "名词",
       "categories": [
@@ -5185,7 +5449,8 @@
       "chapter_first": "",
       "spanish": "señora",
       "english": "Mrs. / wife",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w266",
@@ -5195,8 +5460,8 @@
         "c134",
         "c135"
       ],
-      "pinyin_tone": "nǚ péng yǒu",
-      "pinyin_plain": "nüpengyou",
+      "pinyin_tone": "nǚ péng you",
+      "pinyin_plain": "nvpengyou",
       "pos": "名词",
       "categories": [
         "家庭-称谓"
@@ -5206,7 +5471,8 @@
       "chapter_first": "",
       "spanish": "novia",
       "english": "girlfriend",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w267",
@@ -5228,7 +5494,8 @@
       "chapter_first": "",
       "spanish": "hermanos mayores",
       "english": "older siblings",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w268",
@@ -5248,7 +5515,8 @@
       "chapter_first": "",
       "spanish": "director",
       "english": "principal",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w269",
@@ -5268,7 +5536,8 @@
       "chapter_first": "",
       "spanish": "este año",
       "english": "this year",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w270",
@@ -5289,7 +5558,8 @@
       "chapter_first": "",
       "spanish": "lunes",
       "english": "Monday",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w271",
@@ -5310,7 +5580,8 @@
       "chapter_first": "",
       "spanish": "martes",
       "english": "Tuesday",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w272",
@@ -5331,7 +5602,8 @@
       "chapter_first": "",
       "spanish": "miércoles",
       "english": "Wednesday",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w273",
@@ -5352,7 +5624,8 @@
       "chapter_first": "",
       "spanish": "jueves",
       "english": "Thursday",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w274",
@@ -5373,7 +5646,8 @@
       "chapter_first": "",
       "spanish": "viernes",
       "english": "Friday",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w275",
@@ -5394,7 +5668,8 @@
       "chapter_first": "",
       "spanish": "sábado",
       "english": "Saturday",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w276",
@@ -5415,7 +5690,8 @@
       "chapter_first": "",
       "spanish": "domingo",
       "english": "Sunday",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w277",
@@ -5435,7 +5711,8 @@
       "chapter_first": "",
       "spanish": "naranja",
       "english": "orange",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w278",
@@ -5456,7 +5733,8 @@
       "chapter_first": "",
       "spanish": "cuenco de arroz",
       "english": "rice bowl",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w279",
@@ -5476,7 +5754,8 @@
       "chapter_first": "",
       "spanish": "piedra",
       "english": "stone",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w280",
@@ -5485,7 +5764,7 @@
         "c065",
         "c028"
       ],
-      "pinyin_tone": "dà rén",
+      "pinyin_tone": "dà ren",
       "pinyin_plain": "daren",
       "pos": "名词",
       "categories": [
@@ -5496,7 +5775,8 @@
       "chapter_first": "",
       "spanish": "adulto",
       "english": "adult",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w281",
@@ -5516,7 +5796,8 @@
       "chapter_first": "",
       "spanish": "niño pequeño",
       "english": "small child",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w282",
@@ -5536,7 +5817,8 @@
       "chapter_first": "",
       "spanish": "buena persona",
       "english": "good person",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w283",
@@ -5556,7 +5838,8 @@
       "chapter_first": "",
       "spanish": "de día",
       "english": "daytime",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w284",
@@ -5576,7 +5859,8 @@
       "chapter_first": "",
       "spanish": "en el cielo",
       "english": "in the sky",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w285",
@@ -5596,7 +5880,8 @@
       "chapter_first": "",
       "spanish": "entrada",
       "english": "doorway",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w286",
@@ -5616,7 +5901,8 @@
       "chapter_first": "",
       "spanish": "abrir la boca",
       "english": "to open one's mouth",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w287",
@@ -5636,7 +5922,8 @@
       "chapter_first": "",
       "spanish": "volcán",
       "english": "volcano",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w288",
@@ -5656,7 +5943,8 @@
       "chapter_first": "",
       "spanish": "paisaje",
       "english": "landscape",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w289",
@@ -5676,7 +5964,8 @@
       "chapter_first": "",
       "spanish": "agua del río",
       "english": "river water",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w290",
@@ -5696,7 +5985,8 @@
       "chapter_first": "",
       "spanish": "agua de lluvia",
       "english": "rainwater",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w291",
@@ -5716,7 +6006,8 @@
       "chapter_first": "",
       "spanish": "muñeco de nieve",
       "english": "snowman",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w292",
@@ -5736,7 +6027,8 @@
       "chapter_first": "",
       "spanish": "carne de vaca",
       "english": "beef",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w293",
@@ -5756,7 +6048,8 @@
       "chapter_first": "",
       "spanish": "carne de oveja",
       "english": "mutton",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w294",
@@ -5776,7 +6069,8 @@
       "chapter_first": "",
       "spanish": "carne de cerdo",
       "english": "pork",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w295",
@@ -5796,7 +6090,8 @@
       "chapter_first": "",
       "spanish": "carne de pollo",
       "english": "chicken",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w296",
@@ -5816,7 +6111,8 @@
       "chapter_first": "",
       "spanish": "carne de pescado",
       "english": "fish meat",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w297",
@@ -5836,7 +6132,8 @@
       "chapter_first": "",
       "spanish": "escuela primaria",
       "english": "elementary school",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w298",
@@ -5856,7 +6153,8 @@
       "chapter_first": "",
       "spanish": "escuela secundaria",
       "english": "middle school",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w299",
@@ -5876,7 +6174,8 @@
       "chapter_first": "",
       "spanish": "universidad",
       "english": "university",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w300",
@@ -5896,7 +6195,8 @@
       "chapter_first": "",
       "spanish": "teléfono",
       "english": "telephone",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
     },
     {
       "id": "w301",
@@ -5916,7 +6216,2385 @@
       "chapter_first": "",
       "spanish": "hola",
       "english": "hello",
-      "game_ready": true
+      "game_ready": true,
+      "example": ""
+    },
+    {
+      "id": "w302",
+      "word": "我们",
+      "char_ids": [
+        "c005",
+        "c009"
+      ],
+      "pinyin_tone": "wǒ men",
+      "pinyin_plain": "women",
+      "pos": "代词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 302,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "nosotros",
+      "english": "we",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "我们是学生。 | Wǒ men shì xué sheng. | Nosotros somos estudiantes. | We are students."
+    },
+    {
+      "id": "w303",
+      "word": "家",
+      "char_ids": [
+        "c103"
+      ],
+      "pinyin_tone": "jiā",
+      "pinyin_plain": "jia",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 303,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "hogar",
+      "english": "home",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "我在家。 | Wǒ zài jiā. | Estoy en casa. | I am at home."
+    },
+    {
+      "id": "w304",
+      "word": "钱",
+      "char_ids": [
+        "c390"
+      ],
+      "pinyin_tone": "qián",
+      "pinyin_plain": "qian",
+      "pos": "名词",
+      "categories": [
+        "生活-购物"
+      ],
+      "freq_rank": 304,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "dinero",
+      "english": "money",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "我有钱。 | Wǒ yǒu qián. | Tengo dinero. | I have money."
+    },
+    {
+      "id": "w305",
+      "word": "衣服",
+      "char_ids": [
+        "c395",
+        "c368"
+      ],
+      "pinyin_tone": "yī fu",
+      "pinyin_plain": "yifu",
+      "pos": "名词",
+      "categories": [
+        "生活-衣物"
+      ],
+      "freq_rank": 305,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "ropa",
+      "english": "clothes",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "我想买衣服。 | Wǒ xiǎng mǎi yī fu. | Quiero comprar ropa. | I want to buy clothes."
+    },
+    {
+      "id": "w306",
+      "word": "喜欢",
+      "char_ids": [
+        "c394",
+        "c404"
+      ],
+      "pinyin_tone": "xǐ huan",
+      "pinyin_plain": "xihuan",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 306,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "gustar",
+      "english": "to like",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "我喜欢苹果。 | Wǒ xǐ huan píng guǒ. | Me gustan las manzanas. | I like apples."
+    },
+    {
+      "id": "w307",
+      "word": "谢谢",
+      "char_ids": [
+        "c422",
+        "c422"
+      ],
+      "pinyin_tone": "xiè xie",
+      "pinyin_plain": "xiexie",
+      "pos": "常用语",
+      "categories": [
+        "日常用语"
+      ],
+      "freq_rank": 307,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "gracias",
+      "english": "thank you",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "谢谢你！ | Xiè xie nǐ! | ¡Gracias! | Thank you!"
+    },
+    {
+      "id": "w308",
+      "word": "东西",
+      "char_ids": [
+        "c347",
+        "c037"
+      ],
+      "pinyin_tone": "dōng xi",
+      "pinyin_plain": "dongxi",
+      "pos": "名词",
+      "categories": [
+        "生活-购物"
+      ],
+      "freq_rank": 308,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "cosa",
+      "english": "thing",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "我想买东西。 | Wǒ xiǎng mǎi dōng xi. | Quiero comprar cosas. | I want to buy things."
+    },
+    {
+      "id": "w309",
+      "word": "名字",
+      "char_ids": [
+        "c353",
+        "c151"
+      ],
+      "pinyin_tone": "míng zi",
+      "pinyin_plain": "mingzi",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 309,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "nombre",
+      "english": "name",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "请写你的名字。 | Qǐng xiě nǐ de míng zi. | Por favor, escribe tu nombre. | Please write your name."
+    },
+    {
+      "id": "w310",
+      "word": "同学",
+      "char_ids": [
+        "c311",
+        "c090"
+      ],
+      "pinyin_tone": "tóng xué",
+      "pinyin_plain": "tongxue",
+      "pos": "名词",
+      "categories": [
+        "学校-日常"
+      ],
+      "freq_rank": 310,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "compañero de clase",
+      "english": "classmate",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "她是我的同学。 | Tā shì wǒ de tóng xué. | Ella es mi compañera de clase. | She is my classmate."
+    },
+    {
+      "id": "w311",
+      "word": "中文",
+      "char_ids": [
+        "c032",
+        "c328"
+      ],
+      "pinyin_tone": "zhōng wén",
+      "pinyin_plain": "zhongwen",
+      "pos": "名词",
+      "categories": [
+        "学校-日常"
+      ],
+      "freq_rank": 311,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "chino (idioma)",
+      "english": "Chinese (language)",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "我学中文。 | Wǒ xué zhōng wén. | Estudio chino. | I study Chinese."
+    },
+    {
+      "id": "w312",
+      "word": "唱歌",
+      "char_ids": [
+        "c417",
+        "c412"
+      ],
+      "pinyin_tone": "chàng gē",
+      "pinyin_plain": "changge",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 312,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "cantar",
+      "english": "to sing",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "我会唱歌。 | Wǒ huì chàng gē. | Sé cantar. | I can sing."
+    },
+    {
+      "id": "w313",
+      "word": "高兴",
+      "char_ids": [
+        "c203",
+        "c375"
+      ],
+      "pinyin_tone": "gāo xìng",
+      "pinyin_plain": "gaoxing",
+      "pos": "形容词",
+      "categories": [
+        "感受"
+      ],
+      "freq_rank": 313,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "feliz",
+      "english": "happy",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "我今天很高兴。 | Wǒ jīn tiān hěn gāo xìng. | Hoy estoy muy feliz. | I am very happy today."
+    },
+    {
+      "id": "w314",
+      "word": "个",
+      "char_ids": [
+        "c301"
+      ],
+      "pinyin_tone": "gè",
+      "pinyin_plain": "ge",
+      "pos": "量词",
+      "categories": [
+        "量词"
+      ],
+      "freq_rank": 314,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "clasificador general",
+      "english": "general measure word",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "我想买三个苹果。 | Wǒ xiǎng mǎi sān gè píng guǒ. | Quiero comprar tres manzanas. | I want to buy three apples."
+    },
+    {
+      "id": "w315",
+      "word": "本",
+      "char_ids": [
+        "c137"
+      ],
+      "pinyin_tone": "běn",
+      "pinyin_plain": "ben",
+      "pos": "量词",
+      "categories": [
+        "量词"
+      ],
+      "freq_rank": 315,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "clasificador para libros",
+      "english": "measure word for books",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "我有两本书。 | Wǒ yǒu liǎng běn shū. | Tengo dos libros. | I have two books."
+    },
+    {
+      "id": "w316",
+      "word": "这里",
+      "char_ids": [
+        "c010",
+        "c309"
+      ],
+      "pinyin_tone": "zhè lǐ",
+      "pinyin_plain": "zheli",
+      "pos": "方位词",
+      "categories": [
+        "方位与地点"
+      ],
+      "freq_rank": 316,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "aquí",
+      "english": "here",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "学校在这里。 | Xué xiào zài zhè lǐ. | La escuela está aquí. | The school is here."
+    },
+    {
+      "id": "w317",
+      "word": "哪里",
+      "char_ids": [
+        "c386",
+        "c309"
+      ],
+      "pinyin_tone": "nǎ lǐ",
+      "pinyin_plain": "nali",
+      "pos": "代词",
+      "categories": [
+        "方位与地点"
+      ],
+      "freq_rank": 317,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "dónde",
+      "english": "where",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "学校在哪里？ | Xué xiào zài nǎ lǐ? | ¿Dónde está la escuela? | Where is the school?"
+    },
+    {
+      "id": "w318",
+      "word": "房子",
+      "char_ids": [
+        "c384",
+        "c044"
+      ],
+      "pinyin_tone": "fáng zi",
+      "pinyin_plain": "fangzi",
+      "pos": "名词",
+      "categories": [
+        "家庭-住所"
+      ],
+      "freq_rank": 318,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "casa",
+      "english": "house",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "这是我的房子。 | Zhè shì wǒ de fáng zi. | Esta es mi casa. | This is my house."
+    },
+    {
+      "id": "w319",
+      "word": "房间",
+      "char_ids": [
+        "c384",
+        "c326"
+      ],
+      "pinyin_tone": "fáng jiān",
+      "pinyin_plain": "fangjian",
+      "pos": "名词",
+      "categories": [
+        "家庭-住所"
+      ],
+      "freq_rank": 319,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "habitación",
+      "english": "room",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "我的房间很小。 | Wǒ de fáng jiān hěn xiǎo. | Mi habitación es muy pequeña. | My room is small."
+    },
+    {
+      "id": "w320",
+      "word": "门",
+      "char_ids": [
+        "c105"
+      ],
+      "pinyin_tone": "mén",
+      "pinyin_plain": "men",
+      "pos": "名词",
+      "categories": [
+        "家庭-住所"
+      ],
+      "freq_rank": 320,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "puerta",
+      "english": "door",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "门在哪里？ | Mén zài nǎ lǐ? | ¿Dónde está la puerta? | Where is the door?"
+    },
+    {
+      "id": "w321",
+      "word": "床",
+      "char_ids": [
+        "c099"
+      ],
+      "pinyin_tone": "chuáng",
+      "pinyin_plain": "chuang",
+      "pos": "名词",
+      "categories": [
+        "家庭-住所"
+      ],
+      "freq_rank": 321,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "cama",
+      "english": "bed",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "我的床很大。 | Wǒ de chuáng hěn dà. | Mi cama es muy grande. | My bed is very big."
+    },
+    {
+      "id": "w322",
+      "word": "干净",
+      "char_ids": [
+        "c349",
+        "c428"
+      ],
+      "pinyin_tone": "gān jìng",
+      "pinyin_plain": "ganjing",
+      "pos": "形容词",
+      "categories": [
+        "日常描述"
+      ],
+      "freq_rank": 322,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "limpio",
+      "english": "clean",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "我的手很干净。 | Wǒ de shǒu hěn gān jìng. | Mis manos están limpias. | My hands are clean."
+    },
+    {
+      "id": "w323",
+      "word": "商店",
+      "char_ids": [
+        "c360",
+        "c421"
+      ],
+      "pinyin_tone": "shāng diàn",
+      "pinyin_plain": "shangdian",
+      "pos": "名词",
+      "categories": [
+        "生活-购物"
+      ],
+      "freq_rank": 323,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "tienda",
+      "english": "store",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "我去商店。 | Wǒ qù shāng diàn. | Voy a la tienda. | I am going to the store."
+    },
+    {
+      "id": "w324",
+      "word": "包",
+      "char_ids": [
+        "c142"
+      ],
+      "pinyin_tone": "bāo",
+      "pinyin_plain": "bao",
+      "pos": "名词",
+      "categories": [
+        "生活-日常物品"
+      ],
+      "freq_rank": 324,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "bolsa",
+      "english": "bag",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "这是我的包。 | Zhè shì wǒ de bāo. | Esta es mi bolsa. | This is my bag."
+    },
+    {
+      "id": "w325",
+      "word": "钱包",
+      "char_ids": [
+        "c390",
+        "c142"
+      ],
+      "pinyin_tone": "qián bāo",
+      "pinyin_plain": "qianbao",
+      "pos": "名词",
+      "categories": [
+        "生活-购物"
+      ],
+      "freq_rank": 325,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "billetera",
+      "english": "wallet",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "钱包在这里。 | Qián bāo zài zhè lǐ. | La billetera está aquí. | The wallet is here."
+    },
+    {
+      "id": "w326",
+      "word": "多少",
+      "char_ids": [
+        "c310",
+        "c342"
+      ],
+      "pinyin_tone": "duō shao",
+      "pinyin_plain": "duoshao",
+      "pos": "代词",
+      "categories": [
+        "生活-购物"
+      ],
+      "freq_rank": 326,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "cuánto",
+      "english": "how much",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "这些苹果多少钱？ | Zhè xiē píng guǒ duō shao qián? | ¿Cuánto cuestan estas manzanas? | How much do these apples cost?"
+    },
+    {
+      "id": "w327",
+      "word": "杯",
+      "char_ids": [
+        "c239"
+      ],
+      "pinyin_tone": "bēi",
+      "pinyin_plain": "bei",
+      "pos": "量词",
+      "categories": [
+        "量词"
+      ],
+      "freq_rank": 327,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "vaso / taza (medida)",
+      "english": "glass / cup (measure)",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "我想喝一杯茶。 | Wǒ xiǎng hē yī bēi chá. | Quiero tomar una taza de té. | I want to drink a cup of tea."
+    },
+    {
+      "id": "w328",
+      "word": "块",
+      "char_ids": [
+        "c398"
+      ],
+      "pinyin_tone": "kuài",
+      "pinyin_plain": "kuai",
+      "pos": "量词",
+      "categories": [
+        "量词"
+      ],
+      "freq_rank": 328,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "trozo",
+      "english": "piece",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "我想买两块糖。 | Wǒ xiǎng mǎi liǎng kuài táng. | Quiero comprar dos caramelos. | I want to buy two candies."
+    },
+    {
+      "id": "w329",
+      "word": "手机",
+      "char_ids": [
+        "c102",
+        "c332"
+      ],
+      "pinyin_tone": "shǒu jī",
+      "pinyin_plain": "shouji",
+      "pos": "名词",
+      "categories": [
+        "生活-日常物品"
+      ],
+      "freq_rank": 329,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "celular",
+      "english": "cell phone",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "我的手机在家。 | Wǒ de shǒu jī zài jiā. | Mi celular está en casa. | My cell phone is at home."
+    },
+    {
+      "id": "w330",
+      "word": "电视",
+      "char_ids": [
+        "c152",
+        "c374"
+      ],
+      "pinyin_tone": "diàn shì",
+      "pinyin_plain": "dianshi",
+      "pos": "名词",
+      "categories": [
+        "生活-日常物品"
+      ],
+      "freq_rank": 330,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "televisión",
+      "english": "television",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "我不看电视。 | Wǒ bù kàn diàn shì. | No veo televisión. | I don't watch television."
+    },
+    {
+      "id": "w331",
+      "word": "电影",
+      "char_ids": [
+        "c152",
+        "c359"
+      ],
+      "pinyin_tone": "diàn yǐng",
+      "pinyin_plain": "dianying",
+      "pos": "名词",
+      "categories": [
+        "日常娱乐"
+      ],
+      "freq_rank": 331,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "película",
+      "english": "movie",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "我们看电影。 | Wǒ men kàn diàn yǐng. | Vemos una película. | We watch a movie."
+    },
+    {
+      "id": "w332",
+      "word": "汽车",
+      "char_ids": [
+        "c419",
+        "c362"
+      ],
+      "pinyin_tone": "qì chē",
+      "pinyin_plain": "qiche",
+      "pos": "名词",
+      "categories": [
+        "交通"
+      ],
+      "freq_rank": 332,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "carro",
+      "english": "car",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "这是爸爸的汽车。 | Zhè shì bà ba de qì chē. | Este es el carro de papá. | This is Dad's car."
+    },
+    {
+      "id": "w333",
+      "word": "火车",
+      "char_ids": [
+        "c260",
+        "c362"
+      ],
+      "pinyin_tone": "huǒ chē",
+      "pinyin_plain": "huoche",
+      "pos": "名词",
+      "categories": [
+        "交通"
+      ],
+      "freq_rank": 333,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "tren",
+      "english": "train",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "我想坐火车。 | Wǒ xiǎng zuò huǒ chē. | Quiero tomar el tren. | I want to take the train."
+    },
+    {
+      "id": "w334",
+      "word": "飞机",
+      "char_ids": [
+        "c381",
+        "c332"
+      ],
+      "pinyin_tone": "fēi jī",
+      "pinyin_plain": "feiji",
+      "pos": "名词",
+      "categories": [
+        "交通"
+      ],
+      "freq_rank": 334,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "avión",
+      "english": "airplane",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "我看见飞机。 | Wǒ kàn jiàn fēi jī. | Veo un avión. | I see an airplane."
+    },
+    {
+      "id": "w335",
+      "word": "开车",
+      "char_ids": [
+        "c083",
+        "c362"
+      ],
+      "pinyin_tone": "kāi chē",
+      "pinyin_plain": "kaiche",
+      "pos": "动词",
+      "categories": [
+        "交通"
+      ],
+      "freq_rank": 335,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "manejar",
+      "english": "to drive",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "妈妈会开车。 | Mā ma huì kāi chē. | Mamá sabe manejar. | Mom can drive."
+    },
+    {
+      "id": "w336",
+      "word": "医院",
+      "char_ids": [
+        "c399",
+        "c379"
+      ],
+      "pinyin_tone": "yī yuàn",
+      "pinyin_plain": "yiyuan",
+      "pos": "名词",
+      "categories": [
+        "健康"
+      ],
+      "freq_rank": 336,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "hospital",
+      "english": "hospital",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "医院在哪里？ | Yī yuàn zài nǎ lǐ? | ¿Dónde está el hospital? | Where is the hospital?"
+    },
+    {
+      "id": "w337",
+      "word": "医生",
+      "char_ids": [
+        "c399",
+        "c133"
+      ],
+      "pinyin_tone": "yī shēng",
+      "pinyin_plain": "yisheng",
+      "pos": "名词",
+      "categories": [
+        "健康"
+      ],
+      "freq_rank": 337,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "médico",
+      "english": "doctor",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "他是医生。 | Tā shì yī shēng. | Él es médico. | He is a doctor."
+    },
+    {
+      "id": "w338",
+      "word": "上课",
+      "char_ids": [
+        "c030",
+        "c148"
+      ],
+      "pinyin_tone": "shàng kè",
+      "pinyin_plain": "shangke",
+      "pos": "动词",
+      "categories": [
+        "学校-日常"
+      ],
+      "freq_rank": 338,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "tener clase",
+      "english": "to attend class",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "我们上午上课。 | Wǒ men shàng wǔ shàng kè. | Tenemos clase por la mañana. | We have class in the morning."
+    },
+    {
+      "id": "w339",
+      "word": "课本",
+      "char_ids": [
+        "c148",
+        "c137"
+      ],
+      "pinyin_tone": "kè běn",
+      "pinyin_plain": "keben",
+      "pos": "名词",
+      "categories": [
+        "学校-日常"
+      ],
+      "freq_rank": 339,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "libro de texto",
+      "english": "textbook",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "请打开课本。 | Qǐng dǎ kāi kè běn. | Por favor, abre el libro de texto. | Please open the textbook."
+    },
+    {
+      "id": "w340",
+      "word": "认识",
+      "char_ids": [
+        "c344",
+        "c351"
+      ],
+      "pinyin_tone": "rèn shi",
+      "pinyin_plain": "renshi",
+      "pos": "动词",
+      "categories": [
+        "学校-日常"
+      ],
+      "freq_rank": 340,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "conocer",
+      "english": "to know (a person)",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "我认识你的哥哥。 | Wǒ rèn shi nǐ de gē ge. | Conozco a tu hermano mayor. | I know your older brother."
+    },
+    {
+      "id": "w341",
+      "word": "知道",
+      "char_ids": [
+        "c338",
+        "c324"
+      ],
+      "pinyin_tone": "zhī dào",
+      "pinyin_plain": "zhidao",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 341,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "saber",
+      "english": "to know (a fact)",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "我不知道。 | Wǒ bù zhī dào. | No lo sé. | I don't know."
+    },
+    {
+      "id": "w342",
+      "word": "看见",
+      "char_ids": [
+        "c070",
+        "c335"
+      ],
+      "pinyin_tone": "kàn jiàn",
+      "pinyin_plain": "kanjian",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 342,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "ver",
+      "english": "to see",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "我看见一只鸟。 | Wǒ kàn jiàn yī zhī niǎo. | Veo un pájaro. | I see a bird."
+    },
+    {
+      "id": "w343",
+      "word": "打球",
+      "char_ids": [
+        "c346",
+        "c385"
+      ],
+      "pinyin_tone": "dǎ qiú",
+      "pinyin_plain": "daqiu",
+      "pos": "动词",
+      "categories": [
+        "运动"
+      ],
+      "freq_rank": 343,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "jugar a la pelota",
+      "english": "to play ball",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "弟弟喜欢打球。 | Dì di xǐ huan dǎ qiú. | A mi hermano menor le gusta jugar a la pelota. | My younger brother likes playing ball."
+    },
+    {
+      "id": "w344",
+      "word": "新",
+      "char_ids": [
+        "c331"
+      ],
+      "pinyin_tone": "xīn",
+      "pinyin_plain": "xin",
+      "pos": "形容词",
+      "categories": [
+        "日常描述"
+      ],
+      "freq_rank": 344,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "nuevo",
+      "english": "new",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "这是新书包。 | Zhè shì xīn shū bāo. | Esta es una mochila nueva. | This is a new schoolbag."
+    },
+    {
+      "id": "w345",
+      "word": "贵",
+      "char_ids": [
+        "c415"
+      ],
+      "pinyin_tone": "guì",
+      "pinyin_plain": "gui",
+      "pos": "形容词",
+      "categories": [
+        "生活-购物"
+      ],
+      "freq_rank": 345,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "caro",
+      "english": "expensive",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "这个太贵了。 | Zhè ge tài guì le. | Esto es demasiado caro. | This is too expensive."
+    },
+    {
+      "id": "w346",
+      "word": "好看",
+      "char_ids": [
+        "c029",
+        "c070"
+      ],
+      "pinyin_tone": "hǎo kàn",
+      "pinyin_plain": "haokan",
+      "pos": "形容词",
+      "categories": [
+        "日常描述"
+      ],
+      "freq_rank": 346,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "bonito",
+      "english": "good-looking",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "这朵花很好看。 | Zhè duǒ huā hěn hǎo kàn. | Esta flor es muy bonita. | This flower is very pretty."
+    },
+    {
+      "id": "w347",
+      "word": "地图",
+      "char_ids": [
+        "c302",
+        "c366"
+      ],
+      "pinyin_tone": "dì tú",
+      "pinyin_plain": "ditu",
+      "pos": "名词",
+      "categories": [
+        "交通"
+      ],
+      "freq_rank": 347,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "mapa",
+      "english": "map",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "这是我的地图。 | Zhè shì wǒ de dì tú. | Este es mi mapa. | This is my map."
+    },
+    {
+      "id": "w348",
+      "word": "书店",
+      "char_ids": [
+        "c106",
+        "c421"
+      ],
+      "pinyin_tone": "shū diàn",
+      "pinyin_plain": "shudian",
+      "pos": "名词",
+      "categories": [
+        "生活-购物"
+      ],
+      "freq_rank": 348,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "librería",
+      "english": "bookstore",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "书店在哪里？ | Shū diàn zài nǎ lǐ? | ¿Dónde está la librería? | Where is the bookstore?"
+    },
+    {
+      "id": "w349",
+      "word": "商场",
+      "char_ids": [
+        "c360",
+        "c348"
+      ],
+      "pinyin_tone": "shāng chǎng",
+      "pinyin_plain": "shangchang",
+      "pos": "名词",
+      "categories": [
+        "生活-购物"
+      ],
+      "freq_rank": 349,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "centro comercial",
+      "english": "shopping mall",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "我们去商场。 | Wǒ men qù shāng chǎng. | Vamos al centro comercial. | We are going to the shopping mall."
+    },
+    {
+      "id": "w350",
+      "word": "洗手间",
+      "char_ids": [
+        "c091",
+        "c102",
+        "c326"
+      ],
+      "pinyin_tone": "xǐ shǒu jiān",
+      "pinyin_plain": "xishoujian",
+      "pos": "名词",
+      "categories": [
+        "公共场所"
+      ],
+      "freq_rank": 350,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "baño",
+      "english": "restroom",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "洗手间在哪里？ | Xǐ shǒu jiān zài nǎ lǐ? | ¿Dónde está el baño? | Where is the restroom?"
+    },
+    {
+      "id": "w351",
+      "word": "图书馆",
+      "char_ids": [
+        "c366",
+        "c106",
+        "c426"
+      ],
+      "pinyin_tone": "tú shū guǎn",
+      "pinyin_plain": "tushuguan",
+      "pos": "名词",
+      "categories": [
+        "学校-日常"
+      ],
+      "freq_rank": 351,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "biblioteca",
+      "english": "library",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "我在图书馆看书。 | Wǒ zài tú shū guǎn kàn shū. | Leo en la biblioteca. | I read in the library."
+    },
+    {
+      "id": "w352",
+      "word": "考试",
+      "char_ids": [
+        "c383",
+        "c392"
+      ],
+      "pinyin_tone": "kǎo shì",
+      "pinyin_plain": "kaoshi",
+      "pos": "名词",
+      "categories": [
+        "学校-日常"
+      ],
+      "freq_rank": 352,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "examen",
+      "english": "exam",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "明天有考试。 | Míng tiān yǒu kǎo shì. | Mañana hay examen. | There is an exam tomorrow."
+    },
+    {
+      "id": "w353",
+      "word": "明年",
+      "char_ids": [
+        "c171",
+        "c179"
+      ],
+      "pinyin_tone": "míng nián",
+      "pinyin_plain": "mingnian",
+      "pos": "时间词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 353,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "el próximo año",
+      "english": "next year",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "明年我十岁。 | Míng nián wǒ shí suì. | El próximo año tendré diez años. | Next year I will be ten."
+    },
+    {
+      "id": "w354",
+      "word": "去年",
+      "char_ids": [
+        "c086",
+        "c179"
+      ],
+      "pinyin_tone": "qù nián",
+      "pinyin_plain": "qunian",
+      "pos": "时间词",
+      "categories": [
+        "时间与数字"
+      ],
+      "freq_rank": 354,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "el año pasado",
+      "english": "last year",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "我去年在这里。 | Wǒ qù nián zài zhè lǐ. | El año pasado estuve aquí. | I was here last year."
+    },
+    {
+      "id": "w355",
+      "word": "告诉",
+      "char_ids": [
+        "c378",
+        "c414"
+      ],
+      "pinyin_tone": "gào su",
+      "pinyin_plain": "gaosu",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 355,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "decir",
+      "english": "to tell",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "请告诉我。 | Qǐng gào su wǒ. | Por favor, dime. | Please tell me."
+    },
+    {
+      "id": "w356",
+      "word": "回答",
+      "char_ids": [
+        "c087",
+        "c406"
+      ],
+      "pinyin_tone": "huí dá",
+      "pinyin_plain": "huida",
+      "pos": "动词",
+      "categories": [
+        "学校-日常"
+      ],
+      "freq_rank": 356,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "responder",
+      "english": "to answer",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "请你回答。 | Qǐng nǐ huí dá. | Por favor, responde. | Please answer."
+    },
+    {
+      "id": "w357",
+      "word": "帮忙",
+      "char_ids": [
+        "c403",
+        "c407"
+      ],
+      "pinyin_tone": "bāng máng",
+      "pinyin_plain": "bangmang",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 357,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "ayudar",
+      "english": "to help out",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "请你来帮忙。 | Qǐng nǐ lái bāng máng. | Por favor, ven a ayudar. | Please come and help."
+    },
+    {
+      "id": "w358",
+      "word": "下班",
+      "char_ids": [
+        "c031",
+        "c402"
+      ],
+      "pinyin_tone": "xià bān",
+      "pinyin_plain": "xiaban",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 358,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "salir del trabajo",
+      "english": "to finish work",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "爸爸下午下班。 | Bà ba xià wǔ xià bān. | Papá sale del trabajo por la tarde. | Dad finishes work in the afternoon."
+    },
+    {
+      "id": "w359",
+      "word": "打电话",
+      "char_ids": [
+        "c346",
+        "c152",
+        "c107"
+      ],
+      "pinyin_tone": "dǎ diàn huà",
+      "pinyin_plain": "dadianhua",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 359,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "llamar por teléfono",
+      "english": "to make a phone call",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "我给妈妈打电话。 | Wǒ gěi mā ma dǎ diàn huà. | Llamo a mamá por teléfono. | I call Mom on the phone."
+    },
+    {
+      "id": "w360",
+      "word": "生气",
+      "char_ids": [
+        "c133",
+        "c252"
+      ],
+      "pinyin_tone": "shēng qì",
+      "pinyin_plain": "shengqi",
+      "pos": "动词",
+      "categories": [
+        "感受"
+      ],
+      "freq_rank": 360,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "enojarse",
+      "english": "to get angry",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "妈妈生气了。 | Mā ma shēng qì le. | Mamá se enojó. | Mom got angry."
+    },
+    {
+      "id": "w361",
+      "word": "忙",
+      "char_ids": [
+        "c407"
+      ],
+      "pinyin_tone": "máng",
+      "pinyin_plain": "mang",
+      "pos": "形容词",
+      "categories": [
+        "感受"
+      ],
+      "freq_rank": 361,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "ocupado",
+      "english": "busy",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "我今天很忙。 | Wǒ jīn tiān hěn máng. | Hoy estoy muy ocupado. | I am very busy today."
+    },
+    {
+      "id": "w362",
+      "word": "累",
+      "char_ids": [
+        "c423"
+      ],
+      "pinyin_tone": "lèi",
+      "pinyin_plain": "lei",
+      "pos": "形容词",
+      "categories": [
+        "感受"
+      ],
+      "freq_rank": 362,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "cansado",
+      "english": "tired",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "我很累。 | Wǒ hěn lèi. | Estoy muy cansado. | I am very tired."
+    },
+    {
+      "id": "w363",
+      "word": "左边",
+      "char_ids": [
+        "c400",
+        "c355"
+      ],
+      "pinyin_tone": "zuǒ bian",
+      "pinyin_plain": "zuobian",
+      "pos": "方位词",
+      "categories": [
+        "方位与地点"
+      ],
+      "freq_rank": 363,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "izquierda",
+      "english": "left side",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "书店在左边。 | Shū diàn zài zuǒ bian. | La librería está a la izquierda. | The bookstore is on the left."
+    },
+    {
+      "id": "w364",
+      "word": "右边",
+      "char_ids": [
+        "c401",
+        "c355"
+      ],
+      "pinyin_tone": "yòu bian",
+      "pinyin_plain": "youbian",
+      "pos": "方位词",
+      "categories": [
+        "方位与地点"
+      ],
+      "freq_rank": 364,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "derecha",
+      "english": "right side",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "医院在右边。 | Yī yuàn zài yòu bian. | El hospital está a la derecha. | The hospital is on the right."
+    },
+    {
+      "id": "w365",
+      "word": "旁边",
+      "char_ids": [
+        "c416",
+        "c355"
+      ],
+      "pinyin_tone": "páng biān",
+      "pinyin_plain": "pangbian",
+      "pos": "方位词",
+      "categories": [
+        "方位与地点"
+      ],
+      "freq_rank": 365,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "al lado",
+      "english": "beside",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "猫在床旁边。 | Māo zài chuáng páng biān. | El gato está al lado de la cama. | The cat is beside the bed."
+    },
+    {
+      "id": "w366",
+      "word": "老人",
+      "char_ids": [
+        "c063",
+        "c028"
+      ],
+      "pinyin_tone": "lǎo rén",
+      "pinyin_plain": "laoren",
+      "pos": "名词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 366,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "persona mayor",
+      "english": "elderly person",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "老人很高兴。 | Lǎo rén hěn gāo xìng. | La persona mayor está muy feliz. | The elderly person is very happy."
+    },
+    {
+      "id": "w367",
+      "word": "机场",
+      "char_ids": [
+        "c332",
+        "c348"
+      ],
+      "pinyin_tone": "jī chǎng",
+      "pinyin_plain": "jichang",
+      "pos": "名词",
+      "categories": [
+        "交通"
+      ],
+      "freq_rank": 367,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "aeropuerto",
+      "english": "airport",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "我们去机场。 | Wǒ men qù jī chǎng. | Vamos al aeropuerto. | We are going to the airport."
+    },
+    {
+      "id": "w368",
+      "word": "车票",
+      "char_ids": [
+        "c362",
+        "c429"
+      ],
+      "pinyin_tone": "chē piào",
+      "pinyin_plain": "chepiao",
+      "pos": "名词",
+      "categories": [
+        "交通"
+      ],
+      "freq_rank": 368,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "boleto",
+      "english": "travel ticket",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "我想买车票。 | Wǒ xiǎng mǎi chē piào. | Quiero comprar un boleto. | I want to buy a ticket."
+    },
+    {
+      "id": "w369",
+      "word": "忘记",
+      "char_ids": [
+        "c424",
+        "c361"
+      ],
+      "pinyin_tone": "wàng jì",
+      "pinyin_plain": "wangji",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 369,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "olvidar",
+      "english": "to forget",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "我忘记了。 | Wǒ wàng jì le. | Se me olvidó. | I forgot."
+    },
+    {
+      "id": "w370",
+      "word": "生病",
+      "char_ids": [
+        "c133",
+        "c364"
+      ],
+      "pinyin_tone": "shēng bìng",
+      "pinyin_plain": "shengbing",
+      "pos": "动词",
+      "categories": [
+        "健康"
+      ],
+      "freq_rank": 370,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "enfermarse",
+      "english": "to get sick",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "弟弟生病了。 | Dì di shēng bìng le. | Mi hermano menor se enfermó. | My younger brother got sick."
+    },
+    {
+      "id": "w371",
+      "word": "准备",
+      "char_ids": [
+        "c372",
+        "c376"
+      ],
+      "pinyin_tone": "zhǔn bèi",
+      "pinyin_plain": "zhunbei",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 371,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "preparar",
+      "english": "to prepare",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "我准备晚饭。 | Wǒ zhǔn bèi wǎn fàn. | Preparo la cena. | I prepare dinner."
+    },
+    {
+      "id": "w372",
+      "word": "笑",
+      "char_ids": [
+        "c369"
+      ],
+      "pinyin_tone": "xiào",
+      "pinyin_plain": "xiao",
+      "pos": "动词",
+      "categories": [
+        "感受"
+      ],
+      "freq_rank": 372,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "reír",
+      "english": "to laugh",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "孩子笑了。 | Hái zi xiào le. | El niño se rio. | The child laughed."
+    },
+    {
+      "id": "w373",
+      "word": "回来",
+      "char_ids": [
+        "c087",
+        "c085"
+      ],
+      "pinyin_tone": "huí lai",
+      "pinyin_plain": "huilai",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 373,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "volver",
+      "english": "to come back",
+      "game_ready": false,
+      "hsk_level": 1,
+      "example": "你明天回来吗？ | Nǐ míng tiān huí lai ma? | ¿Vuelves mañana? | Are you coming back tomorrow?"
+    },
+    {
+      "id": "w374",
+      "word": "电影院",
+      "char_ids": [
+        "c152",
+        "c359",
+        "c379"
+      ],
+      "pinyin_tone": "diàn yǐng yuàn",
+      "pinyin_plain": "dianyingyuan",
+      "pos": "名词",
+      "categories": [
+        "公共场所"
+      ],
+      "freq_rank": 374,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "cine",
+      "english": "movie theater",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "我们去电影院。 | Wǒ men qù diàn yǐng yuàn. | Vamos al cine. | We are going to the movie theater."
+    },
+    {
+      "id": "w375",
+      "word": "马路",
+      "char_ids": [
+        "c052",
+        "c108"
+      ],
+      "pinyin_tone": "mǎ lù",
+      "pinyin_plain": "malu",
+      "pos": "名词",
+      "categories": [
+        "交通"
+      ],
+      "freq_rank": 375,
+      "level": "L1",
+      "chapter_first": "",
+      "spanish": "calle",
+      "english": "street",
+      "game_ready": true,
+      "hsk_level": 1,
+      "example": "这条马路很长。 | Zhè tiáo mǎ lù hěn cháng. | Esta calle es muy larga. | This street is very long."
+    },
+    {
+      "id": "w376",
+      "word": "超市",
+      "char_ids": [
+        "c611",
+        "c510"
+      ],
+      "pinyin_tone": "chāo shì",
+      "pinyin_plain": "chaoshi",
+      "pos": "名词",
+      "categories": [
+        "生活-购物"
+      ],
+      "freq_rank": 376,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "supermercado",
+      "english": "supermarket",
+      "game_ready": true,
+      "hsk_level": 2,
+      "example": "超市在哪里？ | Chāo shì zài nǎ lǐ? | ¿Dónde está el supermercado? | Where is the supermarket?"
+    },
+    {
+      "id": "w377",
+      "word": "饭馆",
+      "char_ids": [
+        "c101",
+        "c426"
+      ],
+      "pinyin_tone": "fàn guǎn",
+      "pinyin_plain": "fanguan",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 377,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "restaurante",
+      "english": "restaurant",
+      "game_ready": true,
+      "hsk_level": 2,
+      "example": "我们去饭馆吃饭。 | Wǒ men qù fàn guǎn chī fàn. | Vamos al restaurante a comer. | We are going to the restaurant to eat."
+    },
+    {
+      "id": "w378",
+      "word": "食物",
+      "char_ids": [
+        "c571",
+        "c061"
+      ],
+      "pinyin_tone": "shí wù",
+      "pinyin_plain": "shiwu",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 378,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "comida",
+      "english": "food",
+      "game_ready": true,
+      "hsk_level": 2,
+      "example": "这里有很多食物。 | Zhè lǐ yǒu hěn duō shí wù. | Aquí hay mucha comida. | There is a lot of food here."
+    },
+    {
+      "id": "w379",
+      "word": "公园",
+      "char_ids": [
+        "c484",
+        "c634"
+      ],
+      "pinyin_tone": "gōng yuán",
+      "pinyin_plain": "gongyuan",
+      "pos": "名词",
+      "categories": [
+        "公共场所"
+      ],
+      "freq_rank": 379,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "parque",
+      "english": "park",
+      "game_ready": true,
+      "hsk_level": 2,
+      "example": "我们去公园玩。 | Wǒ men qù gōng yuán wán. | Vamos al parque a jugar. | We are going to the park to play."
+    },
+    {
+      "id": "w380",
+      "word": "酒店",
+      "char_ids": [
+        "c628",
+        "c421"
+      ],
+      "pinyin_tone": "jiǔ diàn",
+      "pinyin_plain": "jiudian",
+      "pos": "名词",
+      "categories": [
+        "公共场所"
+      ],
+      "freq_rank": 380,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "hotel",
+      "english": "hotel",
+      "game_ready": true,
+      "hsk_level": 2,
+      "example": "酒店在哪里？ | Jiǔ diàn zài nǎ lǐ? | ¿Dónde está el hotel? | Where is the hotel?"
+    },
+    {
+      "id": "w381",
+      "word": "礼物",
+      "char_ids": [
+        "c633",
+        "c061"
+      ],
+      "pinyin_tone": "lǐ wù",
+      "pinyin_plain": "liwu",
+      "pos": "名词",
+      "categories": [
+        "生活-购物"
+      ],
+      "freq_rank": 381,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "regalo",
+      "english": "gift",
+      "game_ready": true,
+      "hsk_level": 2,
+      "example": "这是你的礼物。 | Zhè shì nǐ de lǐ wù. | Este es tu regalo. | This is your gift."
+    },
+    {
+      "id": "w382",
+      "word": "大家",
+      "char_ids": [
+        "c065",
+        "c103"
+      ],
+      "pinyin_tone": "dà jiā",
+      "pinyin_plain": "dajia",
+      "pos": "代词",
+      "categories": [
+        "家庭-称谓"
+      ],
+      "freq_rank": 382,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "todos",
+      "english": "everyone",
+      "game_ready": false,
+      "hsk_level": 2,
+      "example": "大家好！ | Dà jiā hǎo! | ¡Hola a todos! | Hello, everyone!"
+    },
+    {
+      "id": "w383",
+      "word": "鞋",
+      "char_ids": [
+        "c665"
+      ],
+      "pinyin_tone": "xié",
+      "pinyin_plain": "xie",
+      "pos": "名词",
+      "categories": [
+        "生活-衣物"
+      ],
+      "freq_rank": 383,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "zapato",
+      "english": "shoe",
+      "game_ready": true,
+      "hsk_level": 2,
+      "example": "我想买新鞋。 | Wǒ xiǎng mǎi xīn xié. | Quiero comprar zapatos nuevos. | I want to buy new shoes."
+    },
+    {
+      "id": "w384",
+      "word": "药",
+      "char_ids": [
+        "c607"
+      ],
+      "pinyin_tone": "yào",
+      "pinyin_plain": "yao",
+      "pos": "名词",
+      "categories": [
+        "健康"
+      ],
+      "freq_rank": 384,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "medicina",
+      "english": "medicine",
+      "game_ready": true,
+      "hsk_level": 2,
+      "example": "请吃药。 | Qǐng chī yào. | Por favor, toma la medicina. | Please take the medicine."
+    },
+    {
+      "id": "w385",
+      "word": "教室",
+      "char_ids": [
+        "c330",
+        "c608"
+      ],
+      "pinyin_tone": "jiào shì",
+      "pinyin_plain": "jiaoshi",
+      "pos": "名词",
+      "categories": [
+        "学校-日常"
+      ],
+      "freq_rank": 385,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "aula",
+      "english": "classroom",
+      "game_ready": true,
+      "hsk_level": 2,
+      "example": "老师在教室。 | Lǎo shī zài jiào shì. | El profesor está en el aula. | The teacher is in the classroom."
+    },
+    {
+      "id": "w386",
+      "word": "音乐",
+      "char_ids": [
+        "c532",
+        "c555"
+      ],
+      "pinyin_tone": "yīn yuè",
+      "pinyin_plain": "yinyue",
+      "pos": "名词",
+      "categories": [
+        "日常娱乐"
+      ],
+      "freq_rank": 386,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "música",
+      "english": "music",
+      "game_ready": true,
+      "hsk_level": 2,
+      "example": "我喜欢听音乐。 | Wǒ xǐ huan tīng yīn yuè. | Me gusta escuchar música. | I like listening to music."
+    },
+    {
+      "id": "w387",
+      "word": "照片",
+      "char_ids": [
+        "c552",
+        "c565"
+      ],
+      "pinyin_tone": "zhào piàn",
+      "pinyin_plain": "zhaopian",
+      "pos": "名词",
+      "categories": [
+        "生活-日常物品"
+      ],
+      "freq_rank": 387,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "foto",
+      "english": "photo",
+      "game_ready": true,
+      "hsk_level": 2,
+      "example": "请看这张照片。 | Qǐng kàn zhè zhāng zhào piàn. | Por favor, mira esta foto. | Please look at this photo."
+    },
+    {
+      "id": "w388",
+      "word": "自行车",
+      "char_ids": [
+        "c439",
+        "c313",
+        "c362"
+      ],
+      "pinyin_tone": "zì xíng chē",
+      "pinyin_plain": "zixingche",
+      "pos": "名词",
+      "categories": [
+        "交通"
+      ],
+      "freq_rank": 388,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "bicicleta",
+      "english": "bicycle",
+      "game_ready": true,
+      "hsk_level": 2,
+      "example": "我会骑自行车。 | Wǒ huì qí zì xíng chē. | Sé andar en bicicleta. | I can ride a bicycle."
+    },
+    {
+      "id": "w389",
+      "word": "洗澡",
+      "char_ids": [
+        "c091",
+        "c679"
+      ],
+      "pinyin_tone": "xǐ zǎo",
+      "pinyin_plain": "xizao",
+      "pos": "动词",
+      "categories": [
+        "动作-日常动作"
+      ],
+      "freq_rank": 389,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "bañarse",
+      "english": "to bathe",
+      "game_ready": true,
+      "hsk_level": 2,
+      "example": "我晚上洗澡。 | Wǒ wǎn shang xǐ zǎo. | Me baño por la noche. | I bathe in the evening."
+    },
+    {
+      "id": "w390",
+      "word": "运动",
+      "char_ids": [
+        "c502",
+        "c060"
+      ],
+      "pinyin_tone": "yùn dòng",
+      "pinyin_plain": "yundong",
+      "pos": "动词",
+      "categories": [
+        "运动"
+      ],
+      "freq_rank": 390,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "hacer ejercicio",
+      "english": "to exercise",
+      "game_ready": true,
+      "hsk_level": 2,
+      "example": "我们喜欢运动。 | Wǒ men xǐ huan yùn dòng. | Nos gusta hacer ejercicio. | We like to exercise."
+    },
+    {
+      "id": "w391",
+      "word": "哭",
+      "char_ids": [
+        "c648"
+      ],
+      "pinyin_tone": "kū",
+      "pinyin_plain": "ku",
+      "pos": "动词",
+      "categories": [
+        "感受"
+      ],
+      "freq_rank": 391,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "llorar",
+      "english": "to cry",
+      "game_ready": true,
+      "hsk_level": 2,
+      "example": "孩子哭了。 | Hái zi kū le. | El niño lloró. | The child cried."
+    },
+    {
+      "id": "w392",
+      "word": "漂亮",
+      "char_ids": [
+        "c672",
+        "c243"
+      ],
+      "pinyin_tone": "piào liang",
+      "pinyin_plain": "piaoliang",
+      "pos": "形容词",
+      "categories": [
+        "日常描述"
+      ],
+      "freq_rank": 392,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "hermoso",
+      "english": "beautiful",
+      "game_ready": true,
+      "hsk_level": 2,
+      "example": "你的衣服很漂亮。 | Nǐ de yī fu hěn piào liang. | Tu ropa es muy hermosa. | Your clothes are very beautiful."
+    },
+    {
+      "id": "w393",
+      "word": "便宜",
+      "char_ids": [
+        "c513",
+        "c650"
+      ],
+      "pinyin_tone": "pián yi",
+      "pinyin_plain": "pianyi",
+      "pos": "形容词",
+      "categories": [
+        "生活-购物"
+      ],
+      "freq_rank": 393,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "barato",
+      "english": "cheap",
+      "game_ready": false,
+      "hsk_level": 2,
+      "example": "这些苹果很便宜。 | Zhè xiē píng guǒ hěn pián yi. | Estas manzanas son muy baratas. | These apples are very cheap."
+    },
+    {
+      "id": "w394",
+      "word": "难过",
+      "char_ids": [
+        "c356",
+        "c026"
+      ],
+      "pinyin_tone": "nán guò",
+      "pinyin_plain": "nanguo",
+      "pos": "形容词",
+      "categories": [
+        "感受"
+      ],
+      "freq_rank": 394,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "triste",
+      "english": "sad",
+      "game_ready": true,
+      "hsk_level": 2,
+      "example": "她很难过。 | Tā hěn nán guò. | Ella está muy triste. | She is very sad."
+    },
+    {
+      "id": "w395",
+      "word": "可爱",
+      "char_ids": [
+        "c433",
+        "c371"
+      ],
+      "pinyin_tone": "kě ài",
+      "pinyin_plain": "keai",
+      "pos": "形容词",
+      "categories": [
+        "日常描述"
+      ],
+      "freq_rank": 395,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "adorable",
+      "english": "cute",
+      "game_ready": true,
+      "hsk_level": 2,
+      "example": "小狗很可爱。 | Xiǎo gǒu hěn kě ài. | El perrito es muy adorable. | The puppy is very cute."
+    },
+    {
+      "id": "w396",
+      "word": "条",
+      "char_ids": [
+        "c227"
+      ],
+      "pinyin_tone": "tiáo",
+      "pinyin_plain": "tiao",
+      "pos": "量词",
+      "categories": [
+        "量词"
+      ],
+      "freq_rank": 396,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "clasificador para objetos alargados",
+      "english": "measure word for long objects",
+      "game_ready": false,
+      "hsk_level": 2,
+      "example": "我看见两条鱼。 | Wǒ kàn jiàn liǎng tiáo yú. | Veo dos peces. | I see two fish."
+    },
+    {
+      "id": "w397",
+      "word": "件",
+      "char_ids": [
+        "c505"
+      ],
+      "pinyin_tone": "jiàn",
+      "pinyin_plain": "jian",
+      "pos": "量词",
+      "categories": [
+        "量词"
+      ],
+      "freq_rank": 397,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "clasificador para prendas",
+      "english": "measure word for clothing",
+      "game_ready": false,
+      "hsk_level": 2,
+      "example": "我买了两件衣服。 | Wǒ mǎi le liǎng jiàn yī fu. | Compré dos prendas de ropa. | I bought two pieces of clothing."
+    },
+    {
+      "id": "w398",
+      "word": "瓶",
+      "char_ids": [
+        "c667"
+      ],
+      "pinyin_tone": "píng",
+      "pinyin_plain": "ping",
+      "pos": "量词",
+      "categories": [
+        "量词"
+      ],
+      "freq_rank": 398,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "botella (medida)",
+      "english": "bottle of",
+      "game_ready": false,
+      "hsk_level": 2,
+      "example": "我想喝一瓶水。 | Wǒ xiǎng hē yī píng shuǐ. | Quiero tomar una botella de agua. | I want to drink a bottle of water."
+    },
+    {
+      "id": "w399",
+      "word": "灯",
+      "char_ids": [
+        "c619"
+      ],
+      "pinyin_tone": "dēng",
+      "pinyin_plain": "deng",
+      "pos": "名词",
+      "categories": [
+        "家庭-住所"
+      ],
+      "freq_rank": 399,
+      "level": "L2",
+      "chapter_first": "",
+      "spanish": "lámpara",
+      "english": "lamp",
+      "game_ready": true,
+      "hsk_level": 2,
+      "example": "请开灯。 | Qǐng kāi dēng. | Por favor, enciende la luz. | Please turn on the light."
+    },
+    {
+      "id": "w400",
+      "word": "裤子",
+      "char_ids": [
+        "c949",
+        "c044"
+      ],
+      "pinyin_tone": "kù zi",
+      "pinyin_plain": "kuzi",
+      "pos": "名词",
+      "categories": [
+        "生活-衣物"
+      ],
+      "freq_rank": 400,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "pantalón",
+      "english": "pants",
+      "game_ready": true,
+      "hsk_level": 3,
+      "example": "这是我的新裤子。 | Zhè shì wǒ de xīn kù zi. | Este es mi pantalón nuevo. | These are my new pants."
+    },
+    {
+      "id": "w401",
+      "word": "裙子",
+      "char_ids": [
+        "c954",
+        "c044"
+      ],
+      "pinyin_tone": "qún zi",
+      "pinyin_plain": "qunzi",
+      "pos": "名词",
+      "categories": [
+        "生活-衣物"
+      ],
+      "freq_rank": 401,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "falda",
+      "english": "skirt",
+      "game_ready": true,
+      "hsk_level": 3,
+      "example": "姐姐想买裙子。 | Jiě jie xiǎng mǎi qún zi. | Mi hermana mayor quiere comprar una falda. | My older sister wants to buy a skirt."
+    },
+    {
+      "id": "w402",
+      "word": "果汁",
+      "char_ids": [
+        "c034",
+        "c952"
+      ],
+      "pinyin_tone": "guǒ zhī",
+      "pinyin_plain": "guozhi",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 402,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "jugo de frutas",
+      "english": "fruit juice",
+      "game_ready": true,
+      "hsk_level": 3,
+      "example": "我想喝果汁。 | Wǒ xiǎng hē guǒ zhī. | Quiero tomar jugo de frutas. | I want to drink fruit juice."
+    },
+    {
+      "id": "w403",
+      "word": "游泳",
+      "char_ids": [
+        "c598",
+        "c953"
+      ],
+      "pinyin_tone": "yóu yǒng",
+      "pinyin_plain": "youyong",
+      "pos": "动词",
+      "categories": [
+        "运动"
+      ],
+      "freq_rank": 403,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "nadar",
+      "english": "to swim",
+      "game_ready": true,
+      "hsk_level": 3,
+      "example": "我会游泳。 | Wǒ huì yóu yǒng. | Sé nadar. | I can swim."
+    },
+    {
+      "id": "w404",
+      "word": "跳舞",
+      "char_ids": [
+        "c077",
+        "c838"
+      ],
+      "pinyin_tone": "tiào wǔ",
+      "pinyin_plain": "tiaowu",
+      "pos": "动词",
+      "categories": [
+        "运动"
+      ],
+      "freq_rank": 404,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "bailar",
+      "english": "to dance",
+      "game_ready": true,
+      "hsk_level": 3,
+      "example": "妹妹喜欢跳舞。 | Mèi mei xǐ huan tiào wǔ. | A mi hermana menor le gusta bailar. | My younger sister likes dancing."
+    },
+    {
+      "id": "w405",
+      "word": "甜",
+      "char_ids": [
+        "c945"
+      ],
+      "pinyin_tone": "tián",
+      "pinyin_plain": "tian",
+      "pos": "形容词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 405,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "dulce",
+      "english": "sweet",
+      "game_ready": false,
+      "hsk_level": 3,
+      "example": "西瓜很甜。 | Xī guā hěn tián. | La sandía es muy dulce. | The watermelon is very sweet."
+    },
+    {
+      "id": "w406",
+      "word": "张",
+      "char_ids": [
+        "c736"
+      ],
+      "pinyin_tone": "zhāng",
+      "pinyin_plain": "zhang",
+      "pos": "量词",
+      "categories": [
+        "量词"
+      ],
+      "freq_rank": 406,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "clasificador para objetos planos",
+      "english": "measure word for flat objects",
+      "game_ready": false,
+      "hsk_level": 3,
+      "example": "我有三张纸。 | Wǒ yǒu sān zhāng zhǐ. | Tengo tres hojas de papel. | I have three sheets of paper."
+    },
+    {
+      "id": "w407",
+      "word": "双",
+      "char_ids": [
+        "c848"
+      ],
+      "pinyin_tone": "shuāng",
+      "pinyin_plain": "shuang",
+      "pos": "量词",
+      "categories": [
+        "量词"
+      ],
+      "freq_rank": 407,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "par",
+      "english": "pair",
+      "game_ready": false,
+      "hsk_level": 3,
+      "example": "我买了两双鞋。 | Wǒ mǎi le liǎng shuāng xié. | Compré dos pares de zapatos. | I bought two pairs of shoes."
+    },
+    {
+      "id": "w408",
+      "word": "米",
+      "char_ids": [
+        "c225"
+      ],
+      "pinyin_tone": "mǐ",
+      "pinyin_plain": "mi",
+      "pos": "名词",
+      "categories": [
+        "饮食-食物饮料"
+      ],
+      "freq_rank": 408,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "arroz (crudo)",
+      "english": "raw rice",
+      "game_ready": true,
+      "hsk_level": 3,
+      "example": "我想买米。 | Wǒ xiǎng mǎi mǐ. | Quiero comprar arroz. | I want to buy rice."
+    },
+    {
+      "id": "w409",
+      "word": "刀",
+      "char_ids": [
+        "c933"
+      ],
+      "pinyin_tone": "dāo",
+      "pinyin_plain": "dao",
+      "pos": "名词",
+      "categories": [
+        "生活-日常物品"
+      ],
+      "freq_rank": 409,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "cuchillo",
+      "english": "knife",
+      "game_ready": true,
+      "hsk_level": 3,
+      "example": "这是我的刀。 | Zhè shì wǒ de dāo. | Este es mi cuchillo. | This is my knife."
+    },
+    {
+      "id": "w410",
+      "word": "城市",
+      "char_ids": [
+        "c795",
+        "c510"
+      ],
+      "pinyin_tone": "chéng shì",
+      "pinyin_plain": "chengshi",
+      "pos": "名词",
+      "categories": [
+        "公共场所"
+      ],
+      "freq_rank": 410,
+      "level": "L3",
+      "chapter_first": "",
+      "spanish": "ciudad",
+      "english": "city",
+      "game_ready": true,
+      "hsk_level": 3,
+      "example": "这个城市很大。 | Zhè ge chéng shì hěn dà. | Esta ciudad es muy grande. | This city is very big."
     }
   ]
 }
