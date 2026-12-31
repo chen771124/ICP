@@ -185,7 +185,8 @@
         "w280",
         "w281",
         "w282",
-        "w291"
+        "w291",
+        "w366"
       ],
       "hsk_level": 1,
       "order": 8
@@ -209,7 +210,9 @@
       "spanish": "este",
       "english": "this",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w316"
+      ],
       "hsk_level": 1,
       "order": 9
     },
@@ -238,7 +241,8 @@
         "w127",
         "w128",
         "w140",
-        "w284"
+        "w284",
+        "w338"
       ],
       "hsk_level": 1,
       "order": 10
@@ -266,7 +270,8 @@
         "w025",
         "w155",
         "w280",
-        "w299"
+        "w299",
+        "w382"
       ],
       "hsk_level": 1,
       "order": 11
@@ -289,7 +294,8 @@
       "english": "to come",
       "game_ready": true,
       "word_ids": [
-        "w044"
+        "w044",
+        "w373"
       ],
       "hsk_level": 1,
       "order": 12
@@ -337,7 +343,9 @@
       "spanish": "yo",
       "english": "I / me",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w302"
+      ],
       "hsk_level": 1,
       "order": 14
     },
@@ -361,7 +369,9 @@
       "spanish": "clasificador general",
       "english": "general measure word",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w314"
+      ],
       "hsk_level": 1,
       "order": 15
     },
@@ -386,7 +396,8 @@
       "game_ready": true,
       "word_ids": [
         "w129",
-        "w298"
+        "w298",
+        "w311"
       ],
       "hsk_level": 1,
       "order": 16
@@ -410,7 +421,9 @@
       "spanish": "suelo",
       "english": "ground",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w347"
+      ],
       "hsk_level": 1,
       "order": 17
     },
@@ -455,7 +468,10 @@
       "word_ids": [
         "w090",
         "w104",
-        "w142"
+        "w142",
+        "w337",
+        "w360",
+        "w370"
       ],
       "hsk_level": 1,
       "order": 19
@@ -502,7 +518,9 @@
       "spanish": "sufijo de plural",
       "english": "plural suffix",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w302"
+      ],
       "hsk_level": 1,
       "order": 21
     },
@@ -726,7 +744,10 @@
         "w243",
         "w244",
         "w250",
-        "w252"
+        "w252",
+        "w318",
+        "w400",
+        "w401"
       ],
       "hsk_level": 1,
       "order": 30
@@ -757,7 +778,8 @@
         "w104",
         "w297",
         "w298",
-        "w299"
+        "w299",
+        "w310"
       ],
       "hsk_level": 1,
       "order": 31
@@ -898,7 +920,9 @@
       "spanish": "partícula de experiencia",
       "english": "experience particle",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w394"
+      ],
       "hsk_level": 1,
       "order": 37
     },
@@ -920,7 +944,8 @@
       "english": "to move",
       "game_ready": true,
       "word_ids": [
-        "w022"
+        "w022",
+        "w390"
       ],
       "hsk_level": 1,
       "order": 38
@@ -945,7 +970,8 @@
       "word_ids": [
         "w141",
         "w225",
-        "w226"
+        "w226",
+        "w358"
       ],
       "hsk_level": 1,
       "order": 39
@@ -969,7 +995,9 @@
       "game_ready": true,
       "word_ids": [
         "w132",
-        "w269"
+        "w269",
+        "w353",
+        "w354"
       ],
       "hsk_level": 1,
       "order": 40
@@ -1045,7 +1073,9 @@
       "game_ready": true,
       "word_ids": [
         "w062",
-        "w084"
+        "w084",
+        "w303",
+        "w382"
       ],
       "hsk_level": 1,
       "order": 43
@@ -1069,7 +1099,10 @@
       "spanish": "dentro",
       "english": "inside",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w316",
+        "w317"
+      ],
       "hsk_level": 1,
       "order": 44
     },
@@ -1090,7 +1123,9 @@
       "spanish": "mucho",
       "english": "a lot",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w326"
+      ],
       "hsk_level": 1,
       "order": 45
     },
@@ -1136,7 +1171,9 @@
       "spanish": "igual",
       "english": "same",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w310"
+      ],
       "hsk_level": 1,
       "order": 47
     },
@@ -1229,7 +1266,9 @@
       "spanish": "estar bien",
       "english": "to be ok",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w388"
+      ],
       "hsk_level": 1,
       "order": 51
     },
@@ -1350,7 +1389,8 @@
       "english": "to go",
       "game_ready": true,
       "word_ids": [
-        "w045"
+        "w045",
+        "w354"
       ],
       "hsk_level": 1,
       "order": 56
@@ -1493,7 +1533,8 @@
       "word_ids": [
         "w199",
         "w282",
-        "w301"
+        "w301",
+        "w346"
       ],
       "hsk_level": 1,
       "order": 63
@@ -1597,7 +1638,9 @@
       "english": "notebook / origin",
       "game_ready": true,
       "word_ids": [
-        "w094"
+        "w094",
+        "w315",
+        "w339"
       ],
       "hsk_level": 1,
       "order": 67
@@ -1669,7 +1712,9 @@
       "game_ready": true,
       "word_ids": [
         "w029",
-        "w067"
+        "w067",
+        "w342",
+        "w346"
       ],
       "hsk_level": 1,
       "order": 70
@@ -1692,7 +1737,8 @@
       "english": "tall",
       "game_ready": true,
       "word_ids": [
-        "w157"
+        "w157",
+        "w313"
       ],
       "hsk_level": 1,
       "order": 71
@@ -1740,7 +1786,8 @@
       "word_ids": [
         "w042",
         "w065",
-        "w286"
+        "w286",
+        "w335"
       ],
       "hsk_level": 1,
       "order": 73
@@ -1954,7 +2001,9 @@
       "spanish": "camino",
       "english": "road",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w341"
+      ],
       "hsk_level": 1,
       "order": 82
     },
@@ -1976,7 +2025,8 @@
       "english": "bright / tomorrow",
       "game_ready": true,
       "word_ids": [
-        "w125"
+        "w125",
+        "w353"
       ],
       "hsk_level": 1,
       "order": 83
@@ -2044,7 +2094,10 @@
       "spanish": "habitación",
       "english": "room",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w319",
+        "w350"
+      ],
       "hsk_level": 1,
       "order": 86
     },
@@ -2137,7 +2190,8 @@
       "english": "air",
       "game_ready": true,
       "word_ids": [
-        "w218"
+        "w218",
+        "w360"
       ],
       "hsk_level": 1,
       "order": 90
@@ -2159,7 +2213,9 @@
       "spanish": "lengua",
       "english": "language",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w311"
+      ],
       "hsk_level": 1,
       "order": 91
     },
@@ -2226,7 +2282,9 @@
       "spanish": "enseñar",
       "english": "to teach",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w385"
+      ],
       "hsk_level": 1,
       "order": 94
     },
@@ -2247,7 +2305,9 @@
       "spanish": "nuevo",
       "english": "new",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w344"
+      ],
       "hsk_level": 1,
       "order": 95
     },
@@ -2270,7 +2330,11 @@
       "spanish": "máquina",
       "english": "machine",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w329",
+        "w334",
+        "w367"
+      ],
       "hsk_level": 1,
       "order": 96
     },
@@ -2317,7 +2381,8 @@
       "word_ids": [
         "w024",
         "w103",
-        "w253"
+        "w253",
+        "w366"
       ],
       "hsk_level": 1,
       "order": 98
@@ -2363,7 +2428,9 @@
       "word_ids": [
         "w061",
         "w171",
-        "w180"
+        "w180",
+        "w329",
+        "w350"
       ],
       "hsk_level": 1,
       "order": 100
@@ -2458,7 +2525,9 @@
       "spanish": "ver",
       "english": "to see",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w342"
+      ],
       "hsk_level": 1,
       "order": 104
     },
@@ -2508,7 +2577,8 @@
         "w001",
         "w009",
         "w231",
-        "w247"
+        "w247",
+        "w402"
       ],
       "hsk_level": 1,
       "order": 106
@@ -2576,7 +2646,9 @@
       "spanish": "saber",
       "english": "to know",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w341"
+      ],
       "hsk_level": 1,
       "order": 109
     },
@@ -2620,7 +2692,11 @@
       "game_ready": true,
       "word_ids": [
         "w108",
-        "w300"
+        "w300",
+        "w330",
+        "w331",
+        "w359",
+        "w374"
       ],
       "hsk_level": 1,
       "order": 111
@@ -2762,7 +2838,9 @@
       "spanish": "poco",
       "english": "little",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w326"
+      ],
       "hsk_level": 1,
       "order": 117
     },
@@ -2786,7 +2864,8 @@
       "english": "strip",
       "game_ready": true,
       "word_ids": [
-        "w183"
+        "w183",
+        "w396"
       ],
       "hsk_level": 1,
       "order": 118
@@ -2810,7 +2889,9 @@
       "game_ready": true,
       "word_ids": [
         "w046",
-        "w062"
+        "w062",
+        "w356",
+        "w373"
       ],
       "hsk_level": 1,
       "order": 119
@@ -2914,7 +2995,8 @@
       "english": "west",
       "game_ready": true,
       "word_ids": [
-        "w003"
+        "w003",
+        "w308"
       ],
       "hsk_level": 1,
       "order": 123
@@ -2936,7 +3018,9 @@
       "spanish": "reconocer",
       "english": "to recognize",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w340"
+      ],
       "hsk_level": 1,
       "order": 124
     },
@@ -3027,7 +3111,8 @@
       "game_ready": true,
       "word_ids": [
         "w068",
-        "w300"
+        "w300",
+        "w359"
       ],
       "hsk_level": 1,
       "order": 128
@@ -3052,7 +3137,8 @@
       "word_ids": [
         "w065",
         "w066",
-        "w285"
+        "w285",
+        "w320"
       ],
       "hsk_level": 1,
       "order": 129
@@ -3124,7 +3210,10 @@
       "spanish": "golpear",
       "english": "to hit",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w343",
+        "w359"
+      ],
       "hsk_level": 1,
       "order": 132
     },
@@ -3169,7 +3258,9 @@
       "spanish": "este",
       "english": "east",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w308"
+      ],
       "hsk_level": 1,
       "order": 134
     },
@@ -3192,7 +3283,10 @@
       "spanish": "lugar",
       "english": "place",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w349",
+        "w367"
+      ],
       "hsk_level": 1,
       "order": 135
     },
@@ -3264,7 +3358,9 @@
       "spanish": "hacer",
       "english": "to do",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w322"
+      ],
       "hsk_level": 1,
       "order": 138
     },
@@ -3286,7 +3382,8 @@
       "english": "road",
       "game_ready": true,
       "word_ids": [
-        "w069"
+        "w069",
+        "w375"
       ],
       "hsk_level": 1,
       "order": 139
@@ -3332,7 +3429,9 @@
       "spanish": "conocer",
       "english": "to know",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w340"
+      ],
       "hsk_level": 1,
       "order": 141
     },
@@ -3379,7 +3478,8 @@
       "english": "horse",
       "game_ready": true,
       "word_ids": [
-        "w014"
+        "w014",
+        "w375"
       ],
       "hsk_level": 1,
       "order": 143
@@ -3477,7 +3577,9 @@
       "spanish": "nombre",
       "english": "name",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w309"
+      ],
       "hsk_level": 1,
       "order": 147
     },
@@ -3615,7 +3717,11 @@
       "spanish": "lado",
       "english": "side",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w363",
+        "w364",
+        "w365"
+      ],
       "hsk_level": 1,
       "order": 153
     },
@@ -3638,7 +3744,9 @@
       "spanish": "difícil",
       "english": "difficult",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w394"
+      ],
       "hsk_level": 1,
       "order": 154
     },
@@ -3773,7 +3881,10 @@
       "spanish": "sombra",
       "english": "shadow",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w331",
+        "w374"
+      ],
       "hsk_level": 1,
       "order": 160
     },
@@ -3797,7 +3908,9 @@
       "word_ids": [
         "w067",
         "w092",
-        "w098"
+        "w098",
+        "w348",
+        "w351"
       ],
       "hsk_level": 1,
       "order": 161
@@ -3866,7 +3979,10 @@
       "spanish": "comercio",
       "english": "business",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w323",
+        "w349"
+      ],
       "hsk_level": 1,
       "order": 164
     },
@@ -3887,7 +4003,9 @@
       "spanish": "recordar",
       "english": "to remember",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w369"
+      ],
       "hsk_level": 1,
       "order": 165
     },
@@ -3935,7 +4053,13 @@
       "spanish": "carro",
       "english": "car",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w332",
+        "w333",
+        "w335",
+        "w368",
+        "w388"
+      ],
       "hsk_level": 1,
       "order": 167
     },
@@ -3977,7 +4101,9 @@
       "spanish": "enfermedad",
       "english": "illness",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w370"
+      ],
       "hsk_level": 1,
       "order": 169
     },
@@ -4019,7 +4145,10 @@
       "spanish": "dibujo",
       "english": "picture",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w347",
+        "w351"
+      ],
       "hsk_level": 1,
       "order": 171
     },
@@ -4137,7 +4266,9 @@
       "word_ids": [
         "w098",
         "w184",
-        "w204"
+        "w204",
+        "w324",
+        "w325"
       ],
       "hsk_level": 1,
       "order": 177
@@ -4163,7 +4294,9 @@
       "spanish": "ropa",
       "english": "clothes",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w305"
+      ],
       "hsk_level": 1,
       "order": 178
     },
@@ -4184,7 +4317,9 @@
       "spanish": "reír",
       "english": "to laugh",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w372"
+      ],
       "hsk_level": 1,
       "order": 179
     },
@@ -4226,7 +4361,9 @@
       "spanish": "amar",
       "english": "to love",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w395"
+      ],
       "hsk_level": 1,
       "order": 181
     },
@@ -4247,7 +4384,9 @@
       "spanish": "exacto",
       "english": "accurate",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w371"
+      ],
       "hsk_level": 1,
       "order": 182
     },
@@ -4294,7 +4433,8 @@
       "word_ids": [
         "w228",
         "w247",
-        "w287"
+        "w287",
+        "w333"
       ],
       "hsk_level": 1,
       "order": 184
@@ -4386,7 +4526,9 @@
       "spanish": "mirar",
       "english": "to look at",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w330"
+      ],
       "hsk_level": 1,
       "order": 188
     },
@@ -4431,7 +4573,8 @@
       "english": "character",
       "game_ready": true,
       "word_ids": [
-        "w107"
+        "w107",
+        "w309"
       ],
       "hsk_level": 1,
       "order": 190
@@ -4455,7 +4598,9 @@
       "spanish": "interés",
       "english": "interest",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w313"
+      ],
       "hsk_level": 1,
       "order": 191
     },
@@ -4476,7 +4621,9 @@
       "spanish": "preparar",
       "english": "to prepare",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w371"
+      ],
       "hsk_level": 1,
       "order": 192
     },
@@ -4615,7 +4762,9 @@
       "spanish": "decir",
       "english": "to tell",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w355"
+      ],
       "hsk_level": 1,
       "order": 198
     },
@@ -4636,7 +4785,10 @@
       "spanish": "patio",
       "english": "courtyard",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w336",
+        "w374"
+      ],
       "hsk_level": 1,
       "order": 199
     },
@@ -4726,7 +4878,9 @@
       "spanish": "volar",
       "english": "to fly",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w334"
+      ],
       "hsk_level": 1,
       "order": 203
     },
@@ -4770,7 +4924,9 @@
       "spanish": "examinar",
       "english": "to examine",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w352"
+      ],
       "hsk_level": 1,
       "order": 205
     },
@@ -4839,7 +4995,10 @@
       "spanish": "casa",
       "english": "house",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w318",
+        "w319"
+      ],
       "hsk_level": 1,
       "order": 208
     },
@@ -4942,7 +5101,8 @@
       "game_ready": true,
       "word_ids": [
         "w182",
-        "w278"
+        "w278",
+        "w408"
       ],
       "hsk_level": 1,
       "order": 212
@@ -4964,7 +5124,9 @@
       "spanish": "pelota",
       "english": "ball",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w343"
+      ],
       "hsk_level": 1,
       "order": 213
     },
@@ -4993,7 +5155,9 @@
       "spanish": "cuál",
       "english": "which",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w317"
+      ],
       "hsk_level": 1,
       "order": 214
     },
@@ -5110,7 +5274,10 @@
       "spanish": "dinero",
       "english": "money",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w304",
+        "w325"
+      ],
       "hsk_level": 1,
       "order": 219
     },
@@ -5198,7 +5365,9 @@
       "spanish": "probar",
       "english": "to try",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w352"
+      ],
       "hsk_level": 1,
       "order": 223
     },
@@ -5245,7 +5414,9 @@
       "spanish": "gustar",
       "english": "to like",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w306"
+      ],
       "hsk_level": 1,
       "order": 225
     },
@@ -5338,7 +5509,9 @@
       "spanish": "ropa",
       "english": "clothes",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w305"
+      ],
       "hsk_level": 1,
       "order": 229
     },
@@ -5427,7 +5600,9 @@
       "spanish": "pedazo",
       "english": "piece",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w328"
+      ],
       "hsk_level": 1,
       "order": 233
     },
@@ -5450,7 +5625,10 @@
       "spanish": "medicina",
       "english": "medicine",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w336",
+        "w337"
+      ],
       "hsk_level": 1,
       "order": 234
     },
@@ -5471,7 +5649,9 @@
       "spanish": "izquierda",
       "english": "left",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w363"
+      ],
       "hsk_level": 1,
       "order": 235
     },
@@ -5492,7 +5672,9 @@
       "spanish": "derecha",
       "english": "right",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w364"
+      ],
       "hsk_level": 1,
       "order": 236
     },
@@ -5513,7 +5695,9 @@
       "spanish": "clase",
       "english": "class",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w358"
+      ],
       "hsk_level": 1,
       "order": 237
     },
@@ -5583,7 +5767,9 @@
       "spanish": "ayudar",
       "english": "to help",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w357"
+      ],
       "hsk_level": 1,
       "order": 240
     },
@@ -5604,7 +5790,9 @@
       "spanish": "alegre",
       "english": "happy",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w306"
+      ],
       "hsk_level": 1,
       "order": 241
     },
@@ -5671,7 +5859,9 @@
       "spanish": "responder",
       "english": "to answer",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w356"
+      ],
       "hsk_level": 1,
       "order": 244
     },
@@ -5692,7 +5882,10 @@
       "spanish": "ocupado",
       "english": "busy",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w357",
+        "w361"
+      ],
       "hsk_level": 1,
       "order": 245
     },
@@ -5789,7 +5982,8 @@
         "w197",
         "w198",
         "w264",
-        "w278"
+        "w278",
+        "w377"
       ],
       "hsk_level": 1,
       "order": 249
@@ -5912,7 +6106,9 @@
       "spanish": "canción",
       "english": "song",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w312"
+      ],
       "hsk_level": 1,
       "order": 254
     },
@@ -5981,7 +6177,9 @@
       "spanish": "contar",
       "english": "to tell",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w355"
+      ],
       "hsk_level": 1,
       "order": 257
     },
@@ -6025,7 +6223,9 @@
       "spanish": "caro",
       "english": "expensive",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w345"
+      ],
       "hsk_level": 1,
       "order": 259
     },
@@ -6120,7 +6320,9 @@
       "english": "class",
       "game_ready": true,
       "word_ids": [
-        "w105"
+        "w105",
+        "w338",
+        "w339"
       ],
       "hsk_level": 1,
       "order": 263
@@ -6146,7 +6348,9 @@
       "spanish": "lado",
       "english": "side",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w365"
+      ],
       "hsk_level": 1,
       "order": 264
     },
@@ -6195,7 +6399,9 @@
       "spanish": "cantar",
       "english": "to sing",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w312"
+      ],
       "hsk_level": 1,
       "order": 266
     },
@@ -6311,7 +6517,9 @@
       "spanish": "vapor",
       "english": "steam",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w332"
+      ],
       "hsk_level": 1,
       "order": 271
     },
@@ -6380,7 +6588,8 @@
       "english": "bed",
       "game_ready": true,
       "word_ids": [
-        "w057"
+        "w057",
+        "w321"
       ],
       "hsk_level": 1,
       "order": 274
@@ -6402,7 +6611,11 @@
       "spanish": "tienda",
       "english": "shop",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w323",
+        "w348",
+        "w380"
+      ],
       "hsk_level": 1,
       "order": 275
     },
@@ -6447,7 +6660,9 @@
       "spanish": "agradecer",
       "english": "to thank",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w307"
+      ],
       "hsk_level": 1,
       "order": 277
     },
@@ -6473,7 +6688,9 @@
       "spanish": "cansado",
       "english": "tired",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w362"
+      ],
       "hsk_level": 1,
       "order": 278
     },
@@ -6544,7 +6761,9 @@
       "spanish": "olvidar",
       "english": "to forget",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w369"
+      ],
       "hsk_level": 1,
       "order": 281
     },
@@ -6707,7 +6926,10 @@
       "spanish": "local público",
       "english": "public venue",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w351",
+        "w377"
+      ],
       "hsk_level": 1,
       "order": 288
     },
@@ -6803,7 +7025,9 @@
       "game_ready": true,
       "word_ids": [
         "w050",
-        "w061"
+        "w061",
+        "w350",
+        "w389"
       ],
       "hsk_level": 1,
       "order": 292
@@ -6848,7 +7072,9 @@
       "spanish": "limpio",
       "english": "clean",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w322"
+      ],
       "hsk_level": 1,
       "order": 294
     },
@@ -6871,7 +7097,9 @@
       "spanish": "boleto",
       "english": "ticket",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w368"
+      ],
       "hsk_level": 1,
       "order": 295
     },
@@ -6893,7 +7121,8 @@
       "english": "cup",
       "game_ready": true,
       "word_ids": [
-        "w202"
+        "w202",
+        "w327"
       ],
       "hsk_level": 1,
       "order": 296
@@ -7056,7 +7285,9 @@
       "spanish": "poder",
       "english": "can",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w395"
+      ],
       "hsk_level": 2,
       "order": 304
     },
@@ -7167,7 +7398,9 @@
       "spanish": "uno mismo",
       "english": "oneself",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w388"
+      ],
       "hsk_level": 2,
       "order": 310
     },
@@ -7294,7 +7527,9 @@
       "english": "thing",
       "game_ready": true,
       "word_ids": [
-        "w022"
+        "w022",
+        "w378",
+        "w381"
       ],
       "hsk_level": 2,
       "order": 317
@@ -8244,7 +8479,9 @@
       "spanish": "público",
       "english": "public",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w379"
+      ],
       "hsk_level": 2,
       "order": 360
     },
@@ -8704,7 +8941,9 @@
       "spanish": "transportar",
       "english": "to transport",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w390"
+      ],
       "hsk_level": 2,
       "order": 380
     },
@@ -8769,7 +9008,9 @@
       "spanish": "artículo",
       "english": "item",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w397"
+      ],
       "hsk_level": 2,
       "order": 383
     },
@@ -8902,7 +9143,10 @@
       "spanish": "ciudad",
       "english": "city",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w376",
+        "w410"
+      ],
       "hsk_level": 2,
       "order": 389
     },
@@ -8972,7 +9216,9 @@
       "spanish": "conveniente",
       "english": "convenient",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w393"
+      ],
       "hsk_level": 2,
       "order": 392
     },
@@ -9396,7 +9642,9 @@
       "spanish": "sonido",
       "english": "sound",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w386"
+      ],
       "hsk_level": 2,
       "order": 411
     },
@@ -9888,7 +10136,9 @@
       "spanish": "foto",
       "english": "photo",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w387"
+      ],
       "hsk_level": 2,
       "order": 434
     },
@@ -9953,7 +10203,9 @@
       "spanish": "alegre",
       "english": "happy",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w386"
+      ],
       "hsk_level": 2,
       "order": 437
     },
@@ -10230,7 +10482,9 @@
       "spanish": "trozo",
       "english": "slice",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w387"
+      ],
       "hsk_level": 2,
       "order": 449
     },
@@ -10388,7 +10642,9 @@
       "spanish": "comida",
       "english": "food",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w378"
+      ],
       "hsk_level": 2,
       "order": 456
     },
@@ -11159,7 +11415,9 @@
       "spanish": "nadar",
       "english": "to swim",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w403"
+      ],
       "hsk_level": 2,
       "order": 492
     },
@@ -11313,7 +11571,8 @@
       "english": "bright",
       "game_ready": true,
       "word_ids": [
-        "w207"
+        "w207",
+        "w392"
       ],
       "hsk_level": 2,
       "order": 500
@@ -11425,7 +11684,9 @@
       "spanish": "medicina",
       "english": "medicine",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w384"
+      ],
       "hsk_level": 2,
       "order": 505
     },
@@ -11446,7 +11707,9 @@
       "spanish": "sala",
       "english": "room",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w385"
+      ],
       "hsk_level": 2,
       "order": 506
     },
@@ -11513,7 +11776,9 @@
       "spanish": "superar",
       "english": "to exceed",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w376"
+      ],
       "hsk_level": 2,
       "order": 509
     },
@@ -11756,7 +12021,9 @@
       "spanish": "lámpara",
       "english": "lamp",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w399"
+      ],
       "hsk_level": 2,
       "order": 520
     },
@@ -11949,7 +12216,9 @@
       "spanish": "alcohol",
       "english": "alcohol",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w380"
+      ],
       "hsk_level": 2,
       "order": 529
     },
@@ -12156,7 +12425,9 @@
       "spanish": "regalo",
       "english": "gift",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w381"
+      ],
       "hsk_level": 2,
       "order": 539
     },
@@ -12227,7 +12498,9 @@
       "spanish": "jardín",
       "english": "garden",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w379"
+      ],
       "hsk_level": 2,
       "order": 542
     },
@@ -12580,7 +12853,9 @@
       "spanish": "llorar",
       "english": "to cry",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w391"
+      ],
       "hsk_level": 2,
       "order": 558
     },
@@ -12622,7 +12897,9 @@
       "spanish": "adecuado",
       "english": "suitable",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w393"
+      ],
       "hsk_level": 2,
       "order": 560
     },
@@ -13072,7 +13349,9 @@
       "spanish": "zapato",
       "english": "shoe",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w383"
+      ],
       "hsk_level": 2,
       "order": 580
     },
@@ -13114,7 +13393,9 @@
       "spanish": "botella",
       "english": "bottle",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w398"
+      ],
       "hsk_level": 2,
       "order": 582
     },
@@ -13278,7 +13559,9 @@
       "spanish": "bonito",
       "english": "pretty",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w392"
+      ],
       "hsk_level": 2,
       "order": 589
     },
@@ -13477,7 +13760,9 @@
       "spanish": "baño",
       "english": "bath",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w389"
+      ],
       "hsk_level": 2,
       "order": 598
     },
@@ -14755,7 +15040,9 @@
       "spanish": "hoja",
       "english": "sheet",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w406"
+      ],
       "hsk_level": 3,
       "order": 658
     },
@@ -16140,7 +16427,9 @@
       "spanish": "ciudad",
       "english": "city",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w410"
+      ],
       "hsk_level": 3,
       "order": 720
     },
@@ -17111,7 +17400,9 @@
       "spanish": "bailar",
       "english": "to dance",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w404"
+      ],
       "hsk_level": 3,
       "order": 765
     },
@@ -17373,7 +17664,9 @@
       "spanish": "par",
       "english": "pair",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w407"
+      ],
       "hsk_level": 3,
       "order": 777
     },
@@ -18496,7 +18789,8 @@
       "english": "to jump",
       "game_ready": true,
       "word_ids": [
-        "w036"
+        "w036",
+        "w404"
       ],
       "hsk_level": 3,
       "order": 828
@@ -19350,7 +19644,9 @@
       "spanish": "cuchillo",
       "english": "knife",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w409"
+      ],
       "hsk_level": 3,
       "order": 867
     },
@@ -19686,7 +19982,9 @@
       "spanish": "dulce",
       "english": "sweet",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w405"
+      ],
       "hsk_level": 3,
       "order": 882
     },
@@ -19802,7 +20100,9 @@
       "spanish": "pantalones",
       "english": "pants",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w400"
+      ],
       "hsk_level": 3,
       "order": 887
     },
@@ -19893,7 +20193,9 @@
       "spanish": "jugo",
       "english": "juice",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w402"
+      ],
       "hsk_level": 3,
       "order": 891
     },
@@ -19914,7 +20216,9 @@
       "spanish": "nadar",
       "english": "to swim",
       "game_ready": false,
-      "word_ids": [],
+      "word_ids": [
+        "w403"
+      ],
       "hsk_level": 3,
       "order": 892
     },
@@ -19935,7 +20239,9 @@
       "spanish": "falda",
       "english": "skirt",
       "game_ready": true,
-      "word_ids": [],
+      "word_ids": [
+        "w401"
+      ],
       "hsk_level": 3,
       "order": 893
     },
