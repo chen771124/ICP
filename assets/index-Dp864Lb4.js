@@ -11352,9 +11352,9 @@ song 松 - 耸 送`.split(`
         <button type="button" class="text-link" data-action="progress">${d(`home.progress`)}</button>
         <p class="footnote">${d(`home.trial`)} · ${n.symbols.length} ${d(`home.cards`)}</p>
       </div>
-    </div>`}function ln(e,t,n){return`<button type="button" class="choice" data-action="mode" data-mode="${e}" aria-pressed="${s.mode===e?`true`:`false`}">
+    </div>`}function ln(e,t,n){return`<button type="button" class="choice choice-mode" data-action="mode" data-mode="${e}" aria-pressed="${s.mode===e?`true`:`false`}">
       <span class="choice-zh">${t}</span>
-      <span class="choice-en">${n}</span>
+      <span class="choice-en">· ${n}</span>
     </button>`}function un(){let e=s.mode===`voice`&&s.voiceSupported,t=s.mode===`voice`&&!s.voiceSupported?`<p class="banner">${$(Yd())}</p>`:``,n=e?`<div class="dock"><button type="button" class="mic" id="mic" data-action="mic" aria-pressed="false"><span>${d(`play.speak`)}</span></button></div>`:``;return`<div class="screen play${e?` has-mic`:``}" data-screen="play">
       <header class="bar">
         <button type="button" class="ghost" data-action="home">${d(`play.home`)}</button>
