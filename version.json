@@ -1,21 +1,21 @@
 {
-  "version": "2026-12-31-2102b085",
+  "version": "2026-12-31-d871075d",
   "date": "2026-12-31",
   "notes": {
     "zh": [
-      "首页更简单：今日学习只显示复习和已掌握。",
-      "找一找只留一个开始按钮，点了就玩。",
-      "符号一直旋转，语速条也更短。"
+      "没有语音时，首页只留一行小提示。",
+      "点 Hablar 开始后，仍然可以点相同的符号。",
+      "说明里不再提已经拿掉的点选卡片和开始按钮。"
     ],
     "es": [
-      "El inicio es más simple: el estudio de hoy solo muestra el repaso y lo dominado.",
-      "Encuentra el igual tiene un solo botón, y al tocarlo empieza el juego.",
-      "Los símbolos giran siempre, y la velocidad queda en una sola fila."
+      "Si no hay voz, el inicio solo muestra una línea pequeña.",
+      "Después de tocar Hablar, todavía se puede tocar el símbolo igual.",
+      "Las notas ya no mencionan la tarjeta Tocar ni el botón Jugar."
     ],
     "en": [
-      "Home is simpler: today's study only shows review and mastered counts.",
-      "Find the match has one start button, and tapping it starts the game.",
-      "Symbols always rotate, and speed sits on one short row."
+      "When voice is missing, home only shows one small line.",
+      "After tapping Speak, you can still tap the matching symbol.",
+      "The notes no longer mention the removed Tap card or Play button."
     ]
   }
 }
