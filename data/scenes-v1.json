@@ -59,18 +59,442 @@
         }
       ],
       "words": [
-        { "id": "w-taideng", "zh": "台灯", "pinyin": "tái dēng", "es": "lámpara de mesa", "en": "desk lamp", "audio": "scenes/supermarket/words/台灯.mp3" },
-        { "id": "w-wanju", "zh": "玩具", "pinyin": "wán jù", "es": "juguetes", "en": "toys", "audio": "scenes/supermarket/words/玩具.mp3" },
-        { "id": "w-chuangdan", "zh": "床单", "pinyin": "chuáng dān", "es": "sábanas", "en": "bed sheets", "audio": "words/床单.mp3" },
-        { "id": "w-duoshao", "zh": "多少钱", "pinyin": "duō shao qián", "es": "cuánto cuesta", "en": "how much", "audio": "scenes/supermarket/words/多少钱.mp3" },
-        { "id": "w-zhi", "zh": "支", "pinyin": "zhī", "es": "clasificador para bolígrafos", "en": "measure word for pens", "audio": "syl/zhi1.mp3" },
-        { "id": "w-bi", "zh": "笔", "pinyin": "bǐ", "es": "bolígrafo", "en": "pen", "audio": "words/笔.mp3" },
-        { "id": "w-shuaka", "zh": "刷卡", "pinyin": "shuā kǎ", "es": "pagar con tarjeta", "en": "pay by card", "audio": "scenes/supermarket/words/刷卡.mp3" }
+        {
+          "id": "w-taideng",
+          "zh": "台灯",
+          "pinyin": "tái dēng",
+          "es": "lámpara de mesa",
+          "en": "desk lamp",
+          "audio": "scenes/supermarket/words/台灯.mp3"
+        },
+        {
+          "id": "w-wanju",
+          "zh": "玩具",
+          "pinyin": "wán jù",
+          "es": "juguetes",
+          "en": "toys",
+          "audio": "scenes/supermarket/words/玩具.mp3"
+        },
+        {
+          "id": "w-chuangdan",
+          "zh": "床单",
+          "pinyin": "chuáng dān",
+          "es": "sábanas",
+          "en": "bed sheets",
+          "audio": "words/床单.mp3"
+        },
+        {
+          "id": "w-duoshao",
+          "zh": "多少钱",
+          "pinyin": "duō shao qián",
+          "es": "cuánto cuesta",
+          "en": "how much",
+          "audio": "scenes/supermarket/words/多少钱.mp3"
+        },
+        {
+          "id": "w-zhi",
+          "zh": "支",
+          "pinyin": "zhī",
+          "es": "clasificador para bolígrafos",
+          "en": "measure word for pens",
+          "audio": "syl/zhi1.mp3"
+        },
+        {
+          "id": "w-bi",
+          "zh": "笔",
+          "pinyin": "bǐ",
+          "es": "bolígrafo",
+          "en": "pen",
+          "audio": "words/笔.mp3"
+        },
+        {
+          "id": "w-shuaka",
+          "zh": "刷卡",
+          "pinyin": "shuā kǎ",
+          "es": "pagar con tarjeta",
+          "en": "pay by card",
+          "audio": "scenes/supermarket/words/刷卡.mp3"
+        }
       ],
       "challengeEs": "Esta semana, una persona de la familia hace de cajero y otra compra una lámpara y dos bolígrafos usando estas frases.",
       "challengeEn": "This week, one family member plays the cashier and another buys a lamp and two pens using these sentences.",
       "doneEs": "¡Ya puedes decir 7 frases en el supermercado!",
       "doneEn": "You can already say 7 Chinese sentences at the supermarket!"
+    },
+    {
+      "id": "wenlu",
+      "titleZh": "问路",
+      "titleEs": "Pedir indicaciones",
+      "titleEn": "Asking for directions",
+      "illustration": "wenlu",
+      "sentences": [
+        {
+          "id": "s01",
+          "zh": "请问，洗手间在哪里？",
+          "pinyin": "qǐng wèn, xǐ shǒu jiān zài nǎ lǐ?",
+          "es": "Disculpe, ¿dónde está el baño?",
+          "en": "Excuse me, where is the restroom?"
+        },
+        {
+          "id": "s02",
+          "zh": "洗手间在左边。",
+          "pinyin": "xǐ shǒu jiān zài zuǒ bian.",
+          "es": "El baño está a la izquierda.",
+          "en": "The restroom is on the left."
+        },
+        {
+          "id": "s03",
+          "zh": "那超市在哪里？",
+          "pinyin": "nà chāo shì zài nǎ lǐ?",
+          "es": "¿Y dónde está el supermercado?",
+          "en": "And where is the supermarket?"
+        },
+        {
+          "id": "s04",
+          "zh": "超市在右边，就在医院旁边。",
+          "pinyin": "chāo shì zài yòu bian, jiù zài yī yuàn páng biān.",
+          "es": "El supermercado está a la derecha, justo al lado del hospital.",
+          "en": "The supermarket is on the right, right next to the hospital."
+        },
+        {
+          "id": "s05",
+          "zh": "医院远吗？",
+          "pinyin": "yī yuàn yuǎn ma?",
+          "es": "¿El hospital está lejos?",
+          "en": "Is the hospital far?"
+        },
+        {
+          "id": "s06",
+          "zh": "不远，走五分钟就到了。",
+          "pinyin": "bù yuǎn, zǒu wǔ fēn zhōng jiù dào le.",
+          "es": "No está lejos; se llega caminando en cinco minutos.",
+          "en": "It's not far; you can walk there in five minutes."
+        },
+        {
+          "id": "s07",
+          "zh": "好的，谢谢您！",
+          "pinyin": "hǎo de, xiè xie nín!",
+          "es": "¡Muy bien, gracias!",
+          "en": "Okay, thank you!"
+        }
+      ],
+      "words": [
+        {
+          "id": "w-xishoujian",
+          "zh": "洗手间",
+          "pinyin": "xǐ shǒu jiān",
+          "es": "baño",
+          "en": "restroom",
+          "audio": "words/洗手间.mp3"
+        },
+        {
+          "id": "w-zuobian",
+          "zh": "左边",
+          "pinyin": "zuǒ bian",
+          "es": "izquierda",
+          "en": "left side",
+          "audio": "words/左边.mp3"
+        },
+        {
+          "id": "w-chaoshi",
+          "zh": "超市",
+          "pinyin": "chāo shì",
+          "es": "supermercado",
+          "en": "supermarket",
+          "audio": "words/超市.mp3"
+        },
+        {
+          "id": "w-youbian",
+          "zh": "右边",
+          "pinyin": "yòu bian",
+          "es": "derecha",
+          "en": "right side",
+          "audio": "words/右边.mp3"
+        },
+        {
+          "id": "w-yiyuan",
+          "zh": "医院",
+          "pinyin": "yī yuàn",
+          "es": "hospital",
+          "en": "hospital",
+          "audio": "words/医院.mp3"
+        },
+        {
+          "id": "w-pangbian",
+          "zh": "旁边",
+          "pinyin": "páng biān",
+          "es": "al lado",
+          "en": "beside",
+          "audio": "words/旁边.mp3"
+        },
+        {
+          "id": "w-nali",
+          "zh": "哪里",
+          "pinyin": "nǎ lǐ",
+          "es": "dónde",
+          "en": "where",
+          "audio": "words/哪里.mp3"
+        }
+      ],
+      "challengeEs": "Esta semana, una persona de la familia pregunta dónde están el baño, el supermercado y el hospital, y otra indica el camino usando estas frases.",
+      "challengeEn": "This week, one family member asks where the restroom, supermarket and hospital are, and another gives directions using these sentences.",
+      "doneEs": "¡Ya puedes decir 7 frases para preguntar direcciones!",
+      "doneEn": "You can already say 7 Chinese sentences for asking for directions!"
+    },
+    {
+      "id": "chuxing",
+      "titleZh": "坐车出门",
+      "titleEs": "Salir en carro, taxi o autobús",
+      "titleEn": "Going out by car, bus or taxi",
+      "illustration": "chuxing",
+      "sentences": [
+        {
+          "id": "s01",
+          "zh": "我们怎么去机场？",
+          "pinyin": "wǒ men zěn me qù jī chǎng?",
+          "es": "¿Cómo vamos al aeropuerto?",
+          "en": "How are we getting to the airport?"
+        },
+        {
+          "id": "s02",
+          "zh": "我不会开车。",
+          "pinyin": "wǒ bú huì kāi chē.",
+          "es": "No sé manejar.",
+          "en": "I don't know how to drive."
+        },
+        {
+          "id": "s03",
+          "zh": "坐出租车太贵了，我们坐公交车吧。",
+          "pinyin": "zuò chū zū chē tài guì le, wǒ men zuò gōng jiāo chē ba.",
+          "es": "Tomar un taxi es demasiado caro; tomemos el autobús.",
+          "en": "Taking a taxi is too expensive; let's take the bus."
+        },
+        {
+          "id": "s04",
+          "zh": "车票多少钱？",
+          "pinyin": "chē piào duō shao qián?",
+          "es": "¿Cuánto cuesta el boleto?",
+          "en": "How much does the ticket cost?"
+        },
+        {
+          "id": "s05",
+          "zh": "一张车票两块钱，很便宜。",
+          "pinyin": "yì zhāng chē piào liǎng kuài qián, hěn pián yi.",
+          "es": "Un boleto cuesta dos yuanes; es muy barato.",
+          "en": "One ticket costs two yuan; it's very cheap."
+        },
+        {
+          "id": "s06",
+          "zh": "好，我们一起走吧！",
+          "pinyin": "hǎo, wǒ men yì qǐ zǒu ba!",
+          "es": "¡Bueno, vamos juntos!",
+          "en": "Okay, let's go together!"
+        },
+        {
+          "id": "s07",
+          "zh": "我们到了！",
+          "pinyin": "wǒ men dào le!",
+          "es": "¡Llegamos!",
+          "en": "We're here!"
+        }
+      ],
+      "words": [
+        {
+          "id": "w-women",
+          "zh": "我们",
+          "pinyin": "wǒ men",
+          "es": "nosotros",
+          "en": "we",
+          "audio": "words/我们.mp3"
+        },
+        {
+          "id": "w-jichang",
+          "zh": "机场",
+          "pinyin": "jī chǎng",
+          "es": "aeropuerto",
+          "en": "airport",
+          "audio": "words/机场.mp3"
+        },
+        {
+          "id": "w-kaiche",
+          "zh": "开车",
+          "pinyin": "kāi chē",
+          "es": "manejar",
+          "en": "to drive",
+          "audio": "words/开车.mp3"
+        },
+        {
+          "id": "w-chuzuche",
+          "zh": "出租车",
+          "pinyin": "chū zū chē",
+          "es": "taxi",
+          "en": "taxi",
+          "audio": "scenes/chuxing/words/出租车.mp3"
+        },
+        {
+          "id": "w-chepiao",
+          "zh": "车票",
+          "pinyin": "chē piào",
+          "es": "boleto",
+          "en": "travel ticket",
+          "audio": "words/车票.mp3"
+        },
+        {
+          "id": "w-gui",
+          "zh": "贵",
+          "pinyin": "guì",
+          "es": "caro",
+          "en": "expensive",
+          "audio": "words/贵.mp3"
+        },
+        {
+          "id": "w-pianyi",
+          "zh": "便宜",
+          "pinyin": "pián yi",
+          "es": "barato",
+          "en": "cheap",
+          "audio": "words/便宜.mp3"
+        }
+      ],
+      "challengeEs": "Esta semana, dos personas de la familia planean cómo ir al aeropuerto, preguntan cuánto cuesta el boleto y fingen que llegan usando estas frases.",
+      "challengeEn": "This week, two family members plan how to get to the airport, ask how much the ticket costs, and pretend to arrive using these sentences.",
+      "doneEs": "¡Ya puedes decir 7 frases para salir en carro, taxi o autobús!",
+      "doneEn": "You can already say 7 Chinese sentences for going out by car, bus or taxi!"
+    },
+    {
+      "id": "zaijia",
+      "titleZh": "在家",
+      "titleEs": "En casa",
+      "titleEn": "At home",
+      "illustration": "zaijia",
+      "sentences": [
+        {
+          "id": "s01",
+          "zh": "妈妈，爸爸下班了吗？",
+          "pinyin": "mā ma, bà ba xià bān le ma?",
+          "es": "Mamá, ¿papá ya salió del trabajo?",
+          "en": "Mom, has Dad finished work?"
+        },
+        {
+          "id": "s02",
+          "zh": "还没有，你来帮我准备晚饭吧。",
+          "pinyin": "hái méi yǒu, nǐ lái bāng wǒ zhǔn bèi wǎn fàn ba.",
+          "es": "Todavía no; ven a ayudarme a preparar la cena.",
+          "en": "Not yet; come and help me prepare dinner."
+        },
+        {
+          "id": "s03",
+          "zh": "好的，等爸爸回来，我们一起吃饭。",
+          "pinyin": "hǎo de, děng bà ba huí lai, wǒ men yì qǐ chī fàn.",
+          "es": "Está bien; cuando vuelva papá, comeremos juntos.",
+          "en": "Okay; when Dad gets back, we'll eat together."
+        },
+        {
+          "id": "s04",
+          "zh": "好，吃完饭你去洗澡吧。",
+          "pinyin": "hǎo, chī wán fàn nǐ qù xǐ zǎo ba.",
+          "es": "Bueno, después de comer ve a bañarte.",
+          "en": "Okay, go take a shower after eating."
+        },
+        {
+          "id": "s05",
+          "zh": "我能先看电视吗？",
+          "pinyin": "wǒ néng xiān kàn diàn shì ma?",
+          "es": "¿Puedo ver la televisión primero?",
+          "en": "Can I watch TV first?"
+        },
+        {
+          "id": "s06",
+          "zh": "先洗澡，再看电视。",
+          "pinyin": "xiān xǐ zǎo, zài kàn diàn shì.",
+          "es": "Primero báñate y luego ves la televisión.",
+          "en": "Take a shower first, then watch TV."
+        },
+        {
+          "id": "s07",
+          "zh": "妈妈，我想睡觉了。",
+          "pinyin": "mā ma, wǒ xiǎng shuì jiào le.",
+          "es": "Mamá, ya quiero ir a dormir.",
+          "en": "Mom, I want to go to sleep now."
+        },
+        {
+          "id": "s08",
+          "zh": "去睡觉吧，明天七点起床。",
+          "pinyin": "qù shuì jiào ba, míng tiān qī diǎn qǐ chuáng.",
+          "es": "Ve a dormir; mañana te levantas a las siete.",
+          "en": "Go to bed; you get up at seven tomorrow."
+        }
+      ],
+      "words": [
+        {
+          "id": "w-xiaban",
+          "zh": "下班",
+          "pinyin": "xià bān",
+          "es": "salir del trabajo",
+          "en": "to finish work",
+          "audio": "words/下班.mp3"
+        },
+        {
+          "id": "w-huilai",
+          "zh": "回来",
+          "pinyin": "huí lai",
+          "es": "volver",
+          "en": "to come back",
+          "audio": "words/回来.mp3"
+        },
+        {
+          "id": "w-women",
+          "zh": "我们",
+          "pinyin": "wǒ men",
+          "es": "nosotros",
+          "en": "we",
+          "audio": "words/我们.mp3"
+        },
+        {
+          "id": "w-zhunbei",
+          "zh": "准备",
+          "pinyin": "zhǔn bèi",
+          "es": "preparar",
+          "en": "to prepare",
+          "audio": "words/准备.mp3"
+        },
+        {
+          "id": "w-xizao",
+          "zh": "洗澡",
+          "pinyin": "xǐ zǎo",
+          "es": "bañarse",
+          "en": "to bathe",
+          "audio": "words/洗澡.mp3"
+        },
+        {
+          "id": "w-dianshi",
+          "zh": "电视",
+          "pinyin": "diàn shì",
+          "es": "televisión",
+          "en": "television",
+          "audio": "words/电视.mp3"
+        },
+        {
+          "id": "w-qichuang",
+          "zh": "起床",
+          "pinyin": "qǐ chuáng",
+          "es": "levantarse",
+          "en": "to get up",
+          "audio": "words/起床.mp3"
+        },
+        {
+          "id": "w-shuijiao",
+          "zh": "睡觉",
+          "pinyin": "shuì jiào",
+          "es": "dormir",
+          "en": "to sleep",
+          "audio": "words/睡觉.mp3"
+        }
+      ],
+      "challengeEs": "Esta semana, una persona de la familia hace de mamá y otra de hijo o hija; usen estas frases para representar una tarde en casa.",
+      "challengeEn": "This week, one family member plays Mom and another plays the child; use these sentences to act out an evening at home.",
+      "doneEs": "¡Ya puedes decir 8 frases sobre la vida en casa!",
+      "doneEn": "You can already say 8 Chinese sentences about life at home!"
     }
   ]
 }
