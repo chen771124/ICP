@@ -83,7 +83,7 @@
     {
       "id": "r-05",
       "zh": "请再说一遍。",
-      "pinyin": "qǐng zài shuō yī biàn 。",
+      "pinyin": "qǐng zài shuō yí biàn 。",
       "es": "Por favor, dilo otra vez.",
       "en": "Please say it again.",
       "audio": {
@@ -317,7 +317,7 @@
     {
       "id": "q-042",
       "zh": "你能再说一遍吗？",
-      "pinyin": "nǐ néng zài shuō yī biàn ma ？",
+      "pinyin": "nǐ néng zài shuō yí biàn ma ？",
       "es": "¿Puedes repetirlo?",
       "en": "Can you say that again?",
       "audio": {
@@ -407,7 +407,7 @@
     {
       "id": "beginner-wait",
       "zh": "请等一下，我想想。",
-      "pinyin": "qǐng děng yī xià ， wǒ xiǎng xiǎng 。",
+      "pinyin": "qǐng děng yí xià ， wǒ xiǎng xiǎng 。",
       "es": "Espera un momento, déjame pensar.",
       "en": "Please wait, let me think.",
       "audio": {
@@ -515,7 +515,7 @@
     {
       "id": "q-015",
       "zh": "你能慢慢地读一遍吗？",
-      "pinyin": "nǐ néng màn màn dì dú yī biàn ma ？",
+      "pinyin": "nǐ néng màn màn dì dú yí biàn ma ？",
       "es": "¿Puedes pronunciarla lentamente?",
       "en": "Can you pronounce it slowly?",
       "audio": {
@@ -587,7 +587,7 @@
     {
       "id": "q-031",
       "zh": "你能给我解释一下吗？",
-      "pinyin": "nǐ néng gěi wǒ jiě shì yī xià ma ？",
+      "pinyin": "nǐ néng gěi wǒ jiě shì yí xià ma ？",
       "es": "¿Puedes explicármelo?",
       "en": "Can you explain it to me?",
       "audio": {
@@ -783,6 +783,816 @@
       "rank": 42
     },
     {
+      "id": "q-101",
+      "zh": "这个多少钱？",
+      "pinyin": "zhè ge duō shao qián ？",
+      "es": "¿Cuánto cuesta esto?",
+      "en": "How much does this cost?",
+      "audio": {
+        "zh": "guiding/zh/q-101.mp3",
+        "es": "guiding/es/q-101.mp3",
+        "en": "guiding/en/q-101.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 43
+    },
+    {
+      "id": "q-102",
+      "zh": "那个多少钱？",
+      "pinyin": "nà ge duō shao qián ？",
+      "es": "¿Cuánto cuesta eso?",
+      "en": "How much does that cost?",
+      "audio": {
+        "zh": "guiding/zh/q-102.mp3",
+        "es": "guiding/es/q-102.mp3",
+        "en": "guiding/en/q-102.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 44
+    },
+    {
+      "id": "q-103",
+      "zh": "这个便宜吗？",
+      "pinyin": "zhè ge pián yi ma ？",
+      "es": "¿Esto es barato?",
+      "en": "Is this cheap?",
+      "audio": {
+        "zh": "guiding/zh/q-103.mp3",
+        "es": "guiding/es/q-103.mp3",
+        "en": "guiding/en/q-103.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 45
+    },
+    {
+      "id": "q-104",
+      "zh": "这个贵吗？",
+      "pinyin": "zhè ge guì ma ？",
+      "es": "¿Esto es caro?",
+      "en": "Is this expensive?",
+      "audio": {
+        "zh": "guiding/zh/q-104.mp3",
+        "es": "guiding/es/q-104.mp3",
+        "en": "guiding/en/q-104.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 46
+    },
+    {
+      "id": "q-105",
+      "zh": "你想买衣服吗？",
+      "pinyin": "nǐ xiǎng mǎi yī fu ma ？",
+      "es": "¿Quieres comprar ropa?",
+      "en": "Do you want to buy clothes?",
+      "audio": {
+        "zh": "guiding/zh/q-105.mp3",
+        "es": "guiding/es/q-105.mp3",
+        "en": "guiding/en/q-105.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 47
+    },
+    {
+      "id": "q-106",
+      "zh": "超市在哪里？",
+      "pinyin": "chāo shì zài nǎ lǐ ？",
+      "es": "¿Dónde está el supermercado?",
+      "en": "Where is the supermarket?",
+      "audio": {
+        "zh": "guiding/zh/q-106.mp3",
+        "es": "guiding/es/q-106.mp3",
+        "en": "guiding/en/q-106.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 48
+    },
+    {
+      "id": "q-107",
+      "zh": "洗手间在哪里？",
+      "pinyin": "xǐ shǒu jiān zài nǎ lǐ ？",
+      "es": "¿Dónde está el baño?",
+      "en": "Where is the restroom?",
+      "audio": {
+        "zh": "guiding/zh/q-107.mp3",
+        "es": "guiding/es/q-107.mp3",
+        "en": "guiding/en/q-107.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 49
+    },
+    {
+      "id": "q-108",
+      "zh": "医院在哪里？",
+      "pinyin": "yī yuàn zài nǎ lǐ ？",
+      "es": "¿Dónde está el hospital?",
+      "en": "Where is the hospital?",
+      "audio": {
+        "zh": "guiding/zh/q-108.mp3",
+        "es": "guiding/es/q-108.mp3",
+        "en": "guiding/en/q-108.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 50
+    },
+    {
+      "id": "q-109",
+      "zh": "书店在哪里？",
+      "pinyin": "shū diàn zài nǎ lǐ ？",
+      "es": "¿Dónde está la librería?",
+      "en": "Where is the bookstore?",
+      "audio": {
+        "zh": "guiding/zh/q-109.mp3",
+        "es": "guiding/es/q-109.mp3",
+        "en": "guiding/en/q-109.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 51
+    },
+    {
+      "id": "q-110",
+      "zh": "机场在哪里？",
+      "pinyin": "jī chǎng zài nǎ lǐ ？",
+      "es": "¿Dónde está el aeropuerto?",
+      "en": "Where is the airport?",
+      "audio": {
+        "zh": "guiding/zh/q-110.mp3",
+        "es": "guiding/es/q-110.mp3",
+        "en": "guiding/en/q-110.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 52
+    },
+    {
+      "id": "q-111",
+      "zh": "酒店在哪里？",
+      "pinyin": "jiǔ diàn zài nǎ lǐ ？",
+      "es": "¿Dónde está el hotel?",
+      "en": "Where is the hotel?",
+      "audio": {
+        "zh": "guiding/zh/q-111.mp3",
+        "es": "guiding/es/q-111.mp3",
+        "en": "guiding/en/q-111.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 53
+    },
+    {
+      "id": "q-112",
+      "zh": "图书馆在哪里？",
+      "pinyin": "tú shū guǎn zài nǎ lǐ ？",
+      "es": "¿Dónde está la biblioteca?",
+      "en": "Where is the library?",
+      "audio": {
+        "zh": "guiding/zh/q-112.mp3",
+        "es": "guiding/es/q-112.mp3",
+        "en": "guiding/en/q-112.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 54
+    },
+    {
+      "id": "q-113",
+      "zh": "公园在哪里？",
+      "pinyin": "gōng yuán zài nǎ lǐ ？",
+      "es": "¿Dónde está el parque?",
+      "en": "Where is the park?",
+      "audio": {
+        "zh": "guiding/zh/q-113.mp3",
+        "es": "guiding/es/q-113.mp3",
+        "en": "guiding/en/q-113.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 55
+    },
+    {
+      "id": "q-114",
+      "zh": "教室在哪里？",
+      "pinyin": "jiào shì zài nǎ lǐ ？",
+      "es": "¿Dónde está el aula?",
+      "en": "Where is the classroom?",
+      "audio": {
+        "zh": "guiding/zh/q-114.mp3",
+        "es": "guiding/es/q-114.mp3",
+        "en": "guiding/en/q-114.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 56
+    },
+    {
+      "id": "q-115",
+      "zh": "电影院在哪里？",
+      "pinyin": "diàn yǐng yuàn zài nǎ lǐ ？",
+      "es": "¿Dónde está el cine?",
+      "en": "Where is the movie theater?",
+      "audio": {
+        "zh": "guiding/zh/q-115.mp3",
+        "es": "guiding/es/q-115.mp3",
+        "en": "guiding/en/q-115.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 57
+    },
+    {
+      "id": "q-116",
+      "zh": "你的手机在哪里？",
+      "pinyin": "nǐ de shǒu jī zài nǎ lǐ ？",
+      "es": "¿Dónde está tu celular?",
+      "en": "Where is your cell phone?",
+      "audio": {
+        "zh": "guiding/zh/q-116.mp3",
+        "es": "guiding/es/q-116.mp3",
+        "en": "guiding/en/q-116.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 58
+    },
+    {
+      "id": "q-117",
+      "zh": "你的钱包在哪里？",
+      "pinyin": "nǐ de qián bāo zài nǎ lǐ ？",
+      "es": "¿Dónde está tu billetera?",
+      "en": "Where is your wallet?",
+      "audio": {
+        "zh": "guiding/zh/q-117.mp3",
+        "es": "guiding/es/q-117.mp3",
+        "en": "guiding/en/q-117.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 59
+    },
+    {
+      "id": "q-118",
+      "zh": "你会开车吗？",
+      "pinyin": "nǐ huì kāi chē ma ？",
+      "es": "¿Sabes manejar?",
+      "en": "Can you drive?",
+      "audio": {
+        "zh": "guiding/zh/q-118.mp3",
+        "es": "guiding/es/q-118.mp3",
+        "en": "guiding/en/q-118.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 60
+    },
+    {
+      "id": "q-119",
+      "zh": "你会游泳吗？",
+      "pinyin": "nǐ huì yóu yǒng ma ？",
+      "es": "¿Sabes nadar?",
+      "en": "Can you swim?",
+      "audio": {
+        "zh": "guiding/zh/q-119.mp3",
+        "es": "guiding/es/q-119.mp3",
+        "en": "guiding/en/q-119.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 61
+    },
+    {
+      "id": "q-120",
+      "zh": "你会唱歌吗？",
+      "pinyin": "nǐ huì chàng gē ma ？",
+      "es": "¿Sabes cantar?",
+      "en": "Can you sing?",
+      "audio": {
+        "zh": "guiding/zh/q-120.mp3",
+        "es": "guiding/es/q-120.mp3",
+        "en": "guiding/en/q-120.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 62
+    },
+    {
+      "id": "q-121",
+      "zh": "你会跳舞吗？",
+      "pinyin": "nǐ huì tiào wǔ ma ？",
+      "es": "¿Sabes bailar?",
+      "en": "Can you dance?",
+      "audio": {
+        "zh": "guiding/zh/q-121.mp3",
+        "es": "guiding/es/q-121.mp3",
+        "en": "guiding/en/q-121.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 63
+    },
+    {
+      "id": "q-122",
+      "zh": "你会骑自行车吗？",
+      "pinyin": "nǐ huì qí zì xíng chē ma ？",
+      "es": "¿Sabes andar en bicicleta?",
+      "en": "Can you ride a bicycle?",
+      "audio": {
+        "zh": "guiding/zh/q-122.mp3",
+        "es": "guiding/es/q-122.mp3",
+        "en": "guiding/en/q-122.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 64
+    },
+    {
+      "id": "q-123",
+      "zh": "你喜欢看电影吗？",
+      "pinyin": "nǐ xǐ huan kàn diàn yǐng ma ？",
+      "es": "¿Te gusta ver películas?",
+      "en": "Do you like watching movies?",
+      "audio": {
+        "zh": "guiding/zh/q-123.mp3",
+        "es": "guiding/es/q-123.mp3",
+        "en": "guiding/en/q-123.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 65
+    },
+    {
+      "id": "q-124",
+      "zh": "你喜欢听音乐吗？",
+      "pinyin": "nǐ xǐ huan tīng yīn yuè ma ？",
+      "es": "¿Te gusta escuchar música?",
+      "en": "Do you like listening to music?",
+      "audio": {
+        "zh": "guiding/zh/q-124.mp3",
+        "es": "guiding/es/q-124.mp3",
+        "en": "guiding/en/q-124.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 66
+    },
+    {
+      "id": "q-125",
+      "zh": "你喜欢运动吗？",
+      "pinyin": "nǐ xǐ huan yùn dòng ma ？",
+      "es": "¿Te gusta hacer ejercicio?",
+      "en": "Do you like exercising?",
+      "audio": {
+        "zh": "guiding/zh/q-125.mp3",
+        "es": "guiding/es/q-125.mp3",
+        "en": "guiding/en/q-125.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 67
+    },
+    {
+      "id": "q-126",
+      "zh": "你今天上课吗？",
+      "pinyin": "nǐ jīn tiān shàng kè ma ？",
+      "es": "¿Hoy tienes clase?",
+      "en": "Do you have class today?",
+      "audio": {
+        "zh": "guiding/zh/q-126.mp3",
+        "es": "guiding/es/q-126.mp3",
+        "en": "guiding/en/q-126.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 68
+    },
+    {
+      "id": "q-127",
+      "zh": "你生病了吗？",
+      "pinyin": "nǐ shēng bìng le ma ？",
+      "es": "¿Estás enfermo?",
+      "en": "Are you sick?",
+      "audio": {
+        "zh": "guiding/zh/q-127.mp3",
+        "es": "guiding/es/q-127.mp3",
+        "en": "guiding/en/q-127.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 69
+    },
+    {
+      "id": "q-128",
+      "zh": "你明天回来吗？",
+      "pinyin": "nǐ míng tiān huí lai ma ？",
+      "es": "¿Vuelves mañana?",
+      "en": "Are you coming back tomorrow?",
+      "audio": {
+        "zh": "guiding/zh/q-128.mp3",
+        "es": "guiding/es/q-128.mp3",
+        "en": "guiding/en/q-128.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 70
+    },
+    {
+      "id": "q-129",
+      "zh": "你认识他吗？",
+      "pinyin": "nǐ rèn shi tā ma ？",
+      "es": "¿Lo conoces?",
+      "en": "Do you know him?",
+      "audio": {
+        "zh": "guiding/zh/q-129.mp3",
+        "es": "guiding/es/q-129.mp3",
+        "en": "guiding/en/q-129.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 71
+    },
+    {
+      "id": "q-130",
+      "zh": "你知道医院在哪里吗？",
+      "pinyin": "nǐ zhī dào yī yuàn zài nǎ lǐ ma ？",
+      "es": "¿Sabes dónde está el hospital?",
+      "en": "Do you know where the hospital is?",
+      "audio": {
+        "zh": "guiding/zh/q-130.mp3",
+        "es": "guiding/es/q-130.mp3",
+        "en": "guiding/en/q-130.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 72
+    },
+    {
+      "id": "q-131",
+      "zh": "你能告诉我吗？",
+      "pinyin": "nǐ néng gào su wǒ ma ？",
+      "es": "¿Puedes decirme?",
+      "en": "Can you tell me?",
+      "audio": {
+        "zh": "guiding/zh/q-131.mp3",
+        "es": "guiding/es/q-131.mp3",
+        "en": "guiding/en/q-131.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 73
+    },
+    {
+      "id": "q-133",
+      "zh": "你想去超市吗？",
+      "pinyin": "nǐ xiǎng qù chāo shì ma ？",
+      "es": "¿Quieres ir al supermercado?",
+      "en": "Do you want to go to the supermarket?",
+      "audio": {
+        "zh": "guiding/zh/q-133.mp3",
+        "es": "guiding/es/q-133.mp3",
+        "en": "guiding/en/q-133.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 74
+    },
+    {
+      "id": "q-134",
+      "zh": "你想买车票吗？",
+      "pinyin": "nǐ xiǎng mǎi chē piào ma ？",
+      "es": "¿Quieres comprar un boleto?",
+      "en": "Do you want to buy a ticket?",
+      "audio": {
+        "zh": "guiding/zh/q-134.mp3",
+        "es": "guiding/es/q-134.mp3",
+        "en": "guiding/en/q-134.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 75
+    },
+    {
+      "id": "q-135",
+      "zh": "商店在左边还是右边？",
+      "pinyin": "shāng diàn zài zuǒ bian hái shì yòu bian ？",
+      "es": "¿La tienda está a la izquierda o a la derecha?",
+      "en": "Is the store on the left or on the right?",
+      "audio": {
+        "zh": "guiding/zh/q-135.mp3",
+        "es": "guiding/es/q-135.mp3",
+        "en": "guiding/en/q-135.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 76
+    },
+    {
+      "id": "q-136",
+      "zh": "你喜欢打球吗？",
+      "pinyin": "nǐ xǐ huan dǎ qiú ma ？",
+      "es": "¿Te gusta jugar a la pelota?",
+      "en": "Do you like playing ball?",
+      "audio": {
+        "zh": "guiding/zh/q-136.mp3",
+        "es": "guiding/es/q-136.mp3",
+        "en": "guiding/en/q-136.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 77
+    },
+    {
+      "id": "q-137",
+      "zh": "你明天有考试吗？",
+      "pinyin": "nǐ míng tiān yǒu kǎo shì ma ？",
+      "es": "¿Mañana tienes examen?",
+      "en": "Do you have an exam tomorrow?",
+      "audio": {
+        "zh": "guiding/zh/q-137.mp3",
+        "es": "guiding/es/q-137.mp3",
+        "en": "guiding/en/q-137.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 78
+    },
+    {
+      "id": "q-138",
+      "zh": "你想喝果汁吗？",
+      "pinyin": "nǐ xiǎng hē guǒ zhī ma ？",
+      "es": "¿Quieres tomar jugo?",
+      "en": "Do you want to drink juice?",
+      "audio": {
+        "zh": "guiding/zh/q-138.mp3",
+        "es": "guiding/es/q-138.mp3",
+        "en": "guiding/en/q-138.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 79
+    },
+    {
+      "id": "q-139",
+      "zh": "这件衣服漂亮吗？",
+      "pinyin": "zhè jiàn yī fu piào liang ma ？",
+      "es": "¿Es bonita esta ropa?",
+      "en": "Are these clothes pretty?",
+      "audio": {
+        "zh": "guiding/zh/q-139.mp3",
+        "es": "guiding/es/q-139.mp3",
+        "en": "guiding/en/q-139.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 80
+    },
+    {
+      "id": "q-140",
+      "zh": "你下班了吗？",
+      "pinyin": "nǐ xià bān le ma ？",
+      "es": "¿Ya saliste del trabajo?",
+      "en": "Did you finish work?",
+      "audio": {
+        "zh": "guiding/zh/q-140.mp3",
+        "es": "guiding/es/q-140.mp3",
+        "en": "guiding/en/q-140.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 81
+    },
+    {
+      "id": "q-141",
+      "zh": "你累吗？",
+      "pinyin": "nǐ lèi ma ？",
+      "es": "¿Estás cansado?",
+      "en": "Are you tired?",
+      "audio": {
+        "zh": "guiding/zh/q-141.mp3",
+        "es": "guiding/es/q-141.mp3",
+        "en": "guiding/en/q-141.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 82
+    },
+    {
+      "id": "q-142",
+      "zh": "你能帮我准备晚饭吗？",
+      "pinyin": "nǐ néng bāng wǒ zhǔn bèi wǎn fàn ma ？",
+      "es": "¿Puedes ayudarme a preparar la cena?",
+      "en": "Can you help me prepare dinner?",
+      "audio": {
+        "zh": "guiding/zh/q-142.mp3",
+        "es": "guiding/es/q-142.mp3",
+        "en": "guiding/en/q-142.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 83
+    },
+    {
+      "id": "q-143",
+      "zh": "这个怎么卖？",
+      "pinyin": "zhè ge zěn me mài ？",
+      "es": "¿A cómo está esto?",
+      "en": "How much is this sold for?",
+      "audio": {
+        "zh": "guiding/zh/q-143.mp3",
+        "es": "guiding/es/q-143.mp3",
+        "en": "guiding/en/q-143.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 84
+    },
+    {
+      "id": "q-144",
+      "zh": "你怎么去机场？",
+      "pinyin": "nǐ zěn me qù jī chǎng ？",
+      "es": "¿Cómo vas al aeropuerto?",
+      "en": "How are you getting to the airport?",
+      "audio": {
+        "zh": "guiding/zh/q-144.mp3",
+        "es": "guiding/es/q-144.mp3",
+        "en": "guiding/en/q-144.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 85
+    },
+    {
+      "id": "q-145",
+      "zh": "你为什么生气？",
+      "pinyin": "nǐ wèi shén me shēng qì ？",
+      "es": "¿Por qué estás enojado?",
+      "en": "Why are you angry?",
+      "audio": {
+        "zh": "guiding/zh/q-145.mp3",
+        "es": "guiding/es/q-145.mp3",
+        "en": "guiding/en/q-145.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 86
+    },
+    {
+      "id": "q-146",
+      "zh": "你叫什么名字？",
+      "pinyin": "nǐ jiào shén me míng zi ？",
+      "es": "¿Cómo te llamas?",
+      "en": "What is your name?",
+      "audio": {
+        "zh": "guiding/zh/q-146.mp3",
+        "es": "guiding/es/q-146.mp3",
+        "en": "guiding/en/q-146.mp3"
+      },
+      "source": "core",
+      "usefulness": 4,
+      "difficulty": 2,
+      "nearDuplicate": false,
+      "tier": 2,
+      "rank": 87
+    },
+    {
       "id": "q-006",
       "zh": "这种情况应该怎么说？",
       "pinyin": "zhè zhǒng qíng kuàng yīng gāi zěn me shuō ？",
@@ -798,7 +1608,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 2,
-      "rank": 43
+      "rank": 88
     },
     {
       "id": "p-13-0",
@@ -816,7 +1626,7 @@
       "difficulty": 2,
       "nearDuplicate": true,
       "tier": 2,
-      "rank": 44
+      "rank": 89
     },
     {
       "id": "q-013",
@@ -834,7 +1644,7 @@
       "difficulty": 2,
       "nearDuplicate": true,
       "tier": 2,
-      "rank": 45
+      "rank": 90
     },
     {
       "id": "q-051",
@@ -852,7 +1662,7 @@
       "difficulty": 2,
       "nearDuplicate": true,
       "tier": 2,
-      "rank": 46
+      "rank": 91
     },
     {
       "id": "p-03-1",
@@ -870,7 +1680,7 @@
       "difficulty": 2,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 47
+      "rank": 92
     },
     {
       "id": "p-05-0",
@@ -888,7 +1698,7 @@
       "difficulty": 2,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 48
+      "rank": 93
     },
     {
       "id": "p-05-1",
@@ -906,7 +1716,7 @@
       "difficulty": 2,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 49
+      "rank": 94
     },
     {
       "id": "p-05-2",
@@ -924,7 +1734,7 @@
       "difficulty": 2,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 50
+      "rank": 95
     },
     {
       "id": "p-07-0",
@@ -942,7 +1752,7 @@
       "difficulty": 2,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 51
+      "rank": 96
     },
     {
       "id": "p-07-1",
@@ -960,12 +1770,12 @@
       "difficulty": 2,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 52
+      "rank": 97
     },
     {
       "id": "p-10-0",
       "zh": "你能多说一些吗？",
-      "pinyin": "nǐ néng duō shuō yī xiē ma ？",
+      "pinyin": "nǐ néng duō shuō yì xiē ma ？",
       "es": "¿Puedes decir un poco más?",
       "en": "Can you say a little more?",
       "audio": {
@@ -978,7 +1788,7 @@
       "difficulty": 2,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 53
+      "rank": 98
     },
     {
       "id": "p-14-0",
@@ -996,7 +1806,7 @@
       "difficulty": 2,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 54
+      "rank": 99
     },
     {
       "id": "p-14-1",
@@ -1014,7 +1824,7 @@
       "difficulty": 2,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 55
+      "rank": 100
     },
     {
       "id": "q-005",
@@ -1032,7 +1842,7 @@
       "difficulty": 2,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 56
+      "rank": 101
     },
     {
       "id": "q-026",
@@ -1050,12 +1860,12 @@
       "difficulty": 2,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 57
+      "rank": 102
     },
     {
       "id": "q-035",
       "zh": "你能换一种方式解释吗？",
-      "pinyin": "nǐ néng huàn yī zhǒng fāng shì jiě shì ma ？",
+      "pinyin": "nǐ néng huàn yì zhǒng fāng shì jiě shì ma ？",
       "es": "¿Puedes explicármelo de otra manera?",
       "en": "Can you explain it in another way?",
       "audio": {
@@ -1068,7 +1878,7 @@
       "difficulty": 2,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 58
+      "rank": 103
     },
     {
       "id": "q-043",
@@ -1086,12 +1896,12 @@
       "difficulty": 2,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 59
+      "rank": 104
     },
     {
       "id": "q-048",
       "zh": "你能一句一句地说吗？",
-      "pinyin": "nǐ néng yī jù yī jù dì shuō ma ？",
+      "pinyin": "nǐ néng yí jù yí jù dì shuō ma ？",
       "es": "¿Puedes hablar frase por frase?",
       "en": "Can you speak one sentence at a time?",
       "audio": {
@@ -1104,7 +1914,7 @@
       "difficulty": 2,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 60
+      "rank": 105
     },
     {
       "id": "q-052",
@@ -1122,12 +1932,12 @@
       "difficulty": 2,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 61
+      "rank": 106
     },
     {
       "id": "q-056",
       "zh": "你能给我演示一下吗？",
-      "pinyin": "nǐ néng gěi wǒ yǎn shì yī xià ma ？",
+      "pinyin": "nǐ néng gěi wǒ yǎn shì yí xià ma ？",
       "es": "¿Puedes mostrarme cómo se hace?",
       "en": "Can you show me how to do it?",
       "audio": {
@@ -1140,7 +1950,7 @@
       "difficulty": 2,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 62
+      "rank": 107
     },
     {
       "id": "q-058",
@@ -1158,7 +1968,7 @@
       "difficulty": 2,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 63
+      "rank": 108
     },
     {
       "id": "q-073",
@@ -1176,7 +1986,7 @@
       "difficulty": 2,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 64
+      "rank": 109
     },
     {
       "id": "q-075",
@@ -1194,7 +2004,7 @@
       "difficulty": 2,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 65
+      "rank": 110
     },
     {
       "id": "q-083",
@@ -1212,12 +2022,12 @@
       "difficulty": 2,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 66
+      "rank": 111
     },
     {
       "id": "q-091",
       "zh": "你能告诉我更多信息吗？",
-      "pinyin": "nǐ néng gào sù wǒ gèng duō xìn xī ma ？",
+      "pinyin": "nǐ néng gào su wǒ gèng duō xìn xī ma ？",
       "es": "¿Puedes darme más información?",
       "en": "Can you give me more information?",
       "audio": {
@@ -1230,12 +2040,12 @@
       "difficulty": 2,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 67
+      "rank": 112
     },
     {
       "id": "q-004",
       "zh": "这个东西用你的语言怎么说？",
-      "pinyin": "zhè ge dōng xī yòng nǐ de yǔ yán zěn me shuō ？",
+      "pinyin": "zhè ge dōng xi yòng nǐ de yǔ yán zěn me shuō ？",
       "es": "¿Cómo se dice esto en tu idioma?",
       "en": "How do you say this in your language?",
       "audio": {
@@ -1248,7 +2058,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 68
+      "rank": 113
     },
     {
       "id": "q-008",
@@ -1266,12 +2076,12 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 69
+      "rank": 114
     },
     {
       "id": "q-010",
       "zh": "你能告诉我更多相关的词汇吗？",
-      "pinyin": "nǐ néng gào sù wǒ gèng duō xiāng guān de cí huì ma ？",
+      "pinyin": "nǐ néng gào su wǒ gèng duō xiāng guān de cí huì ma ？",
       "es": "¿Puedes enseñarme más palabras relacionadas con esto?",
       "en": "Can you teach me more related vocabulary?",
       "audio": {
@@ -1284,7 +2094,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 70
+      "rank": 115
     },
     {
       "id": "q-014",
@@ -1302,7 +2112,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 71
+      "rank": 116
     },
     {
       "id": "q-019",
@@ -1320,7 +2130,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 72
+      "rank": 117
     },
     {
       "id": "q-020",
@@ -1338,7 +2148,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 73
+      "rank": 118
     },
     {
       "id": "q-029",
@@ -1356,7 +2166,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 74
+      "rank": 119
     },
     {
       "id": "q-030",
@@ -1374,12 +2184,12 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 75
+      "rank": 120
     },
     {
       "id": "q-032",
       "zh": "你能给我详细讲解一下吗？",
-      "pinyin": "nǐ néng gěi wǒ xiáng xì jiǎng jiě yī xià ma ？",
+      "pinyin": "nǐ néng gěi wǒ xiáng xì jiǎng jiě yí xià ma ？",
       "es": "¿Puedes explicármelo con más detalle?",
       "en": "Can you explain it to me in more detail?",
       "audio": {
@@ -1392,7 +2202,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 76
+      "rank": 121
     },
     {
       "id": "q-036",
@@ -1410,7 +2220,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 77
+      "rank": 122
     },
     {
       "id": "q-038",
@@ -1428,12 +2238,12 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 78
+      "rank": 123
     },
     {
       "id": "q-039",
       "zh": "你能告诉我为什么要这样表达吗？",
-      "pinyin": "nǐ néng gào sù wǒ wèi shén me yào zhè yàng biǎo dá ma ？",
+      "pinyin": "nǐ néng gào su wǒ wèi shén me yào zhè yàng biǎo dá ma ？",
       "es": "¿Puedes decirme por qué se expresa de esta manera?",
       "en": "Can you tell me why it is expressed in this way?",
       "audio": {
@@ -1446,7 +2256,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 79
+      "rank": 124
     },
     {
       "id": "q-040",
@@ -1464,12 +2274,12 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 80
+      "rank": 125
     },
     {
       "id": "q-046",
       "zh": "你能使用一些简单的词汇吗？",
-      "pinyin": "nǐ néng shǐ yòng yī xiē jiǎn dān de cí huì ma ？",
+      "pinyin": "nǐ néng shǐ yòng yì xiē jiǎn dān de cí huì ma ？",
       "es": "¿Puedes utilizar palabras más sencillas?",
       "en": "Can you use simpler words?",
       "audio": {
@@ -1482,12 +2292,12 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 81
+      "rank": 126
     },
     {
       "id": "q-047",
       "zh": "你能使用一些简短的句子吗？",
-      "pinyin": "nǐ néng shǐ yòng yī xiē jiǎn duǎn de jù zi ma ？",
+      "pinyin": "nǐ néng shǐ yòng yì xiē jiǎn duǎn de jù zi ma ？",
       "es": "¿Puedes utilizar frases más cortas?",
       "en": "Can you use shorter sentences?",
       "audio": {
@@ -1500,12 +2310,12 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 82
+      "rank": 127
     },
     {
       "id": "q-049",
       "zh": "你能一边说一边做动作吗？",
-      "pinyin": "nǐ néng yī biān shuō yī biān zuò dòng zuò ma ？",
+      "pinyin": "nǐ néng yì biān shuō yì biān zuò dòng zuò ma ？",
       "es": "¿Puedes hacer gestos mientras hablas?",
       "en": "Can you use gestures while speaking?",
       "audio": {
@@ -1518,7 +2328,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 83
+      "rank": 128
     },
     {
       "id": "q-050",
@@ -1536,7 +2346,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 84
+      "rank": 129
     },
     {
       "id": "q-053",
@@ -1554,7 +2364,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 85
+      "rank": 130
     },
     {
       "id": "q-055",
@@ -1572,7 +2382,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 86
+      "rank": 131
     },
     {
       "id": "q-062",
@@ -1590,7 +2400,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 87
+      "rank": 132
     },
     {
       "id": "q-063",
@@ -1608,7 +2418,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 88
+      "rank": 133
     },
     {
       "id": "q-066",
@@ -1626,7 +2436,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 89
+      "rank": 134
     },
     {
       "id": "q-074",
@@ -1644,7 +2454,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 90
+      "rank": 135
     },
     {
       "id": "q-077",
@@ -1662,7 +2472,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 91
+      "rank": 136
     },
     {
       "id": "q-079",
@@ -1680,12 +2490,12 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 92
+      "rank": 137
     },
     {
       "id": "q-087",
       "zh": "你能告诉我应该怎样改正吗？",
-      "pinyin": "nǐ néng gào sù wǒ yīng gāi zěn yàng gǎi zhèng ma ？",
+      "pinyin": "nǐ néng gào su wǒ yīng gāi zěn yàng gǎi zhèng ma ？",
       "es": "¿Puedes decirme cómo corregirlos?",
       "en": "Can you tell me how to correct them?",
       "audio": {
@@ -1698,7 +2508,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 93
+      "rank": 138
     },
     {
       "id": "q-088",
@@ -1716,12 +2526,12 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 94
+      "rank": 139
     },
     {
       "id": "q-099",
       "zh": "你能帮我复习一下刚才学过的内容吗？",
-      "pinyin": "nǐ néng bāng wǒ fù xí yī xià gāng cái xué guò de nèi róng ma ？",
+      "pinyin": "nǐ néng bāng wǒ fù xí yí xià gāng cái xué guò de nèi róng ma ？",
       "es": "¿Puedes ayudarme a repasar lo que acabamos de aprender?",
       "en": "Can you help me review what we have just learned?",
       "audio": {
@@ -1734,7 +2544,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 95
+      "rank": 140
     },
     {
       "id": "q-064",
@@ -1752,12 +2562,12 @@
       "difficulty": 4,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 96
+      "rank": 141
     },
     {
       "id": "q-090",
       "zh": "你能和我进行一段实际对话吗？",
-      "pinyin": "nǐ néng hé wǒ jìn xíng yī duàn shí jì duì huà ma ？",
+      "pinyin": "nǐ néng hé wǒ jìn xíng yí duàn shí jì duì huà ma ？",
       "es": "¿Puedes practicar conmigo una conversación real?",
       "en": "Can you practice a real-life conversation with me?",
       "audio": {
@@ -1770,7 +2580,7 @@
       "difficulty": 4,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 97
+      "rank": 142
     },
     {
       "id": "q-096",
@@ -1788,7 +2598,7 @@
       "difficulty": 4,
       "nearDuplicate": false,
       "tier": 3,
-      "rank": 98
+      "rank": 143
     },
     {
       "id": "p-08-0",
@@ -1806,7 +2616,7 @@
       "difficulty": 2,
       "nearDuplicate": true,
       "tier": 3,
-      "rank": 99
+      "rank": 144
     },
     {
       "id": "q-071",
@@ -1824,7 +2634,7 @@
       "difficulty": 2,
       "nearDuplicate": true,
       "tier": 3,
-      "rank": 100
+      "rank": 145
     },
     {
       "id": "p-09-0",
@@ -1842,12 +2652,12 @@
       "difficulty": 2,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 101
+      "rank": 146
     },
     {
       "id": "q-016",
       "zh": "你能按照正常的语速读一遍吗？",
-      "pinyin": "nǐ néng àn zhào zhèng cháng de yǔ sù dú yī biàn ma ？",
+      "pinyin": "nǐ néng àn zhào zhèng cháng de yǔ sù dú yí biàn ma ？",
       "es": "¿Puedes pronunciarla a velocidad normal?",
       "en": "Can you pronounce it at normal speed?",
       "audio": {
@@ -1860,7 +2670,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 102
+      "rank": 147
     },
     {
       "id": "q-017",
@@ -1878,7 +2688,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 103
+      "rank": 148
     },
     {
       "id": "q-057",
@@ -1896,7 +2706,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 104
+      "rank": 149
     },
     {
       "id": "q-076",
@@ -1914,7 +2724,7 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 105
+      "rank": 150
     },
     {
       "id": "q-097",
@@ -1932,12 +2742,12 @@
       "difficulty": 3,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 106
+      "rank": 151
     },
     {
       "id": "q-009",
       "zh": "这个东西的不同部分分别叫什么？",
-      "pinyin": "zhè ge dōng xī de bù tóng bù fèn fēn bié jiào shén me ？",
+      "pinyin": "zhè ge dōng xi de bù tóng bù fèn fēn bié jiào shén me ？",
       "es": "¿Cómo se llama cada parte de este objeto?",
       "en": "What are the different parts of this object called?",
       "audio": {
@@ -1950,7 +2760,7 @@
       "difficulty": 4,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 107
+      "rank": 152
     },
     {
       "id": "q-018",
@@ -1968,7 +2778,7 @@
       "difficulty": 4,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 108
+      "rank": 153
     },
     {
       "id": "q-028",
@@ -1986,7 +2796,7 @@
       "difficulty": 4,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 109
+      "rank": 154
     },
     {
       "id": "q-037",
@@ -2004,7 +2814,7 @@
       "difficulty": 4,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 110
+      "rank": 155
     },
     {
       "id": "q-054",
@@ -2022,7 +2832,7 @@
       "difficulty": 4,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 111
+      "rank": 156
     },
     {
       "id": "q-059",
@@ -2040,12 +2850,12 @@
       "difficulty": 4,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 112
+      "rank": 157
     },
     {
       "id": "q-060",
       "zh": "你能给我示范一下完整的对话吗？",
-      "pinyin": "nǐ néng gěi wǒ shì fàn yī xià wán zhěng de duì huà ma ？",
+      "pinyin": "nǐ néng gěi wǒ shì fàn yí xià wán zhěng de duì huà ma ？",
       "es": "¿Puedes mostrarme un ejemplo de una conversación completa?",
       "en": "Can you demonstrate a complete conversation?",
       "audio": {
@@ -2058,7 +2868,7 @@
       "difficulty": 4,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 113
+      "rank": 158
     },
     {
       "id": "q-065",
@@ -2076,7 +2886,7 @@
       "difficulty": 4,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 114
+      "rank": 159
     },
     {
       "id": "q-067",
@@ -2094,7 +2904,7 @@
       "difficulty": 4,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 115
+      "rank": 160
     },
     {
       "id": "q-068",
@@ -2112,7 +2922,7 @@
       "difficulty": 4,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 116
+      "rank": 161
     },
     {
       "id": "q-069",
@@ -2130,12 +2940,12 @@
       "difficulty": 4,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 117
+      "rank": 162
     },
     {
       "id": "q-070",
       "zh": "你能告诉我这个表达的基本语法规则吗？",
-      "pinyin": "nǐ néng gào sù wǒ zhè ge biǎo dá de jī běn yǔ fǎ guī zé ma ？",
+      "pinyin": "nǐ néng gào su wǒ zhè ge biǎo dá de jī běn yǔ fǎ guī zé ma ？",
       "es": "¿Puedes explicarme las reglas gramaticales básicas de esta expresión?",
       "en": "Can you explain the basic grammar rules of this expression?",
       "audio": {
@@ -2148,7 +2958,7 @@
       "difficulty": 4,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 118
+      "rank": 163
     },
     {
       "id": "q-080",
@@ -2166,7 +2976,7 @@
       "difficulty": 4,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 119
+      "rank": 164
     },
     {
       "id": "q-089",
@@ -2184,12 +2994,12 @@
       "difficulty": 4,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 120
+      "rank": 165
     },
     {
       "id": "q-092",
       "zh": "你能给我介绍一下相关的知识吗？",
-      "pinyin": "nǐ néng gěi wǒ jiè shào yī xià xiāng guān de zhī shí ma ？",
+      "pinyin": "nǐ néng gěi wǒ jiè shào yí xià xiāng guān de zhī shí ma ？",
       "es": "¿Puedes enseñarme más sobre este tema?",
       "en": "Can you teach me more about this topic?",
       "audio": {
@@ -2202,7 +3012,7 @@
       "difficulty": 4,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 121
+      "rank": 166
     },
     {
       "id": "q-093",
@@ -2220,7 +3030,7 @@
       "difficulty": 4,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 122
+      "rank": 167
     },
     {
       "id": "q-094",
@@ -2238,7 +3048,7 @@
       "difficulty": 4,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 123
+      "rank": 168
     },
     {
       "id": "q-095",
@@ -2256,12 +3066,12 @@
       "difficulty": 4,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 124
+      "rank": 169
     },
     {
       "id": "q-098",
       "zh": "你能给我推荐一些相关的学习材料吗？",
-      "pinyin": "nǐ néng gěi wǒ tuī jiàn yī xiē xiāng guān de xué xí cái liào ma ？",
+      "pinyin": "nǐ néng gěi wǒ tuī jiàn yì xiē xiāng guān de xué xí cái liào ma ？",
       "es": "¿Puedes recomendarme algunos materiales de aprendizaje relacionados?",
       "en": "Can you recommend some related learning materials?",
       "audio": {
@@ -2274,7 +3084,7 @@
       "difficulty": 4,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 125
+      "rank": 170
     },
     {
       "id": "q-100",
@@ -2292,7 +3102,7 @@
       "difficulty": 4,
       "nearDuplicate": false,
       "tier": 4,
-      "rank": 126
+      "rank": 171
     }
   ]
 }

@@ -2335,6 +2335,235 @@
         "daily",
         "study"
       ]
+    },
+    {
+      "id": "maiyifu",
+      "zh": "买衣服",
+      "verb": "买",
+      "object": "衣服",
+      "es": "comprar ropa",
+      "en": "buy clothes",
+      "tags": [
+        "daily",
+        "shop"
+      ]
+    },
+    {
+      "id": "maidongxi",
+      "zh": "买东西",
+      "verb": "买",
+      "object": "东西",
+      "es": "comprar cosas",
+      "en": "buy things",
+      "tags": [
+        "daily",
+        "shop"
+      ]
+    },
+    {
+      "id": "maichepiao",
+      "zh": "买车票",
+      "verb": "买",
+      "object": "车票",
+      "es": "comprar un boleto",
+      "en": "buy a ticket",
+      "tags": [
+        "daily",
+        "travel"
+      ]
+    },
+    {
+      "id": "quchaoshi",
+      "zh": "去超市",
+      "verb": "去",
+      "object": "超市",
+      "es": "ir al supermercado",
+      "en": "go to the supermarket",
+      "tags": [
+        "daily",
+        "shop",
+        "move"
+      ]
+    },
+    {
+      "id": "dadianhua",
+      "zh": "打电话",
+      "verb": "打",
+      "object": "电话",
+      "es": "llamar por teléfono",
+      "en": "make a phone call",
+      "tags": [
+        "daily",
+        "speak"
+      ]
+    },
+    {
+      "id": "kaiche",
+      "zh": "开车",
+      "verb": "开",
+      "object": "车",
+      "es": "manejar",
+      "en": "drive",
+      "tags": [
+        "daily",
+        "move"
+      ]
+    },
+    {
+      "id": "qizixingche",
+      "zh": "骑自行车",
+      "verb": "骑",
+      "object": "自行车",
+      "es": "andar en bicicleta",
+      "en": "ride a bicycle",
+      "tags": [
+        "daily",
+        "move"
+      ]
+    },
+    {
+      "id": "changge",
+      "zh": "唱歌",
+      "verb": "唱",
+      "object": "歌",
+      "es": "cantar",
+      "en": "sing",
+      "tags": [
+        "daily",
+        "fun"
+      ]
+    },
+    {
+      "id": "tiaowu",
+      "zh": "跳舞",
+      "verb": "跳",
+      "object": "舞",
+      "es": "bailar",
+      "en": "dance",
+      "tags": [
+        "daily",
+        "fun"
+      ]
+    },
+    {
+      "id": "youyong",
+      "zh": "游泳",
+      "verb": "游",
+      "object": "泳",
+      "es": "nadar",
+      "en": "swim",
+      "tags": [
+        "daily",
+        "sport"
+      ]
+    },
+    {
+      "id": "kandianshi",
+      "zh": "看电视",
+      "verb": "看",
+      "object": "电视",
+      "es": "ver televisión",
+      "en": "watch TV",
+      "tags": [
+        "daily",
+        "fun"
+      ]
+    },
+    {
+      "id": "kandianying",
+      "zh": "看电影",
+      "verb": "看",
+      "object": "电影",
+      "es": "ver una película",
+      "en": "watch a movie",
+      "tags": [
+        "daily",
+        "fun"
+      ]
+    },
+    {
+      "id": "tingyinyue",
+      "zh": "听音乐",
+      "verb": "听",
+      "object": "音乐",
+      "es": "escuchar música",
+      "en": "listen to music",
+      "tags": [
+        "daily",
+        "fun"
+      ]
+    },
+    {
+      "id": "xizao",
+      "zh": "洗澡",
+      "verb": "洗",
+      "object": "澡",
+      "es": "bañarse",
+      "en": "bathe",
+      "tags": [
+        "daily",
+        "wash"
+      ]
+    },
+    {
+      "id": "chiyao",
+      "zh": "吃药",
+      "verb": "吃",
+      "object": "药",
+      "es": "tomar la medicina",
+      "en": "take medicine",
+      "tags": [
+        "daily",
+        "health"
+      ]
+    },
+    {
+      "id": "shangke",
+      "zh": "上课",
+      "verb": "上",
+      "object": "课",
+      "es": "asistir a clase",
+      "en": "attend class",
+      "tags": [
+        "daily",
+        "school"
+      ]
+    },
+    {
+      "id": "yundong",
+      "zh": "运动",
+      "verb": "运",
+      "object": "动",
+      "es": "hacer ejercicio",
+      "en": "exercise",
+      "tags": [
+        "daily",
+        "sport"
+      ]
+    },
+    {
+      "id": "zhunbeiwanfan",
+      "zh": "准备晚饭",
+      "verb": "准备",
+      "object": "晚饭",
+      "es": "preparar la cena",
+      "en": "prepare dinner",
+      "tags": [
+        "daily",
+        "eat"
+      ]
+    },
+    {
+      "id": "huida",
+      "zh": "回答问题",
+      "verb": "回答",
+      "object": "问题",
+      "es": "responder las preguntas",
+      "en": "answer questions",
+      "tags": [
+        "daily",
+        "school"
+      ]
     }
   ],
   "subjects": [
@@ -2507,6 +2736,234 @@
       ],
       "en": "write characters",
       "ing": "writing characters"
+    },
+    "maiyifu": {
+      "es": [
+        "comprar ropa",
+        "comprar ropa"
+      ],
+      "subj": [
+        "compre ropa",
+        "compres ropa"
+      ],
+      "en": "buy clothes",
+      "ing": "buying clothes"
+    },
+    "maidongxi": {
+      "es": [
+        "comprar cosas",
+        "comprar cosas"
+      ],
+      "subj": [
+        "compre cosas",
+        "compres cosas"
+      ],
+      "en": "buy things",
+      "ing": "buying things"
+    },
+    "maichepiao": {
+      "es": [
+        "comprar un boleto",
+        "comprar un boleto"
+      ],
+      "subj": [
+        "compre un boleto",
+        "compres un boleto"
+      ],
+      "en": "buy a ticket",
+      "ing": "buying a ticket"
+    },
+    "quchaoshi": {
+      "es": [
+        "ir al supermercado",
+        "ir al supermercado"
+      ],
+      "subj": [
+        "vaya al supermercado",
+        "vayas al supermercado"
+      ],
+      "en": "go to the supermarket",
+      "ing": "going to the supermarket"
+    },
+    "dadianhua": {
+      "es": [
+        "llamar por teléfono",
+        "llamar por teléfono"
+      ],
+      "subj": [
+        "llame por teléfono",
+        "llames por teléfono"
+      ],
+      "en": "make a phone call",
+      "ing": "making a phone call"
+    },
+    "kaiche": {
+      "es": [
+        "manejar",
+        "manejar"
+      ],
+      "subj": [
+        "maneje",
+        "manejes"
+      ],
+      "en": "drive",
+      "ing": "driving"
+    },
+    "qizixingche": {
+      "es": [
+        "andar en bicicleta",
+        "andar en bicicleta"
+      ],
+      "subj": [
+        "ande en bicicleta",
+        "andes en bicicleta"
+      ],
+      "en": "ride a bicycle",
+      "ing": "riding a bicycle"
+    },
+    "changge": {
+      "es": [
+        "cantar",
+        "cantar"
+      ],
+      "subj": [
+        "cante",
+        "cantes"
+      ],
+      "en": "sing",
+      "ing": "singing"
+    },
+    "tiaowu": {
+      "es": [
+        "bailar",
+        "bailar"
+      ],
+      "subj": [
+        "baile",
+        "bailes"
+      ],
+      "en": "dance",
+      "ing": "dancing"
+    },
+    "youyong": {
+      "es": [
+        "nadar",
+        "nadar"
+      ],
+      "subj": [
+        "nade",
+        "nades"
+      ],
+      "en": "swim",
+      "ing": "swimming"
+    },
+    "kandianshi": {
+      "es": [
+        "ver televisión",
+        "ver televisión"
+      ],
+      "subj": [
+        "vea televisión",
+        "veas televisión"
+      ],
+      "en": "watch TV",
+      "ing": "watching TV"
+    },
+    "kandianying": {
+      "es": [
+        "ver una película",
+        "ver una película"
+      ],
+      "subj": [
+        "vea una película",
+        "veas una película"
+      ],
+      "en": "watch a movie",
+      "ing": "watching a movie"
+    },
+    "tingyinyue": {
+      "es": [
+        "escuchar música",
+        "escuchar música"
+      ],
+      "subj": [
+        "escuche música",
+        "escuches música"
+      ],
+      "en": "listen to music",
+      "ing": "listening to music"
+    },
+    "xizao": {
+      "es": [
+        "bañarme",
+        "bañarte"
+      ],
+      "subj": [
+        "me bañe",
+        "te bañes"
+      ],
+      "en": "bathe",
+      "ing": "bathing"
+    },
+    "chiyao": {
+      "es": [
+        "tomar la medicina",
+        "tomar la medicina"
+      ],
+      "subj": [
+        "tome la medicina",
+        "tomes la medicina"
+      ],
+      "en": "take medicine",
+      "ing": "taking medicine"
+    },
+    "shangke": {
+      "es": [
+        "asistir a clase",
+        "asistir a clase"
+      ],
+      "subj": [
+        "asista a clase",
+        "asistas a clase"
+      ],
+      "en": "attend class",
+      "ing": "attending class"
+    },
+    "yundong": {
+      "es": [
+        "hacer ejercicio",
+        "hacer ejercicio"
+      ],
+      "subj": [
+        "haga ejercicio",
+        "hagas ejercicio"
+      ],
+      "en": "exercise",
+      "ing": "exercising"
+    },
+    "zhunbeiwanfan": {
+      "es": [
+        "preparar la cena",
+        "preparar la cena"
+      ],
+      "subj": [
+        "prepare la cena",
+        "preparares la cena"
+      ],
+      "en": "prepare dinner",
+      "ing": "preparing dinner"
+    },
+    "huida": {
+      "es": [
+        "responder las preguntas",
+        "responder las preguntas"
+      ],
+      "subj": [
+        "responda las preguntas",
+        "respondas las preguntas"
+      ],
+      "en": "answer questions",
+      "ing": "answering questions"
     }
   }
 }
