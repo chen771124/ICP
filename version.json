@@ -1,21 +1,21 @@
 {
-  "version": "2026-12-31-c9b86430",
+  "version": "2026-12-31-2102b085",
   "date": "2026-12-31",
   "notes": {
     "zh": [
-      "按钮和提示现在先写学生的语言，中文在后面。",
-      "今日学习的听、选、对错提示也按这个顺序。",
-      "学习内容本身没有改。"
+      "首页更简单：今日学习只显示复习和已掌握。",
+      "找一找只留一个开始按钮，点了就玩。",
+      "符号一直旋转，语速条也更短。"
     ],
     "es": [
-      "Los botones y avisos ahora empiezan en el idioma del alumno, con el chino después.",
-      "En el estudio de hoy, escuchar, elegir y el resultado siguen ese orden.",
-      "El contenido de aprendizaje no cambió."
+      "El inicio es más simple: el estudio de hoy solo muestra el repaso y lo dominado.",
+      "Encuentra el igual tiene un solo botón, y al tocarlo empieza el juego.",
+      "Los símbolos giran siempre, y la velocidad queda en una sola fila."
     ],
     "en": [
-      "Buttons and prompts now start in the learner language, with Chinese after.",
-      "In today's study, listen, pick, and result labels follow that order.",
-      "The learning content itself did not change."
+      "Home is simpler: today's study only shows review and mastered counts.",
+      "Find the match has one start button, and tapping it starts the game.",
+      "Symbols always rotate, and speed sits on one short row."
     ]
   }
 }
