@@ -1096,9 +1096,9 @@ song 松 - 耸 送`.split(`
       </div>
     </div>`,bl(!1)},v=e=>{let r=e.target?.closest(`[data-fav-exit], [data-fav-open], [data-fav-remove], [data-fav-play], [data-fav-pause], [data-fav-prev], [data-fav-next]`);if(r&&n.contains(r)){if(r.dataset.favExit!==void 0)b(),t.onExit();else if(r.dataset.favRemove)Sc(r.dataset.favRemove,r.dataset.favId??``),_();else if(r.dataset.favOpen){let e={type:r.dataset.favOpen,id:r.dataset.favId??``,addedAt:``};b(),t.onOpen(e)}else if(r.dataset.favPlay){let e=yc(),t=r.dataset.favPlay===`all`?e:e.filter(e=>e.type===r.dataset.favPlay);g(t)}else r.hasAttribute(`data-fav-pause`)?p():r.hasAttribute(`data-fav-prev`)&&i?.active&&o.length?i.jumpTo((s-1+o.length)%o.length):r.hasAttribute(`data-fav-next`)&&i?.active&&o.length&&i.jumpTo((s+1)%o.length)}},y=Qe(()=>{i?.active&&p()}),b=()=>{y(),p(),l?.(),l=null,n.removeEventListener(`click`,v)};return n.addEventListener(`click`,v),l=u(()=>_()),n.innerHTML=`<div class="screen" data-screen="favorites"><div class="screen-body"><p>${su(d(`fav.loading`))}</p></div></div>`,Ro().then(()=>{_(),t.restoreScroll&&window.scrollTo(0,t.restoreScroll)}).catch(()=>{_(),t.restoreScroll&&window.scrollTo(0,t.restoreScroll)}),b}function su(e){return e.replace(/[&<>"']/g,e=>({"&":`&amp;`,"<":`&lt;`,">":`&gt;`,'"':`&quot;`,"'":`&#39;`})[e]??e)}function cu(e){return e<=2?`L1`:e<=5?`L2`:`L3`}function lu(e){let t=e??0;return t<=3?`L1`:t<=9?`L2`:`L3`}function uu(e){let t=[e.chars.map(e=>({type:`char`,id:e.id,level:e.level})),e.words.map(e=>({type:`word`,id:e.id,level:e.level})),Os.filter(e=>e.level===`core`&&!e.negative).map(e=>({type:`function`,id:e.id,level:cu(e.branch)})),J.questions.filter(e=>e.level===`core`).map(e=>({type:`guiding`,id:e.id,level:lu(e.category)}))],n=[],r=Math.max(...t.map(e=>e.length));for(let e=0;e<r;e+=1)for(let r of t){let t=r[e];t&&n.push(t)}return n}var du={L1:{es:`Inicial`,en:`Beginner`,zh:`入门`},L2:{es:`Básico`,en:`Basic`,zh:`基础`},L3:{es:`Avanzado`,en:`Advanced`,zh:`进阶`}};function fu(){let e=Lc(),t=Jc(),n=Yc(),r=c();return`<section class="today-home" data-today-home>
     <button type="button" class="play-btn" data-action="today">${K(`today.button`)}</button>
-    <p>${Z(d(`today.review`).replaceAll(`{n}`,String(t)))}</p>
-    <p>${Z(d(`today.mastered`).replaceAll(`{n}`,String(n)).replaceAll(`{total}`,String(Lo()?q().chars.length:941)))}</p>
-    <p>${Z(d(`today.streak`).replaceAll(`{n}`,String(e.streakDays)))} · ${Z(d(`today.stars`).replaceAll(`{n}`,String(e.stars)))}</p>
+    <p>${G(r===`en`?`${t} to review today`:`${t} para repasar hoy`,`今天要复习 ${t} 个`)}</p>
+    <p>${G(r===`en`?`${n} / ${Lo()?q().chars.length:941} characters mastered`:`${n} / ${Lo()?q().chars.length:941} caracteres dominados`,`已掌握 ${n} / ${Lo()?q().chars.length:941} 字`)}</p>
+    <p>${G(r===`en`?`${e.streakDays}-day streak`:`${e.streakDays} días seguidos`,`连续学习 ${e.streakDays} 天`)} · ${G(r===`en`?`Stars ${e.stars}`:`Estrellas ${e.stars}`,`星星 ${e.stars}`)}</p>
     <div class="today-levels" role="group" aria-label="${Z(d(`today.level`))}">
       ${[`L1`,`L2`,`L3`].map(t=>{let n=du[t],i=zc(t)>zc(e.unlockedLevel);return`<button type="button" class="mode-pill${e.level===t?` is-on`:``}${i?` is-locked`:``}" data-action="today-level" data-level="${t}" data-locked="${i?`true`:`false`}">${G(r===`en`?n.en:n.es,n.zh)}${i?`<span class="today-lock" aria-hidden="true">🔒</span>`:``}</button>`}).join(``)}
     </div>
@@ -11356,10 +11356,11 @@ song 松 - 耸 送`.split(`
         <button type="button" class="text-link" data-action="progress">${G(c()===`en`?`My Progress`:`Mi progreso`,`我的进步`)}</button>
         <p class="footnote">${d(`home.trial`)} · ${n.symbols.length} ${d(`home.cards`)}</p>
       </div>
-    </div>`}function cn(e,t,n,r){return`<button type="button" class="choice choice-mode" data-action="mode" data-mode="${e}" aria-pressed="${s.mode===e?`true`:`false`}">
+    </div>`}function cn(e,t,n,r){let i=s.mode===e,a=c();return`<button type="button" class="choice choice-mode" data-action="mode" data-mode="${e}" aria-pressed="${i?`true`:`false`}">
       <span class="fn-label-main">${$(t)}</span>
       <span class="fn-label-sep"> · </span>
       <span class="fn-label-zh">${$(r)}</span>
+      <span class="choice-play"><span aria-hidden="true">▶</span> ${G(a===`en`?`Play now!`:`¡Juega ya!`,`马上玩`)}</span>
     </button>`}function ln(){let e=s.mode===`voice`&&s.voiceSupported,t=s.mode===`voice`&&!s.voiceSupported?`<p class="banner">${$(bf())}</p>`:``,n=e?`<div class="dock"><button type="button" class="mic" id="mic" data-action="mic" aria-pressed="false"><span>${d(`play.speak`)}</span></button></div>`:``;return`<div class="screen play${e?` has-mic`:``}" data-screen="play">
       <header class="bar">
         <button type="button" class="ghost" data-action="home">${d(`play.home`)}</button>
