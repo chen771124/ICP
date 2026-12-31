@@ -1,24 +1,21 @@
 {
-  "version": "2026-12-31-4feced7e",
+  "version": "2026-12-31-498a64a6",
   "date": "2026-12-31",
   "notes": {
     "zh": [
-      "现在有 941 个汉字和 410 个词语。",
-      "「我会说」有 1362 句。「我会问」有 145 句，还有 3 个新的问题组。",
-      "现在有 4 个场景，都有图画。",
-      "新词语会出现在游戏和今日学习里。"
+      "今日学习现在有 10 级，从声母韵母开始。",
+      "掌握本级大约八成，就打开下一级。",
+      "以前的进度和星星都还在。"
     ],
     "es": [
-      "Ahora hay 941 caracteres y 410 palabras.",
-      "「我会说」 tiene 1362 frases. 「我会问」 tiene 145 preguntas y 3 grupos nuevos.",
-      "Ahora hay 4 escenas, cada una con su dibujo.",
-      "Las palabras nuevas aparecen en los juegos y en el estudio de hoy."
+      "El estudio de hoy ahora tiene 10 niveles, empezando por iniciales y finales.",
+      "Domina cerca del 80% del nivel actual para abrir el siguiente.",
+      "El progreso y las estrellas anteriores se conservan."
     ],
     "en": [
-      "There are now 941 characters and 410 words.",
-      "我会说 has 1362 sentences. 我会问 has 145 questions and 3 new groups.",
-      "There are now 4 scenes, each with a picture.",
-      "The new words appear in the games and in today's study."
+      "Today's study now has 10 levels, starting with initials and finals.",
+      "Master about 80% of the current level to open the next one.",
+      "Earlier progress and stars are kept."
     ]
   }
 }
