@@ -1,21 +1,21 @@
 {
-  "version": "2026-12-31-498a64a6",
+  "version": "2026-12-31-c9b86430",
   "date": "2026-12-31",
   "notes": {
     "zh": [
-      "今日学习现在有 10 级，从声母韵母开始。",
-      "掌握本级大约八成，就打开下一级。",
-      "以前的进度和星星都还在。"
+      "按钮和提示现在先写学生的语言，中文在后面。",
+      "今日学习的听、选、对错提示也按这个顺序。",
+      "学习内容本身没有改。"
     ],
     "es": [
-      "El estudio de hoy ahora tiene 10 niveles, empezando por iniciales y finales.",
-      "Domina cerca del 80% del nivel actual para abrir el siguiente.",
-      "El progreso y las estrellas anteriores se conservan."
+      "Los botones y avisos ahora empiezan en el idioma del alumno, con el chino después.",
+      "En el estudio de hoy, escuchar, elegir y el resultado siguen ese orden.",
+      "El contenido de aprendizaje no cambió."
     ],
     "en": [
-      "Today's study now has 10 levels, starting with initials and finals.",
-      "Master about 80% of the current level to open the next one.",
-      "Earlier progress and stars are kept."
+      "Buttons and prompts now start in the learner language, with Chinese after.",
+      "In today's study, listen, pick, and result labels follow that order.",
+      "The learning content itself did not change."
     ]
   }
 }
